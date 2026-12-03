@@ -1,0 +1,9 @@
+# Lời Khải Định về lầu Khải Tường trên bình phong
+
+**Điểm dừng:** liên hệ `an-dinh/s0`, `s2`, `s5`. Đây là văn tự gắn với kiến trúc, không phải đồ rời đặt tùy ý trong một phòng.
+
+Một bài nghiên cứu do Cục Di sản văn hóa đăng cho biết trên bình phong ở tầng ba lầu Khải Tường có bài văn chính vua Khải Định soạn, đắp nổi lên công trình. Tác giả nghiên cứu xem đây gần như lời dặn hậu thế về ý nguyện dựng cung. Trang Khám Phá Huế tiếng Anh lại giới thiệu một bài thơ ông viết mùa thu 1920 trên bình phong tầng hai. Vì **vị trí và thể loại văn bản không khớp**, không gộp chúng thành một “bài thơ ở phòng giữa tầng hai”; cần kiểm tra tại chỗ văn tự và vị trí trước khi trích nguyên văn. [Cục Di sản văn hóa, *Hệ thống thơ văn chữ Hán trên kiến trúc cung đình Huế*](https://dsvh.gov.vn/Upload/files/5105_He%20thong%20tho%20van%20chu%20Han.pdf); [Khám Phá Huế, hồ sơ tiếng Anh](https://khamphahue.com.vn/en-us/Discover-Hue/Detail/tid/An-Dinh-Palace.html/pid/3899/cid/482).
+
+Một mảnh chứng cứ khác được bài Znews trích từ *Khải Định chính yếu*: năm Khải Định thứ 4 (1919), khi chuẩn bị ban lầu cho con, vua giải thích việc dựng lại nơi ông từng ở, dùng tiền thượng lộc thuê thợ xây, đặt tên **Khải Tường** vì coi nơi đó là đất phát và muốn ban làm tài sản riêng lâu dài cho hoàng trưởng tử Vĩnh Thụy. Bài báo là lời dẫn sách, chưa phải bản chụp hoặc phiên âm kiểm chứng của trang bình phong. Tuy vậy, nó giúp phân biệt **ý nguyện được gán bằng văn bản** với những suy diễn hiện đại về tâm lý của vua. [Znews, “Chuỗi ngày buồn đau, chia ly…”, dẫn *Khải Định chính yếu*](https://znews.vn/chuoi-ngay-buon-dau-chia-ly-cua-nam-phuong-hoang-hau-o-cung-an-dinh-post995669.html).
+
+Nguồn đọc: Cục Di sản văn hóa; Khám Phá Huế; Znews dẫn sách sử. Truy cập 2026-12-04. Cần ảnh/chụp thác bản hoặc bản phiên dịch của văn tự tại cung để xác minh chính văn.

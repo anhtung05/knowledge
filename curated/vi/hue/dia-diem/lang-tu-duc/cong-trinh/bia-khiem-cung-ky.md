@@ -50,6 +50,8 @@ Nội dung có thể tìm hiểu theo ba lớp:
 
 Vì vậy, bia vừa là hiện vật chạm khắc đá, vừa là sử liệu thành văn về ý tưởng quy hoạch và cách Tự Đức muốn hậu thế nhìn nhận mình. Góc nhìn tự thuật của tác giả là đặc điểm của tư liệu này, bên cạnh các hồ sơ hành chính về công trường do triều đình để lại. [1][2]
 
+Nghiên cứu của Hoàng Phương Thảo (2024) đọc phần Tự Đức giải thích chuyện lên ngôi trước Hồng Bảo, việc đối phó Pháp và ý nghĩa chữ “Khiêm” như một **lời biện giải chính trị**, không chỉ bộc bạch cảm xúc. Đó là cách đọc của một tác giả hiện đại dựa trên bản dịch Phan Hứa Thụy và sử liệu khác; không thể gọi mọi lời trên bia là thú tội khách quan hay khẳng định nhà vua đã nhận trách nhiệm về từng vụ án. Nghiên cứu cũng ghi **4.995** chữ, khác **4.935** chữ trong hồ sơ hiện vật của Trung tâm Bảo tồn và **5.159** chữ dự kiến trong Châu bản năm 1874; chưa có đối chiếu văn bản Hán để giải quyết ba con số. [6][1][2]
+
 ## Các sự kiện và mối liên hệ lịch sử trong văn bia
 
 ### Việc dùng người và trách nhiệm của nhà vua
@@ -74,16 +76,17 @@ Cục Di sản văn hóa ghi bia Khiêm Cung Ký được công nhận theo Quy�
 
 ## Số chữ và mốc dựng bia
 
-Con số 4.935 chữ là số liệu giới thiệu hiện vật của Trung tâm Bảo tồn. Bài của Trung tâm Lưu trữ quốc gia I lại dẫn hồ sơ chuẩn bị khắc năm 1874, trong đó dự kiến 67 hàng, 5.159 chữ, và dẫn lịch dựng bia năm 1879. Hai con số thuộc hai mô tả tư liệu khác nhau; các nguồn đã đọc chưa giải thích trọn vẹn chênh lệch. Mốc soạn văn năm 1871, hồ sơ chuẩn bị khắc năm 1874 và lịch dựng năm 1879 là ba giai đoạn khác nhau. [1][2]
+Con số 4.935 chữ là số liệu giới thiệu hiện vật của Trung tâm Bảo tồn. Bài của Trung tâm Lưu trữ quốc gia I dẫn hồ sơ chuẩn bị khắc năm 1874, trong đó dự kiến 67 hàng, 5.159 chữ, và lịch dựng bia năm 1879. Nghiên cứu năm 2024 ghi 4.995 chữ nhưng không công bố một phép đếm văn tự trên bia để giải quyết chênh lệch. Ba số thuộc hồ sơ hiện vật, dự tính lúc chuẩn bị khắc và một nghiên cứu thứ cấp; không chọn số lớn nhất hay trung bình hóa. Mốc soạn văn năm 1871, chuẩn bị bản khắc năm 1874 và lịch dựng năm 1879 cũng là các giai đoạn khác nhau. [1][2][6]
 
 Nghiên cứu của Phan Thanh Hải ghi khắc và dựng bia năm 1875, khác với lịch trong bản tấu năm 1879 được nguồn lưu trữ giới thiệu. Vì vậy, năm 1875 và năm 1879 vẫn là điểm cần đối chiếu thêm; bài này giữ rõ xuất xứ của từng mốc, chưa coi một năm dựng bia là kết luận đã thống nhất. [2][5]
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-06.
+Thu thập 2026-11-06; đối chiếu bổ sung 2026-12-04.
 
 - [1] Trung tâm Bảo tồn Di tích Cố đô Huế, Bảo tàng Cổ vật Cung đình Huế — [Bia Khiêm Cung Ký – Khiêm Lăng](https://hueworldheritage.org.vn/Di-san/Chi-tiet/tid/Bia-Khiem-Cung-Ky-Khiem-Lang-lang-Hoang-de-Tu-Duc/pid/6102E081-AD8E-4233-ADBE-AFB60104D5FE/cid/EC011130-B2C1-47C9-BCAD-AE660087B097).
 - [2] Trung tâm Lưu trữ quốc gia I, Đoàn Thị Thu Thủy — [Khiêm Lăng – Lăng của hoàng đế Tự Đức](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm), 2022-01-02.
 - [3] Cục Di sản văn hóa — [Danh mục Bảo vật quốc gia](https://dsvh.gov.vn/bao-vat-quoc-gia-1758), mục 97, Quyết định số 2382/QĐ-TTg ngày 25/12/2015.
 - [4] UNESCO World Heritage Centre — [Quần thể di tích Cố đô Huế](https://whc.unesco.org/en/list/678/) và [danh mục thành phần](https://whc.unesco.org/en/list/678/maps/), thành phần 678-007.
 - [5] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc), 2022-07-14; phần dẫn Khiêm Cung Ký ghi bản dịch Phan Hứa Thụy.
+- [6] Hoàng Phương Thảo — [Insights from Khiêm Cung Ký: King Tu Duc’s Epitaph and its Relevance to Vietnam in the Second Half of the 19th Century](https://vostokoriens.ru/articles/3421/217217), *Vostok (Oriens)* 2024, số 5, DOI 10.31696/S086919080028896-2; cách đọc của tác giả, không phải bản kiểm kê mới. Đối chiếu bổ sung 2026-12-04.

@@ -1,0 +1,67 @@
+{
+  "collection": "Giới trẻ check-in và trải nghiệm cung An Định",
+  "retrieved_local_date": "2026-12-04",
+  "sources": [
+    {
+      "title": "Nhiều du khách “nằm tạo dáng” ở cầu thang cung An Định",
+      "author_or_organization": "Cao Tiến / Dân trí",
+      "url": "https://dantri.com.vn/du-lich/nhieu-du-khach-nam-tao-dang-o-cau-thang-cung-an-dinh-20260607113702432.htm",
+      "published_date": "2026-06-07",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:55:43.841094+00:00",
+      "local_file": "nguon/dantri-check-in-2026.html",
+      "bytes": 543764,
+      "sha256": "730131799cb9975391f22a2ab0b55bce5ca900718b1a27b4f03cf2b1b0762fa7",
+      "use_and_limitations": "Nhu cầu chụp ảnh của khách trẻ, cầu thang lên tầng hai; biển nhắc không nằm từng đặt rồi thu hồi; phía bảo tàng khẳng định không cấm chụp ảnh. Không biến lượng từ trong phóng sự thành thống kê."
+    },
+    {
+      "title": "“Nàng thơ” xúng xính chụp ảnh Tết tại thành phố Huế",
+      "author_or_organization": "Sinh Viên Việt Nam / Tiền Phong",
+      "url": "https://svvn.tienphong.vn/nang-tho-xung-xinh-chup-anh-tet-tai-thanh-pho-hue-post1712678.tpo",
+      "published_date": "2025-01-28",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:55:43.842216+00:00",
+      "local_file": "nguon/tien-phong-ao-dai-2025.html",
+      "bytes": 84982,
+      "sha256": "e0376fee4f4c21676c3c4453b3cdbb1804620db3777b2dc1160e743c90560237",
+      "use_and_limitations": "Ngày theo metadata. Ghi nhận áo dài, ảnh Tết và một đôi bạn chọn cung An Định. Bài có nhiều địa điểm khác, không gán toàn bộ ảnh cho cung.",
+      "representation_note": "Phản hồi được mã hóa gzip; lưu cả byte gzip nhận về và HTML đã giải nén, không sửa nội dung bài.",
+      "transport_original": {
+        "file": "nguon/tien-phong-ao-dai-2025.html.gz",
+        "sha256": "0b766dfd64fc73dcfd17502d3c1d888ab8090a674bd311faf354ef4795189a24"
+      }
+    },
+    {
+      "title": "Khi điện ảnh “dẫn lối” du khách đến với Huế, phần 1",
+      "author_or_organization": "Trang thông tin cơ quan văn hóa, thể thao Huế",
+      "url": "https://svhttdl.hue.gov.vn/tin-chuyen-trang-phong-trao/khi-dien-anh-dan-loi-du-khach-den-voi-hue-phan-1.html",
+      "published_date": "2025-06-16",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:55:43.843608+00:00",
+      "local_file": "nguon/so-vhttdl-dien-anh-2025.html",
+      "bytes": 104448,
+      "sha256": "e41bd303453974cb94f0d5f128249083f2f22db5a5678569ad3c4d237db22028",
+      "use_and_limitations": "Ngày hiển thị trong nội dung. Dùng quan hệ bối cảnh cung An Định và phim Gái già lắm chiêu V. Không dùng số liệu tăng khách do thiếu bảng dữ liệu/kỳ so sánh."
+    },
+    {
+      "title": "3 ngày 2 đêm ở Huế",
+      "author_or_organization": "Cổng du lịch Huế",
+      "url": "https://huetourism.gov.vn/3-ngay-2-dem-o-Hue.html/?pid=MTk4NzN8Y3NkbGRs0",
+      "published_date": null,
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:55:43.844283+00:00",
+      "local_file": "nguon/hue-tourism-3-ngay.html",
+      "bytes": 65598,
+      "sha256": "e3dc3a409d2f2500c89e64f1974a7801d46df2db136139a63810439dc7687d8a",
+      "use_and_limitations": "Dùng mô tả góc cửa sổ, tường, lan can, kiến trúc Á–Âu, liên hệ MV Hòa Minzy. Không dùng giá vé, từ gần đây hoặc cách ghi danh hiệu di sản làm thông tin hiện hành."
+    }
+  ],
+  "scope": "Tài liệu thô đối chiếu nội bộ; không tự ingestion, upload hoặc publish.",
+  "not_measured": [
+    "Tỷ lệ khách Gen Z",
+    "Số lượt check-in hoặc lượt đăng mạng xã hội",
+    "Thứ hạng mức độ nổi tiếng",
+    "Hiện trạng biển hướng dẫn sau ngày 07/06/2026"
+  ],
+  "rights": "Nội dung, ảnh trong HTML thuộc tác giả/đơn vị xuất bản. Không trích xuất ảnh để xuất bản lại trong đợt này."
+}

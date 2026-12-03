@@ -42,6 +42,10 @@ Phan Thanh Hải đặt quyết định này trong bối cảnh triều đình c
 
 Nguồn tiểu sử của Trung tâm Bảo tồn xác nhận ngày mất nhưng không kết luận nguyên nhân qua đời. Những chuyện kể về việc đầu độc hoặc tranh chấp hậu cung vì thế không được xác nhận bằng nguồn này. [3]
 
+### Một hình ảnh Bồi Lăng ở cung An Định
+
+Từ 2023, câu chuyện Bồi Lăng còn được kể qua **bức tranh thứ sáu vẽ trên tường cung An Định**. Nguyễn Tấn Anh Phong đối chiếu tranh với ảnh cũ chụp Bồi Lăng/Di Khiêm Lâu; ông nhận ra Chấp Khiêm Điện, Di Khiêm Lâu và cổng vào khu mộ Kiến Phúc. TS Trần Đức Anh Sơn đánh giá nhận diện là xác đáng; *Tuổi Trẻ* ghi đầu tháng 5/2023 nhãn dưới tranh đã đổi thành “Lăng hoàng đế Kiến Phúc”. Đó là hình ảnh của **một khu lăng trong khuôn viên Tự Đức**, không phải bằng chứng bức tranh thứ sáu vẽ lăng chính của Tự Đức hay lăng Khải Định. Xem [hồ sơ sáu tranh An Định](../../an-dinh/co-vat/sau-buc-tranh-lang.md). [5]
+
 ## Khiêm Thọ Lăng — Lệ Thiên Anh Hoàng hậu
 
 ### Chủ nhân và vị trí trong hoàng gia
@@ -84,3 +88,4 @@ Thu thập, đối chiếu: 2026-11-06.
 - [2] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc), 2022-07-14.
 - [3] Trung tâm Bảo tồn Di tích Cố đô Huế — [Hoàng đế Kiến Phúc (1883–1884)](https://hueworldheritage.org.vn/Di-san/Chi-tiet/pid/1623/cid/149?tid=7-Hoang-de-Kien-Phuc-1883-1884.html), 2017-01-14.
 - [4] Báo Điện tử Tiếng nói Việt Nam, CTV Lê Huy Hoàng Hải — [Nơi lưu giữ kiến trúc điển hình của lăng mộ hoàng hậu triều Nguyễn](https://vov.vn/van-hoa/di-san/noi-luu-giu-kien-truc-dien-hinh-cua-lang-mo-hoang-hau-trieu-nguyen-post944730.vov), 2022-05-19.
+- [5] Minh Tự, *Tuổi Trẻ* — [Tìm thấy lời giải cho bức tranh thứ sáu trên tường cung An Định](https://tuoitre.vn/tim-thay-loi-giai-cho-buc-tranh-thu-sau-tren-tuong-cung-an-dinh-20230504161559562.htm), 8/5/2023; bổ sung đối chiếu 2026-12-04.

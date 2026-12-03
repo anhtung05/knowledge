@@ -13,9 +13,16 @@ Lăng Tự Đức nằm phía tây nam trung tâm Huế. Khám Phá Huế giới
 
 ## Vé, giờ mở cửa và hạn chế tiếp cận
 
-Bài giới thiệu Khám Phá Huế có nêu giá vé, nhưng không đủ căn cứ xác nhận biểu phí và chính sách tuổi tại ngày 2026-11-06. Vì vậy, hồ sơ không trình bày mức giá đó như giá hiện hành. Trước khi đi, kiểm tra thông báo của Trung tâm Bảo tồn Di tích Cố đô Huế hoặc cổng vé điện tử chính thức được liên kết từ website Trung tâm. [1][4]
+Biểu giá trên website Trung tâm Bảo tồn Di tích Cố đô Huế ghi vé **Lăng Tự Đức riêng lẻ** là **150.000 đồng/người lớn; 30.000 đồng/trẻ em 7–12 tuổi**, bảng theo điểm áp dụng từ **02/06/2026**. Vé tuyến **Tự Đức + Đồng Khánh** là **200.000 đồng/người lớn; 30.000 đồng/trẻ em 7–12 tuổi**, bảng theo tuyến áp dụng từ **04/01/2026**. Đây không phải giá dịch vụ hướng dẫn và không gộp vé Cung An Định. Trang công khai không giải thích ngay tại hai dòng này mọi trường hợp miễn/giảm hoặc thời hạn vé tuyến; kiểm tra tại [cổng vé chính thức](https://eticket.hueworldheritage.org.vn/chon-ve) trước ngày đi. [4][6]
 
-Tương tự, cần kiểm tra giờ bán vé, giờ đóng cửa, thông báo thời tiết và khu vực đang thi công cho đúng ngày tham quan. Dự án tu bổ được công bố năm 2024 có kế hoạch đến năm 2027; thông tin đó không đủ để khẳng định hạng mục nào hiện đóng hoặc mở. Bản đồ UNESCO số 123598 là bản đồ khoanh vùng bảo vệ, không phải sơ đồ tiếp cận thời gian thực. [2][5]
+Trung tâm công bố khung **các điểm tham quan** theo mùa: [7][8]
+
+| Thời gian | Giờ tham quan công bố | Giờ bán vé |
+| --- | --- | --- |
+| 16/3–15/10 | 06:30–18:00 | 06:30–17:30 |
+| 16/10–15/3 năm sau | 07:00–17:30 | 07:00–17:00 |
+
+Bài tiếng Việt của cùng Trung tâm ngày 12/03/2024 lại ghi giờ đóng cửa **18:30/18:00**, muộn hơn 30 phút so với trang tiếng Anh năm 2025 và khung trên trang chủ, dù giờ bán vé giống nhau. Để lên kế hoạch, dùng mốc đóng cửa sớm hơn; xác nhận lại với nơi bán vé nếu đến sát giờ. Cũng cần kiểm tra thông báo thời tiết và khu vực đang thi công đúng ngày tham quan. Dự án tu bổ được công bố năm 2024 có kế hoạch đến năm 2027; thông tin đó không đủ để khẳng định hạng mục nào hiện đóng hoặc mở. Bản đồ UNESCO số 123598 là bản đồ khoanh vùng bảo vệ, không phải sơ đồ tiếp cận thời gian thực. [2][5][7][8][9]
 
 ## Khuyến nghị ứng xử
 
@@ -28,5 +35,9 @@ Thu thập, đối chiếu: 2026-11-06.
 - [1] Khám Phá Huế, Trung tâm CNTT thành phố Huế — [Lăng vua Tự Đức (Khiêm Lăng)](https://khamphahue.com.vn/Van-hoa/Chi-tiet/tid/Lang-vua-Tu-Duc-Khiem-Lang.html/pid/12882/cid/43).
 - [2] UNESCO World Heritage Centre — [Maps](https://whc.unesco.org/en/list/678/maps/) và [Tu Duc Tomb, bản đồ 123598](https://whc.unesco.org/document/123598).
 - [3] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc), 2022-07-14.
-- [4] Trung tâm Bảo tồn Di tích Cố đô Huế — [Website chính thức, mục thông tin tham quan và liên kết vé điện tử](https://hueworldheritage.org.vn/); [cổng vé điện tử](https://eticket.hueworldheritage.org.vn/). Cổng vé là nơi cần tra cứu trước chuyến đi, không dùng ở đây để xác nhận giá hiện hành.
+- [4] Trung tâm Bảo tồn Di tích Cố đô Huế — [Giá vé theo điểm và theo tuyến](https://hueworldheritage.org.vn/Thong-tin-tham-quan/Gia-ve), các bảng áp dụng từ 02/06/2026 và 04/01/2026.
 - [5] Báo Điện tử Chính phủ — [Bảo đảm yếu tố gốc khi triển khai tu bổ, phục hồi di tích lăng Vua Tự Đức](https://baochinhphu.vn/bao-dam-yeu-to-goc-khi-trien-khai-tu-bo-phuc-hoi-di-tich-lang-vua-tu-duc-102241218101144181.htm), 2024-12-17.
+- [6] Trung tâm Bảo tồn Di tích Cố đô Huế — [Cổng chọn vé](https://eticket.hueworldheritage.org.vn/chon-ve).
+- [7] Trung tâm Bảo tồn Di tích Cố đô Huế — [Opening/Closing times at monumental sites](https://hueworldheritage.org.vn/en-us/Tourism-information/Visiting-time), 04/10/2025.
+- [8] Trung tâm Bảo tồn Di tích Cố đô Huế — [Trang chủ, ô thông tin tham quan](https://hueworldheritage.org.vn/).
+- [9] Trung tâm Bảo tồn Di tích Cố đô Huế — [Thời gian tham quan](https://hueworldheritage.org.vn/Thong-tin-tham-quan/Thoi-gian-tham-quan), 12/03/2024. Vé và giờ đối chiếu lại 03/12/2026.

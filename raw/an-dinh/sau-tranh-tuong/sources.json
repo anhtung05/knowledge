@@ -1,0 +1,309 @@
+{
+  "collection": "Sáu tranh tường lăng vua ở cung An Định",
+  "retrieved_local_date": "2026-12-04",
+  "language": "vi",
+  "scope": "Tài liệu nguồn thô và sáu ảnh tham chiếu, tách khỏi curated. Không tự ingestion, upload hoặc publish.",
+  "sources": [
+    {
+      "id": "nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "title": "Visual and Invisible Aesthetic Values in the Murals of An Định Palace, Vietnam — revised manuscript",
+      "author_or_organization": "Nguyễn Thị Minh Huế",
+      "published_date": "2022",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://sdiopr.s3.ap-south-1.amazonaws.com/doc/Revised-ms_ARJASS_85920_v1.pdf",
+      "local_file": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "sha256": "7071dfcf0d3e1bc471d8cc35630f98f27b502ccbe16577c4482074d0a15b86d0",
+      "bytes": 1370729,
+      "use_and_limitations": "Bản thảo sửa chữa, không phải bản xuất bản cuối; dùng hình 4–9 và phân tích thị giác. Nhãn hình 9 đã lỗi thời; metadata tác giả kiểm tra qua Crossref."
+    },
+    {
+      "id": "crossref-doi.json",
+      "title": "Metadata DOI 10.9734/arjass/2022/v17i130298",
+      "author_or_organization": "Crossref / Sciencedomain International",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://api.crossref.org/works/10.9734/arjass/2022/v17i130298",
+      "local_file": "nguon/crossref-doi.json",
+      "sha256": "5df06aa9f899b2fd9651b7d4def5ad9e124b41d1d0472856ac04093720aef519",
+      "bytes": 3038,
+      "use_and_limitations": "Chỉ xác minh thư mục, tác giả, ngày xuất bản 2022-04-28 và các đường dẫn. Không có giấy phép ảnh trong metadata nhận được."
+    },
+    {
+      "id": "tuoitre-minh-tu-2023.html",
+      "title": "Tìm thấy lời giải cho bức tranh thứ sáu trên tường cung An Định",
+      "author_or_organization": "Minh Tự / Tuổi Trẻ",
+      "published_date": "2023-05-08",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://tuoitre.vn/tim-thay-loi-giai-cho-buc-tranh-thu-sau-tren-tuong-cung-an-dinh-20230504161559562.htm",
+      "local_file": "nguon/tuoitre-minh-tu-2023.html",
+      "sha256": "741fdab33fc3af165e7be542553ff19559f640af87df2bfb905430ff0aa15dad",
+      "bytes": 496052,
+      "use_and_limitations": "Nguồn chính về vị trí sáu tranh và việc nhận diện Kiến Phúc; ngày xuất bản lấy từ nội dung và metadata, không từ slug URL."
+    },
+    {
+      "id": "song-huong-phan-thuan-an.html",
+      "title": "Cung An Định – một công trình kiến trúc nghệ thuật",
+      "author_or_organization": "Phan Thuận An / Tạp chí Sông Hương",
+      "published_date": "2005-02",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://tapchisonghuong.com.vn/tin-tuc/p8/c28/n1417/Cung-An-Dinh-mot-cong-trinh-kien-truc-nghe-thuat.html",
+      "local_file": "nguon/song-huong-phan-thuan-an.html",
+      "sha256": "25c417a853dd501f5959135c966ea1551a1b90e5b892ea03de78bf13446d7896",
+      "bytes": 44394,
+      "use_and_limitations": "Số 192; niên đại xây lầu và mô tả nghệ thuật. Nhận diện cũ về bức số 6 không dùng làm kết luận hiện hành."
+    },
+    {
+      "id": "kham-pha-hue-cung-an-dinh.html",
+      "title": "Cung An Định",
+      "author_or_organization": "Khám Phá Huế",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://khamphahue.com.vn/Du-lich/Chi-tiet/tid/Cung-An-Dinh.html/pid/10930/cid/33",
+      "local_file": "nguon/kham-pha-hue-cung-an-dinh.html",
+      "sha256": "f9b119698ffbabaebafbcd39be7ebf287ee116897d60b0773b2b80ae410751c8",
+      "bytes": 243843,
+      "use_and_limitations": "Nguồn kiểm tra dấu tên Nguyễn Văn Ngoan/Ngoãn; không định vị bức có tên. Trang còn nhận diện cũ, không dùng cho bức số 6."
+    },
+    {
+      "id": "bao-tang-song-lai-tranh-tuong-2008.html",
+      "title": "“Sống lại” bộ tranh tường độc đáo ở cung An Định",
+      "author_or_organization": "Bùi Ngọc Long / Thanh Niên; Bảo tàng Lịch sử Quốc gia đăng lại",
+      "published_date": "2008-08-30",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/4280/song-lai-bo-tranh-tuong-djoc-djao-o-cung-an-djinh.html",
+      "local_file": "nguon/bao-tang-song-lai-tranh-tuong-2008.html",
+      "sha256": "f77dc8a7a0e4432074fe814690922b6e1dbdf55aa8aabc732d1c2603c409300b",
+      "bytes": 73267,
+      "use_and_limitations": "Dùng lịch sử bảo tồn: khảo sát 2002, sáu tranh phục hồi tháng 6–8/2003. Không mặc nhiên dùng mọi chi tiết lịch sử ngoài chủ đề tranh."
+    },
+    {
+      "id": "bao-tang-hoan-thanh-phuc-hoi-2008.html",
+      "title": "Hoàn thành phục hồi tranh tường Cung An Định",
+      "author_or_organization": "Theo TTXVN / baodatviet.vn; Bảo tàng Lịch sử Quốc gia đăng lại",
+      "published_date": "2008-12-01",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/5074/hoan-thanh-phuc-hoi-tranh-tuong-cung-an-djinh.html",
+      "local_file": "nguon/bao-tang-hoan-thanh-phuc-hoi-2008.html",
+      "sha256": "9e1e80193600e7bdbd927ca051c6c0d44be6018ccc96357853dd69c8b3ec454e",
+      "bytes": 61699,
+      "use_and_limitations": "Tổng kết dự án; hai khổ tranh, vật liệu và phạm vi phục hồi. Ngày triển khai dự án không đồng nhất ngày thao tác sáu tranh."
+    },
+    {
+      "id": "bao-tang-net-dac-biet-lang-tam.html",
+      "title": "Nét đặc biệt trong lăng tẩm vua chúa Nguyễn",
+      "author_or_organization": "Thu Nhuần tổng hợp / Bảo tàng Lịch sử Quốc gia",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66813/net-djac-biet-trong-lang-tam-vua-chua-nguyen.html",
+      "local_file": "nguon/bao-tang-net-dac-biet-lang-tam.html",
+      "sha256": "7a9e7bb1c32e35e35a2c2da4dac7a8245b4f6ec408f9b6327b7b42041ae5a368",
+      "bytes": 76362,
+      "use_and_limitations": "Nguồn tổng hợp, không phải hồ sơ gốc. Chỉ dùng các ý có giới hạn: Gia Long 1814–1820, Minh Mạng 1840–1843, điện Truy Tư–Ngưng Hy. Cách quy người khởi công Minh Mạng và mốc Thiệu Trị trong bài cần thận trọng."
+    },
+    {
+      "id": "bao-tang-lang-minh-mang.html",
+      "title": "Lăng Minh Mạng – bức tranh thủy mặc",
+      "author_or_organization": "Nguyên Hà tổng hợp / Cinet; Bảo tàng Lịch sử Quốc gia đăng lại",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66911/lang-minh-mang-buc-tranh-thuy-mac.html",
+      "local_file": "nguon/bao-tang-lang-minh-mang.html",
+      "sha256": "be1cbc4666bd18616f43d8c1c65c64157fb8dc1ac0e2054c4c0439e8ef486052",
+      "bytes": 62038,
+      "use_and_limitations": "Dùng đối chiếu cấu trúc thực địa, phân biệt hồ Trừng Minh với hồ Tân Nguyệt; không lấy làm chứng cứ định góc nhìn chính xác của tranh."
+    },
+    {
+      "id": "luu-tru-quoc-gia-i-khiem-lang-2022.html",
+      "title": "Khiêm Lăng – Lăng của hoàng đế Tự Đức",
+      "author_or_organization": "Đoàn Thị Thu Thủy / Trung tâm Lưu trữ quốc gia I",
+      "published_date": "2022-01-02",
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm",
+      "local_file": "nguon/luu-tru-quoc-gia-i-khiem-lang-2022.html",
+      "sha256": "0fe0ad91639a9231f81598b5220decd7d4a305ee2bfd6bc72823597c3032bb6f",
+      "bytes": 73531,
+      "use_and_limitations": "Bài chuyên môn dẫn Châu bản và Đại Nam thực lục; dùng mốc 1864, 1867, 1883 và khu hồ–thủy tạ–tẩm điện."
+    },
+    {
+      "id": "wikipedia-lang-thieu-tri.html",
+      "title": "Lăng Thiệu Trị",
+      "author_or_organization": "Các tác giả Wikipedia tiếng Việt",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_Thi%E1%BB%87u_Tr%E1%BB%8B",
+      "local_file": "nguon/wikipedia-lang-thieu-tri.html",
+      "sha256": "24c496ad52450aa24e1c598a7b2d6e8236f57a2607fc6c1db457734519712a2b",
+      "bytes": 210150,
+      "use_and_limitations": "Nguồn bổ sung về năm 1848 và kiến trúc, không dùng làm chứng cứ nhận diện tranh. Xem lịch sử sửa đổi tại trang nguồn; giấy phép theo trang Wikipedia."
+    },
+    {
+      "id": "wikipedia-lang-dong-khanh.html",
+      "title": "Lăng Đồng Khánh",
+      "author_or_organization": "Các tác giả Wikipedia tiếng Việt",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://vi.wikipedia.org/wiki/L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh",
+      "local_file": "nguon/wikipedia-lang-dong-khanh.html",
+      "sha256": "6adc373fab9864a6e140e2e1cf20a44f9b2a043f9fd3bc04666f1091094ddf8e",
+      "bytes": 176017,
+      "use_and_limitations": "Chỉ dùng các mốc sửa lăng 1916–1917, 1923 và quan hệ cha con; một số đoạn khác có lỗi tên người/năm, không sao chép cả bài vào tri thức."
+    },
+    {
+      "id": "wikipedia-kien-phuc.html",
+      "title": "Kiến Phúc",
+      "author_or_organization": "Các tác giả Wikipedia tiếng Việt",
+      "published_date": null,
+      "retrieved_at_utc": "2026-12-03T19:26:33.735432+00:00",
+      "retrieved_local_date": "2026-12-04",
+      "url": "https://vi.wikipedia.org/wiki/Ki%E1%BA%BFn_Ph%C3%BAc",
+      "local_file": "nguon/wikipedia-kien-phuc.html",
+      "sha256": "d0f0ef460ade85604c5b0baae5deb78aa4f6e74d1cf8eafcf39eec695b00aa40",
+      "bytes": 154320,
+      "use_and_limitations": "Chỉ dùng tên húy, thời gian trị vì 1883–1884, năm mất 1884 và nơi an táng; không đưa giai thoại nguyên nhân qua đời vào hồ sơ tranh."
+    }
+  ],
+  "reference_images": [
+    {
+      "file": "anh-tham-chieu/01-lang-gia-long.jpg",
+      "subject_current_identification": "Lăng Gia Long",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 4,
+      "pdf_page_1_based": 4,
+      "caption_in_source": "The mural of Gia Long Mausoleum.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        414,
+        459
+      ],
+      "sha256": "ec421a3aa12eeef436c8341733afc2245680654494795c713cb3d0899dcb5cb1",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": null
+    },
+    {
+      "file": "anh-tham-chieu/02-lang-minh-mang.jpg",
+      "subject_current_identification": "Lăng Minh Mạng",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 5,
+      "pdf_page_1_based": 4,
+      "caption_in_source": "The mural of Minh Mạng Mausoleum.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        628,
+        705
+      ],
+      "sha256": "9f0009c57d5a47ab113f11d7e6f5840075c7ad63a91db0f27d469e3a87c9bf52",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": null
+    },
+    {
+      "file": "anh-tham-chieu/03-lang-thieu-tri.jpg",
+      "subject_current_identification": "Lăng Thiệu Trị",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 6,
+      "pdf_page_1_based": 5,
+      "caption_in_source": "The mural of Thiệu Trị Mausoleum.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        589,
+        640
+      ],
+      "sha256": "c8866a1b52f3285817373f77df032b41a24bf2cde5ed83ee4846e5a018cf582a",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": null
+    },
+    {
+      "file": "anh-tham-chieu/04-lang-tu-duc.jpg",
+      "subject_current_identification": "Lăng Tự Đức",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 7,
+      "pdf_page_1_based": 5,
+      "caption_in_source": "The mural of Tự Đức Mausoleum.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        584,
+        653
+      ],
+      "sha256": "a815d494c1f678f451d45a4eeec2a85a5a2663d55d141bdd52ab7097f33f7af3",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": null
+    },
+    {
+      "file": "anh-tham-chieu/05-lang-dong-khanh.jpg",
+      "subject_current_identification": "Lăng Đồng Khánh",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 8,
+      "pdf_page_1_based": 6,
+      "caption_in_source": "The mural of Đồng Khánh Mausoleum 1.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        492,
+        730
+      ],
+      "sha256": "f9b1ae1d0b23ba74d581fb6e7f72300234fdeede7068d9010468afcb3cd31995",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": null
+    },
+    {
+      "file": "anh-tham-chieu/06-lang-kien-phuc.jpg",
+      "subject_current_identification": "Lăng Kiến Phúc",
+      "source": "nguon/nguyen-thi-minh-hue-2022-revised-ms.pdf",
+      "figure": 9,
+      "pdf_page_1_based": 6,
+      "caption_in_source": "The mural of Đồng Khánh Mausoleum 2.",
+      "credit_in_source": "Photo: Author",
+      "author_metadata": "Nguyễn Thị Minh Huế, theo metadata DOI/Crossref",
+      "pixel_dimensions": [
+        429,
+        646
+      ],
+      "sha256": "28fdc989216c773e4f8a159581b0602b13245ee7936e069a6ecf342da338e270",
+      "transformation": "Trích xuất trực tiếp đối tượng ảnh JPEG bằng pypdf; không vẽ lại, đổi màu hoặc cắt bổ sung.",
+      "public_reuse_permission": "Chưa xác minh; chỉ dùng tham chiếu nội bộ.",
+      "caption_warning": "Nhãn gốc đã lỗi thời; nhận diện Kiến Phúc theo Minh Tự 2023."
+    }
+  ],
+  "unavailable_sources": [
+    {
+      "url": "https://journalarjass.com/index.php/ARJASS/article/view/345",
+      "result": "HTTP 403; metadata DOI lấy được từ Crossref; đọc bản thảo sửa chữa, không nhận là bản xuất bản cuối."
+    },
+    {
+      "url": "https://journalarjass.com/index.php/ARJASS/article/download/30298/56844",
+      "result": "HTTP 403; không lưu trang lỗi."
+    },
+    {
+      "url": "https://tuoitre.vn/bi-an-tranh-tuong-cung-an-dinh-9865.htm",
+      "result": "Không trả nội dung bài đọc được; không tính là xác minh mới."
+    },
+    {
+      "url": "https://hue.gov.vn/Du-khach/Thong-tin-du-khach/Kham-pha-Hue/tb/Lang-Dong-Khanh-Tu-Lang-503980",
+      "result": "Chỉ đọc được khung giao diện, không dùng làm chứng cứ mới."
+    },
+    {
+      "url_pattern": "https://eticket.hueworldheritage.org.vn/diem-den/lang-vua-*",
+      "result": "Chỉ nhận khung ứng dụng, chưa xác minh các route này; không dùng hoặc đưa link vào hồ sơ tri thức."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Công trường Vạn Niên và biến động Chày Vôi năm 1866
+
+**Liên hệ tour:** `s0` (tên Vạn Niên Cơ, Khiêm Cung), `s1` (con người sau cảnh quan), `s2` (đọc Khiêm Cung Ký). Đây là lịch sử lao động và tranh chấp kế vị, không chỉ một giai thoại giải thích chữ “Khiêm”.
+
+## Công trường và lời oán thán
+
+Tự Đức chọn đất Dương Xuân Thượng năm 1864 để dựng sinh phần đồng thời làm nơi nghỉ. Nghiên cứu của Phan Thanh Hải nêu khoảng **3.000 binh lính và thợ** được huy động; dự tính sáu năm, hai người điều hành Nguyễn Văn Chất và Lê Văn Xa xin rút còn ba năm. Ông liên hệ điều kiện lao động khắc nghiệt với câu dân gian “Vạn Niên là Vạn Niên nào / Thành xây xương lính, hào đào máu dân”. Đây là lời ca dao được nghiên cứu dẫn lại, không phải thống kê số thương vong hay bản lời khai của từng người thợ. [Phan Thanh Hải, HUSTA, 2022](https://husta.vn/lang-vua-tu-duc).
+
+Việc rút thời hạn không phải nguyên nhân **duy nhất** của biến động. Trung tâm Lưu trữ quốc gia I giới thiệu Đoàn Hữu Trưng (Đoàn Trưng), quê An Truyền, là con rể Tùng Thiện Vương Miên Thẩm; cùng hai em Đoàn Tư Trực, Đoàn Hữu Ái, ông dùng chùa Pháp Vân làm nơi hội họp. Mục tiêu chính trị được nguồn lưu trữ nêu là phế Tự Đức, đưa Đinh Đạo (Nguyễn Phúc Ưng Đạo, con Hồng Bảo) lên ngôi. Tức là có cả lực lượng lao động bất mãn **và** một mạng lưới muốn thay người trị vì; không giản lược cuộc nổi dậy thành một cuộc đình công thuần túy. [Trung tâm Lưu trữ quốc gia I, Chử Hằng – Lê Thông, 2017](https://www.archives.org.vn/bai-viet/tai-lieu-luu-tru-ve-cuoc-khoi-nghia-duoi-thoi-tu-duc-mang-ten-%E2%80%9Cloan-chay-voi%E2%80%9D.htm); [Phan Thanh Hải](https://husta.vn/lang-vua-tu-duc).
+
+## Từ Vạn Niên vào kinh thành
+
+Bài lưu trữ dẫn *Đại Nam thực lục*: lực lượng đến công sở Vạn Niên tìm đốc công Nguyễn Văn Chất, lấy **chày giã vôi** của binh phu làm vũ khí, rồi kéo vào thành. Bản văn mà Trung tâm trích thuật ghi rạng sáng hôm sau nhóm hơn 100 người tới Ngọ Môn, Tả Tuyên Môn và bị quân thị vệ chặn bắt. Con số “hơn 100” thuộc **đoạn ghi về lực lượng vào cửa thành**, còn “3.000” là quy mô binh lính/thợ ở công trường theo nghiên cứu; không nói cả 3.000 người đều vào Ngọ Môn hoặc đều bị xử tử. [Trung tâm Lưu trữ quốc gia I, dẫn *Đại Nam thực lục* và tài liệu Nha Kinh lược Bắc Kỳ](https://www.archives.org.vn/bai-viet/tai-lieu-luu-tru-ve-cuoc-khoi-nghia-duoi-thoi-tu-duc-mang-ten-%E2%80%9Cloan-chay-voi%E2%80%9D.htm); [Phan Thanh Hải](https://husta.vn/lang-vua-tu-duc).
+
+Các bài thứ cấp ghi ngày khác nhau: bài lưu trữ chép ngày 8–9 tháng 8 năm 1866 theo sử triều Nguyễn, trong khi Phan Thanh Hải ghi đêm 16 rạng 17/8/1866; một số bài khác quy đổi sang tháng 9 dương lịch. Chưa đối chiếu bản gốc lịch pháp và từng trang sử để giải quyết chênh lệch, nên khi kể tại tour chỉ dùng **năm 1866**, tránh gắn một ngày dương lịch chắc chắn cho cả chuỗi sự kiện. [Trung tâm Lưu trữ quốc gia I](https://www.archives.org.vn/bai-viet/tai-lieu-luu-tru-ve-cuoc-khoi-nghia-duoi-thoi-tu-duc-mang-ten-%E2%80%9Cloan-chay-voi%E2%80%9D.htm); [Phan Thanh Hải](https://husta.vn/lang-vua-tu-duc).
+
+## Sau cuộc nổi dậy: nhiều số phận, không chỉ tên vua
+
+Phan Thanh Hải ghi những người cầm đầu bị xử tử; Nguyễn Văn Chất và Lê Văn Xa bị cách chức; sau hơn một tháng gián đoạn, Phan Huy Vịnh, Lê Bá Thận và Nguyễn Lâm tiếp nhận, phủ dụ lính thợ quay lại công trường. Hồ sơ Bộ Lễ được Trung tâm Lưu trữ quốc gia I công bố cho biết triều đình chuẩn bị yến tiệc nhân lễ khánh thành Khiêm Cung năm 1867. Buổi khánh thành không xóa đi câu chuyện lao dịch đã tạo nên khu vườn này. [Phan Thanh Hải](https://husta.vn/lang-vua-tu-duc); [Trung tâm Lưu trữ quốc gia I, “Khiêm Lăng”](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm).
+
+Một Châu bản mà Trung tâm Lưu trữ quốc gia I dẫn cho thấy hậu quả còn kéo dài sang **thân thuộc** người bị kết tội. Bản xét xử tháng 12 năm Tự Đức 19 (1866) liệt kê mười người con/em/cháu dưới 15 tuổi, dự định giao quản thúc chờ đến tuổi xét lại; các bản ghi tiếp sau cho thấy nhiều trường hợp bị giam, đi đày, làm nô bộc, được đổi án hoặc bị truy bắt. Các chi tiết phải hiểu như **ngôn ngữ và quyết định của triều đình trong hồ sơ**, không phải chứng cứ cho sự tham gia của những đứa trẻ vào cuộc đánh thành. Bài công bố trích Châu bản Tự Đức tập 313, tờ 163; muốn xác minh từng tên và số phận cuối cùng cần đọc bản gốc. [Trung tâm Lưu trữ quốc gia I, 2017](https://www.archives.org.vn/bai-viet/tai-lieu-luu-tru-ve-cuoc-khoi-nghia-duoi-thoi-tu-duc-mang-ten-%E2%80%9Cloan-chay-voi%E2%80%9D.htm).
+
+**Cách kể tường minh:** đứng trước lăng có thể đặt cạnh nhau ba tiếng nói khác loại: lời oán than dân gian được nhà nghiên cứu dẫn, hồ sơ triều đình gọi nhóm nổi dậy là “nghịch phạm”, và lời tự thuật của Tự Đức trên [bia Khiêm Cung Ký](../cong-trinh/bia-khiem-cung-ky.md). Mỗi nguồn có người nói, mục đích và giới hạn riêng; không ép lời tự trách trên bia thành lời thú nhận đầy đủ về tất cả bản án sau 1866.
+
+Nguồn đối chiếu: Phan Thanh Hải (2022); Trung tâm Lưu trữ quốc gia I (2017, 2022), dẫn *Đại Nam thực lục*, Châu bản và hồ sơ Nha Kinh lược Bắc Kỳ. Truy cập 2026-12-04.

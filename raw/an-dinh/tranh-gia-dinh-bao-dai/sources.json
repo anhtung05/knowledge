@@ -1,0 +1,128 @@
+{
+  "collection": "Tranh gia đình Bảo Đại tại Khải Tường",
+  "retrieved_local_date": "2026-12-04",
+  "scope": "Tài liệu nguồn thô phục vụ hồ sơ curated; không tự upload, publish hoặc ingestion.",
+  "sources": [
+    {
+      "id": "hai-trung-hau-due-nguyen-phuc-2014.html",
+      "title": "Tấm lòng với Huế của hậu duệ Nguyễn Phúc tộc (Tiếp theo và hết)",
+      "author_or_organization": "Nguyễn Phước Hải Trung / Báo Thừa Thiên Huế, nay Huế Ngày Nay",
+      "published_date": "2014-12-04",
+      "url": "https://huengaynay.vn/du-lich/di-san-van-hoa/tam-long-voi-hue-cua-hau-due-nguyen-phuc-toc-tiep-theo-va-het--9656.html",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/hai-trung-hau-due-nguyen-phuc-2014.html",
+      "bytes": 159074,
+      "sha256": "61997810a8de21da9e2146b2a21e473b2f09d636db6424f2d9226fd5530b8afe",
+      "use_and_limitations": "Lời người trực tiếp tiếp nhận; nhận tranh từ Phương Thảo năm 2011, chủ đề, dấu ngày 12-1-1953 và chữ Yết Kiêu, chất liệu được gọi là sơn dầu; giữ tranh nhận về và làm phiên bản treo. Chỉ nêu ba người con, khác mức mô tả của ảnh có năm người con. Không phải hồ sơ kiểm kê."
+    },
+    {
+      "id": "plo-tang-tranh-2011.html",
+      "title": "Gia đình cựu hoàng Bảo Đại tặng tranh quý cho Huế",
+      "author_or_organization": "M. Phương / Pháp Luật TP.HCM",
+      "published_date": "2011-09-05",
+      "url": "https://plo.vn/gia-dinh-cuu-hoang-bao-dai-tang-tranh-quy-cho-hue-post79967.html",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/plo-tang-tranh-2011.html",
+      "bytes": 145956,
+      "sha256": "460df5ed48e3eb7df40ef5e354edf95f8bad206191b51478f264828db27f87ed",
+      "use_and_limitations": "Tin dẫn ông Mai Xuân Minh; xác nhận nhận tranh gia đình năm 2011, dự định đưa tới Khải Tường. Gọi tranh lụa khổ lớn, khác lời người tiếp nhận. Không nêu tên người hiến tặng hoặc dấu ngày trên tranh."
+    },
+    {
+      "id": "dantri-trung-bay-2012.html",
+      "title": "Tái hiện lại nơi ở xưa gia đình vua Bảo Đại sau năm 1945 tại Huế",
+      "author_or_organization": "Đại Dương / Dân trí",
+      "published_date": "2012-06-10",
+      "url": "https://dantri.com.vn/giai-tri/tai-hien-lai-noi-o-xua-gia-dinh-vua-bao-dai-sau-nam-1945-tai-hue-1339629456.htm",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/dantri-trung-bay-2012.html",
+      "bytes": 553593,
+      "sha256": "a5a5bd2d879f1b76d3c844b65209c72caf92523aa09933d447b809326e52bf3e",
+      "use_and_limitations": "Tường thuật mở trưng bày 09/06/2012, xác nhận tranh được gia đình tặng năm 2011. Bài và chú thích ảnh đọc được, nhưng ảnh riêng năm 2012 trả 404. Thứ tự ảnh không thay sơ đồ vị trí treo."
+    },
+    {
+      "id": "dantri-100-nam-an-dinh-2017.html",
+      "title": "Cung An Định 100 năm tuổi và vẻ đẹp cổ kính Á - Âu đậm nét",
+      "author_or_organization": "Đại Dương / Dân trí",
+      "published_date": "2017-11-23",
+      "url": "https://dantri.com.vn/van-hoa/cung-an-dinh-100-nam-tuoi-va-ve-dep-co-kinh-a-au-dam-net-20171123151856352.htm",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/dantri-100-nam-an-dinh-2017.html",
+      "bytes": 535524,
+      "sha256": "9f1c7b4b8b94c48341f385a1ed6b47ca2934a794211e4f10149081d4934a0a60",
+      "use_and_limitations": "Nguồn ảnh bản trưng bày đã xem; thấy người mẹ và năm người con dưới chân dung một người đàn ông. Bài chỉ chú thích chung là ảnh gia đình cựu hoàng; không định danh từng vị trí hoặc số kiểm kê."
+    },
+    {
+      "id": "doanh-nghiep-viet-nam-dang-lai-2020.html",
+      "title": "Cung An Định hơn 100 năm tuổi và vẻ đẹp cổ kính Á - Âu đậm nét",
+      "author_or_organization": "Theo Đại Dương / Dân trí; Doanh nghiệp Việt Nam đăng lại",
+      "published_date": "2020-09-21",
+      "url": "https://doanhnghiepvn.vn/kham-pha/cung-an-dinh-hon-100-nam-tuoi-va-ve-dep-co-kinh-a-au-dam-net/20200920084553177",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/doanh-nghiep-viet-nam-dang-lai-2020.html",
+      "bytes": 103773,
+      "sha256": "c7c66a83acac1b6c0f9fa9737c828b95d694f0c2d9815ffaaef316e21af19b2e",
+      "use_and_limitations": "Cùng bài và ảnh của Dân trí 2017; không tính là xác nhận độc lập hoặc một lần chụp mới năm 2020."
+    },
+    {
+      "id": "bao-tang-nam-phuong-gia-dinh-2011.html",
+      "title": "Cuộc sống gia đình của Nam Phương hoàng hậu",
+      "author_or_organization": "Bảo tàng Lịch sử Quốc gia",
+      "published_date": "2011-11-25",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/2001/65876/cuoc-song-gia-djinh-cua-nam-phuong-hoang-hau.html",
+      "retrieved_local_date": "2026-12-04",
+      "archived_at_utc": "2026-12-03T19:47:28.679491+00:00",
+      "local_file": "nguon/bao-tang-nam-phuong-gia-dinh-2011.html",
+      "bytes": 52292,
+      "sha256": "841816ff9879db782eed5858f76224d67194240e36816c985afde7c48908b9c3",
+      "use_and_limitations": "Nguồn tiểu sử, ảnh gia đình; danh sách năm người con. Viết Bảo Thăng ở một chú thích. Không phải nguồn định danh các khuôn mặt của bức tranh Khải Tường."
+    }
+  ],
+  "reference_images": [
+    {
+      "file": "anh-tham-chieu/tranh-gia-dinh-bao-dai-dantri-2017.jpg",
+      "source_page": "https://dantri.com.vn/van-hoa/cung-an-dinh-100-nam-tuoi-va-ve-dep-co-kinh-a-au-dam-net-20171123151856352.htm",
+      "image_url": "https://icdn.dantri.com.vn/2017/100-nam-cung-an-dinh-hue-22-1511411738769.jpg",
+      "credit": "Đại Dương / Dân trí",
+      "caption_in_source": "Bức ảnh gia đình cựu hoàng Bảo Đại",
+      "article_published_date": "2017-11-23",
+      "retrieved_local_date": "2026-12-04",
+      "format": "JPEG",
+      "pixel_dimensions": [
+        576,
+        1024
+      ],
+      "bytes": 191375,
+      "sha256": "b386a95b351ab3558b268320ce30c60588e684dab92febf10395200a297570e7",
+      "transformations": "Không; lưu nguyên byte ảnh gốc đã tải và đã xem.",
+      "observed_content": "Nhóm sáu người ở lớp dưới (một người mẹ, năm người con), một chân dung phía trên; chưa định danh từng trẻ theo vị trí.",
+      "rights": "Chưa có giấy phép tái xuất công khai; tham chiếu nội bộ và dẫn nguồn.",
+      "cautions": "Ảnh chụp xiên, có phản sáng; không đọc chắc chữ ký/ngày; không cho số phòng hoặc kiểm kê."
+    }
+  ],
+  "open_questions": [
+    "Tác giả và người thực hiện phiên bản chưa xác định.",
+    "Chất liệu: tin 2011 gọi lụa, lời người tiếp nhận 2014 gọi sơn dầu.",
+    "Nguồn 2014 chỉ kể ba người con; ảnh 2017 có năm người con. Chưa có đối chiếu hồ sơ gốc–phiên bản kèm ảnh.",
+    "Ngày 12-1-1953 theo lời người tiếp nhận; không tự xác nhận bằng ảnh tham chiếu.",
+    "Chưa xác minh vị trí treo, số kiểm kê và tình trạng hiện vật năm 2026."
+  ],
+  "not_used_as_evidence": [
+    {
+      "item": "Tin VOH về ảnh mẹ và các con",
+      "reason": "Không lấy được đúng nội dung bài theo URL đã thử; không dùng để định danh hoặc gán người hiến tặng."
+    },
+    {
+      "item": "Ảnh rời trong bài Dân trí năm 2012",
+      "reason": "URL ảnh trả 404; chỉ sử dụng bài và chú thích, không tuyên bố đã xem ảnh năm 2012."
+    },
+    {
+      "item": "PDF ấn phẩm bảo tàng và sách hồi ức tìm qua web",
+      "reason": "Không tải được bản nguồn xác thực; không dùng hoặc tuyên bố đã đọc các PDF này."
+    }
+  ]
+}
