@@ -100,7 +100,8 @@ Những bài dưới đây là **hồ sơ có trước, chưa được rà soát
 - [Khảo cổ, hiện vật và tư liệu](di-vat/khao-co-va-tu-lieu.md)
 - [Nhân vật, tín ngưỡng và lễ hội](van-hoa/nhan-vat-tin-nguong-le-hoi.md)
 - [Bảo tồn và phát huy](bao-ton/bao-quan-va-phat-huy.md)
-- [Chùa Linh Ứng Ngũ Hành Sơn](../chua-linh-ung-ngu-hanh-son/tong-quan.md)
+- [Danh sách các điểm trong Ngũ Hành Sơn](dia-diem-tham-quan.md).
+- [Chùa Linh Ứng Ngũ Hành Sơn](thuy-son/chua-linh-ung-ngu-hanh-son/tong-quan.md)
 
 ## Nguồn
 

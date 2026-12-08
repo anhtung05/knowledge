@@ -1,13 +1,13 @@
 # Nguồn thô — Ngũ Hành Sơn và chuyên đề Thủy Sơn
 
-Đợt thu thập **08/12/2026** theo ngày máy tại Việt Nam; thời điểm tải UTC trong manifest là **07/12/2026**. Phạm vi: tổng quan toàn danh thắng và quan hệ các cụm địa điểm, làm nền để đào sâu sau. Không nhập dữ liệu vào chatbot hoặc xuất bản corpus trong đợt này.
+Đợt thu thập đầu tiên **08/12/2026** theo ngày máy tại Việt Nam, tải từ **07/12/2026 UTC**; các nguồn chuyên đề sau đó tải **08/12/2026 UTC**. Phạm vi: tổng quan toàn danh thắng và các chuyên đề Thủy Sơn. Không nhập dữ liệu vào chatbot hoặc xuất bản corpus trong đợt này.
 
 - Bài được cập nhật: [Danh thắng Ngũ Hành Sơn — tổng quan](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/tong-quan.md).
-- [Manifest tải nguồn](manifest.json): **41 nguồn**, gồm 10 nguồn tổng quan và **31 nguồn bổ sung Thủy Sơn**; có URL yêu cầu/URL cuối nếu có, trạng thái HTTP, thời điểm, đường dẫn, số byte và SHA-256. `citation_number` dùng chung trong tổng quan mới và năm bài chuyên đề Thủy Sơn, không phải số chú thích của các hồ sơ cũ.
-- **40 bản gốc HTTP:** 39 HTML và 1 PDF; thêm **1 bản trích văn bản MOWCAP** được ghi nhãn riêng. Bốn phản hồi gzip giữ cả bytes vận chuyển `.html.gz` và HTML giải nén, không tính thành nguồn độc lập.
+- [Manifest tải nguồn](manifest.json): **62 mục**, gồm 10 nguồn tổng quan, **31 nguồn Thủy Sơn ban đầu**, 4 bài Tam Thai, 6 bài Huyền Không, 2 phóng sự ảnh đại tự Linh Nham, 3 bài Hoa Nghiêm, **4 bài Vân Thông/Vọng Hải** và **2 bài Linh Nham bổ sung**; có URL yêu cầu/URL cuối nếu có, trạng thái HTTP, đường dẫn, số byte và SHA-256. Các bản **48–52, 58–61** không ghi được giờ phản hồi chính xác nên để `archived_at_utc: null`. Số dẫn nguồn **45** của hồ sơ Tam Thai chỉ có URL tra trực tuyến, không có bản lưu và không nằm trong manifest.
+- **61 bản gốc HTTP:** 60 HTML và 1 PDF; thêm **1 bản trích văn bản MOWCAP** được ghi nhãn riêng. Bốn phản hồi gzip giữ cả bytes vận chuyển `.html.gz` và HTML giải nén, không tính thành nguồn độc lập.
 - Tên bài, tác giả/cơ quan, ngày bài và giới hạn nằm ở bảng dưới. Bản nguồn giữ nguyên, không sửa lỗi nội dung của cơ quan phát hành. Không tải toàn bộ website, ảnh minh họa hay các phụ lục chỉ được nhắc nhưng chưa có trong tệp.
 
-**Đào sâu Thủy Sơn:** [danh mục nguồn 11–41, người viết/người được dẫn và giới hạn](thuy-son.md); [bộ tra cứu từng chùa và hang](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/tong-quan.md); [nhân vật, người kể và chuyên gia](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/nhan-vat-va-loi-ke.md); [du lịch, vé và tư vấn tham quan](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/du-lich-va-tham-quan.md). Phần bảng dưới giữ phạm vi 10 nguồn tổng quan ban đầu; giới hạn cuối bài mô tả đợt tổng quan, phần cập nhật Thủy Sơn đọc theo hồ sơ riêng.
+**Đào sâu Thủy Sơn:** [danh mục nguồn 11–63, người viết/người được dẫn và giới hạn](thuy-son.md); [bộ tra cứu từng chùa và hang](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/tong-quan.md); [nhân vật, người kể và chuyên gia](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/nhan-vat-va-loi-ke.md); [du lịch, vé và tư vấn tham quan](../../curated/vi/DaNang/dia-diem/danh-thang-ngu-hanh-son/thuy-son/du-lich-va-tham-quan.md). Phần bảng dưới giữ phạm vi 10 nguồn tổng quan ban đầu; giới hạn cuối bài mô tả đợt tổng quan, phần cập nhật Thủy Sơn đọc theo hồ sơ riêng.
 
 ## Danh mục và nội dung đã dùng
 
@@ -32,7 +32,7 @@ Số trang PDF đếm từ trang đầu tệp tải được; số in là số n
 | --- | --- |
 | 1 / 3 | Tóm tắt và giá trị bộ ma nhai |
 | 3 / 5 | Tư cách pháp lý, dẫn xếp hạng năm 2018 |
-| 4–5 / 6–7 | Danh mục và nhóm văn bản, phân bố |
+| 4–5 / 6–7 | Danh mục và nhóm văn bản, phân bố; trang 5 / số in 7 ghi hai văn khắc Linh Nham bị xi măng phủ, chưa rõ nội dung |
 | 6 / 8 | *Phổ Đà sơn Linh trung Phật*, 1640 |
 | 7 / 9 | Văn khắc Vân Thông, 1631 |
 | 8–9 / 10–11 | Bối cảnh lịch sử, Minh Mạng và mốc ban tên 1837 |

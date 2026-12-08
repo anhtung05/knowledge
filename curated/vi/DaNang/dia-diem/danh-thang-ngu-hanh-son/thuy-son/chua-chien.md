@@ -37,7 +37,7 @@
 - **Trông giữ và sở hữu:** VnExpress dẫn **Thích Thanh Mãn** về bảo quản, dẫn **Lê Quang Tươi**, khi đó Trưởng ban, nói hiện vật thuộc nhà chùa. Đây là lời báo dẫn tại năm 2015, không phải giấy sở hữu hoặc xác nhận người đang quản lý năm 2026. Không công bố mô tả bố trí bảo vệ như chỉ dẫn hiện thời. [^32]
 - **Tư cách “bảo vật”:** An Dy dẫn **Huỳnh Đình Quốc Thiện**, khi đó Phó Giám đốc Bảo tàng Đà Nẵng, nói hướng nghiên cứu–thẩm định để **đề xuất** công nhận; VnExpress nêu hồ sơ trình tháng 11/2014. Chưa có quyết định công nhận trong bộ nguồn, nên không nâng thành danh hiệu **Bảo vật quốc gia**. Chưa tìm thấy mã kiểm kê kim bài. [^31][^32]
 
-**Tên nhà sư chưa được tự hợp nhất:** bài 2013 ghi **Thích Hạnh Mãn**, bài 2015 ghi **Thích Thanh Mãn**; dù cùng kể về kim bài, chưa có hồ sơ nhân thân để kết luận là lỗi đánh máy hoặc cùng một người. Mốc trùng tu **1992** trong VnExpress khác **1995** trong bài chùa năm 2012; có thể là nhiều đợt nhưng chưa kiểm hồ sơ. [^11][^31][^32]
+**Tên nhà sư chưa được tự hợp nhất:** bài 2013 và nghiên cứu Giác Ngộ **2025** ghi **Thích Hạnh Mãn** trụ trì; VnExpress 2015 ghi **Thích Thanh Mãn**, bài Lê Gia Lộc cùng năm ghi **Thích Huệ Mãn**. Chưa có hồ sơ nhân thân hoặc đính chính để tự sửa tên; nguồn 2025 là xác nhận gần nhất đã tìm thấy, không phải xác nhận chức danh năm 2026. Xem [hồ sơ trụ trì](chua-tam-thai/nhan-vat/chu-tri-va-nguoi-lien-quan.md). Mốc trùng tu **1992** trong VnExpress khác **1995** trong bài chùa năm 2012; có thể là nhiều đợt nhưng chưa kiểm hồ sơ. [^11][^31][^32][^42][^46]
 
 ### Trụ đá, tranh trao tặng và lớp nhân vật trước triều Nguyễn
 
@@ -46,7 +46,7 @@
 - **Hưng Liên Quả Hoằng và Thạch Liêm Thích Đại Sán:** chương 22 *Việt Nam Phật giáo sử luận* trên Làng Mai đặt cả hai trong dòng **Tào Động**, nói Hưng Liên là đệ tử Thạch Liêm; Thạch Liêm viếng năm **1695**, có *Du Tam Thai Sơn* và thơ vịnh. Chương gọi Hưng Liên là người khai sơn, trong khi nguồn khác đặt chùa trước đó; không ghép thành năm lập 1630 do chính Hưng Liên thực hiện. Các nhận định “có lẽ”, “có thể” về người đưa dòng thiền vào Đàng Trong hoặc người dựng tháp Phổ Đồng vẫn là giả thuyết của sách. Chưa tự khảo nguyên *Hải ngoại kỷ sự*. [^38]
 - **Công chúa ẩn tu:** bài **Võ Hà/Đà Nẵng Cuối tuần**, quản lý đăng lại **11/09/2017**, dẫn **Nguyễn Công Thuần** đề xuất nhận diện là **Nguyễn Phúc Ngọc Ngôn**, nhưng chính bài thừa nhận thế phả/gia phả không ghi việc bà đi tu. Bài còn kể chuyển từ Tam Thai sang hang ở **Dương Hỏa Sơn**; không biến địa điểm sau thành hang trên Thủy Sơn. Tên **Ngọc Lan** ở nguồn khác không được tự ghép thành tên khác của Ngọc Ngôn. [^41]
 
-**Gợi ý tìm hiểu:** chú ý quan hệ quốc tự–triều đình, biển niên hiệu và các lớp trùng tu; không chạm kim bài hoặc xem mọi tượng trong chùa là tượng thế kỷ XVII. [Hồ sơ địa điểm đã có](../../chua-tam-thai/tong-quan.md).
+**Gợi ý tìm hiểu:** chú ý quan hệ quốc tự–triều đình, biển niên hiệu và các lớp trùng tu; không chạm kim bài hoặc xem mọi tượng trong chùa là tượng thế kỷ XVII. [Hồ sơ địa điểm đã có](chua-tam-thai/tong-quan.md).
 
 <a id="linh-ung"></a>
 ## Chùa Linh Ứng — chùa Ngoài
@@ -72,7 +72,7 @@ Nguồn 34 nói bệ chuyển từ Tàng Chơn trong quá trình tu sửa miếu
 
 **Bảo Đài là tên người hay tên chùa?** **Ngọc Hà/Báo Đà Nẵng**, quản lý đăng lại **09/04/2019**, thuật kết quả nhóm **Thích Không Nhiên**: đọc *Nam Bảo Đài hinh bi* và *Ngũ Hành Sơn lục* để nhận diện **Bảo Đài là tên chùa**, người lập là **Pháp Tràng Quang Chánh**, liên hệ chùa Thái Bình. Khác bài chùa 2012 kể Quang Chánh “hiệu Bảo Đài”. Đây là **bất đồng sử thuật có ảnh hưởng tới nhân vật**, không xóa một cách gọi rồi tuyên bố đã giải quyết; chưa đọc đủ bản chép và sử liệu nhóm dùng. Xem [bia ở Tàng Chơn](hang-dong.md#tang-chon). [^13][^36]
 
-**Gợi ý tìm hiểu:** đọc biển đề trước, rồi phân biệt chùa, tháp và Tàng Chơn; không dùng chức danh/trụ trì ở bài 2012 như danh bạ hiện hành. [Hồ sơ địa điểm đã có](../../chua-linh-ung-ngu-hanh-son/tong-quan.md).
+**Gợi ý tìm hiểu:** đọc biển đề trước, rồi phân biệt chùa, tháp và Tàng Chơn; không dùng chức danh/trụ trì ở bài 2012 như danh bạ hiện hành. [Hồ sơ địa điểm đã có](chua-linh-ung-ngu-hanh-son/tong-quan.md).
 
 <a id="tu-tam"></a>
 ## Chùa Từ Tâm
@@ -125,7 +125,7 @@ Bài 2025 liên hệ thơ **Ngân Vịnh** tưởng nhớ **mẹ Nguyễn Thị 
 <a id="vong-hai-dai"></a>
 ### Vọng Hải Đài — tách khỏi Vọng Giang Đài
 
-Ở phía đông, liên hệ **Linh Ứng**, chức năng ngắm biển; nguồn 40 cũng ghi bia và cùng niên khoản Minh Mạng 18, tháng 7. Chưa có bản đọc ảnh độc lập hoặc mã kiểm kê từng bia. Câu chuyện chủ đạo là **triều Nguyễn đề danh cảnh quan**, không tự gắn một chuyến ngự giá cụ thể vào ngày dựng nếu nguồn chỉ cho năm/tháng trên bia. [^13][^40]
+Ở **sườn đông Hạ Thai**, cạnh Linh Ứng và tháp Xá Lợi theo bài Ban Quản lý 2009; nguồn 40 ghi **bia dựng trên đế**, tên đài và niên khoản Minh Mạng 18, tháng 7 (1837). Bài 2009 lại lẫn “Vọng Giang Đài chu vi 07m” và diễn sai niên hiệu thành **ngày 18, ngày rằm**; không nhập chu vi/ngày ấy. Ảnh bia của bài không đủ nét để tự đọc, chưa có mã kiểm kê. Câu chuyện chủ đạo là **triều Nguyễn đề danh cảnh quan**, không suy vua trực tiếp khắc bia hoặc xây cả đài vào đúng ngày dựng. [^13][^40][^60] [Hồ sơ Vọng Hải và ảnh nguồn](vong-hai-dai/tong-quan.md).
 
 **Tháp Xá Lợi và người xây dựng thời hiện đại:** bài Linh Ứng 2012 gắn **Thích Thiện Nguyện** với trùng tu chùa và xây tháp, trong khi **Lê Viết Dũng** là người viết/thuyết minh bài tháp, không phải nghệ nhân tạo toàn bộ tượng. Chưa có tên người tạc từng tượng, mã kiểm kê hoặc giám định xá lợi; không đổi hệ tượng thờ các tầng thành “sưu tập cổ vật thời Nguyễn”. [^13][^23]
 
@@ -149,3 +149,6 @@ Bài 2025 liên hệ thơ **Ngân Vịnh** tưởng nhớ **mẹ Nguyễn Thị 
 [^38]: Làng Mai — [*Việt Nam Phật giáo sử luận*, chương 22](https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/viet-nam-phat-giao-su-luan/chuong-22-thien-phai-lam-te-va-phat-giao-dang-trong/), mục Quốc sư Hưng Liên/Thiền sư Thạch Liêm; chưa xác minh ngày đăng và ấn bản của bản web.
 [^40]: **Tổ Quảng bá du lịch/Ban Quản lý** — [Các văn bia cổ và kí tự…](https://nguhanhson.org/news/quan-the-ngu-hanh-son/van-hoa-lich-su/cac-vn-bia-c-va-ki-t-ti-danh-thng-ng-hanh-sn/), 30/10/2012; tranh phiên bản, hai bia đài; giữ bất đồng niên đại Vân Thông với nguồn hồ sơ.
 [^41]: **Võ Hà/Đà Nẵng Cuối tuần**, Ban Quản lý đăng lại — [Chuyện em gái vua Minh Mạng đến tu tại Ngũ Hành Sơn](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-bao/chuyen-em-gai-vua-minh-m-ng-den-tu-tai-ngu-hanh-son/), 11/09/2017 trên trang đăng lại; giả thuyết Nguyễn Công Thuần, các lời du ký dẫn tầng hai.
+[^42]: Thích Đồng Dưỡng, Trần Thanh Hoàng Phúc — [Nghiên cứu về tháp Đại sư Phổ Bảo – chùa Chúc Thánh](https://giacngo.vn/nghien-cuu-ve-thap-dai-su-pho-bao-chua-chuc-thanh-post76636.html), *Nguyệt san Giác Ngộ* 352, đăng 04/08/2025, chú thích (23)–(24).
+[^46]: Lê Gia Lộc/Đà Nẵng cuối tuần, BQL đăng lại — [“Quả tim lửa” ở quốc tự Tam Thai](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-viet/qqu-tim-laq-quc-t-tam-thai/), 21/03/2015.
+[^60]: Ban Quản lý — [Vọng Hải Đài](https://nguhanhson.org/news/quan-the-ngu-hanh-son/van-hoa-lich-su/vng-hi-ai/), 30/10/2009; vị trí và ảnh bia, có lỗi trong câu chu vi/ngày.

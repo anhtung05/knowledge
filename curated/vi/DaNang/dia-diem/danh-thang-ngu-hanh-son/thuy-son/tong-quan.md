@@ -10,10 +10,10 @@ Biên soạn, đối chiếu ngày **08/12/2026**. Phạm vi là **ngọn Thủy
 
 | Nhóm không gian theo Ban Quản lý | Chùa, công trình | Hang động |
 | --- | --- | --- |
-| **Thượng Thai**, phía tây bắc | [Tam Thai](chua-chien.md#tam-thai), [Tam Tôn](chua-chien.md#tam-ton), [Từ Tâm](chua-chien.md#tu-tam), [Vọng Giang Đài](chua-chien.md#vong-giang-dai) | [Hoa Nghiêm](hang-dong.md#hoa-nghiem), [Huyền Không](hang-dong.md#huyen-khong), [Linh Nham](hang-dong.md#linh-nham) |
-| **Trung Thai**, phía nam | Nhóm cổng đá/tên thắng cảnh, không phải một chùa mang tên Trung Thai | [Vân Thông](hang-dong.md#van-thong), [Thiên Long và nhóm tên hang/cổng đá](hang-dong.md#hang-khac) |
-| **Hạ Thai**, phía đông | [Linh Ứng](chua-chien.md#linh-ung), [tháp Xá Lợi](chua-chien.md#thap-xa-loi), [Vọng Hải Đài](chua-chien.md#vong-hai-dai) | [Tàng Chơn và năm hang nhỏ bên trong](hang-dong.md#tang-chon), [Ngũ Cốc](hang-dong.md#ngu-coc) |
-| **Chân Thủy Sơn** | Lối tiếp cận riêng cần kiểm tra với đơn vị quản lý | [Âm Phủ](hang-dong.md#am-phu) |
+| **Thượng Thai**, phía tây bắc | [Tam Thai](chua-tam-thai/tong-quan.md), [Tam Tôn](chua-tam-ton/tong-quan.md), [Từ Tâm](chua-tu-tam/tong-quan.md), [Vọng Giang Đài](vong-giang-dai/tong-quan.md) | [Hoa Nghiêm](dong-hoa-nghiem/tong-quan.md), [Huyền Không](dong-huyen-khong/tong-quan.md), [Linh Nham](dong-linh-nham/tong-quan.md) |
+| **Trung Thai**, phía nam | Nhóm cổng đá/tên thắng cảnh, không phải một chùa mang tên Trung Thai | [Vân Thông](dong-van-thong/tong-quan.md), [Thiên Long và nhóm tên hang/cổng đá](hang-dong.md#hang-khac) |
+| **Hạ Thai**, phía đông | [Linh Ứng](chua-linh-ung-ngu-hanh-son/tong-quan.md), [tháp Xá Lợi](thap-xa-loi/tong-quan.md), [Vọng Hải Đài](vong-hai-dai/tong-quan.md) | [Tàng Chơn và năm hang nhỏ bên trong](dong-tang-chon/tong-quan.md), [Ngũ Cốc](hang-ngu-coc/tong-quan.md) |
+| **Chân Thủy Sơn** | Lối tiếp cận riêng cần kiểm tra với đơn vị quản lý | [Âm Phủ](dong-am-phu/tong-quan.md) |
 
 Phân nhóm trên dùng bài tổng quan Ban Quản lý và bài riêng Linh Ứng; Ngũ Cốc theo bài Cổng thành phố. Đây không phải bản đồ đo đạc. Ba tên Thượng–Trung–Hạ Thai chỉ các phần/đỉnh của **núi**, không đủ cơ sở để nói chùa Tam Thai có ba tầng kiến trúc tương ứng. [^1][^13][^14]
 

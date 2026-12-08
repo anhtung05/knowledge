@@ -48,6 +48,8 @@ Toàn bảng theo **nguồn 30**, không phải phiên âm mới từ ảnh. Bà
 
 **Gợi ý tìm hiểu:** ưu tiên hai câu chuyện khác nhau: mạng lưới công đức thế kỷ XVII và một bài hát nói đầu thế kỷ XX. Tên Tiểu Cao trên hạc đá tại Huyền Không được bài nhắc riêng, không chuyển vị trí bia hát nói sang hang ấy.
 
+Bài Khánh Hòa đăng lại mô tả bia 1640 **bên trái cửa Hoa Nghiêm, cạnh tượng Quan Âm**; bài Đặng Hoàng Dương in lời ca trù và ảnh bia hát nói. Thanh Niên ghi gia đình **Heizaburo–Nguyễn Thị Chức góp 300 quan**, khác **500 quan** ở bài Nguyễn Hoàng Thân; thống kê **82 người**, **52 đơn vị cá nhân/nhóm** và **53 tín hữu** cũng chưa ghép được. Giữ các số theo từng nguồn, không tự chốt từ ảnh. [^30][^40][^55][^56][^57] [Hồ sơ Hoa Nghiêm](dong-hoa-nghiem/tong-quan.md) và [từng bia, tượng, người liên quan](dong-hoa-nghiem/co-vat/ma-nhai-va-tuong-tho.md) ghi rõ giới hạn đối chiếu.
+
 <a id="huyen-khong"></a>
 ## Động Huyền Không
 
@@ -74,7 +76,7 @@ Toàn bảng theo **nguồn 30**, không phải phiên âm mới từ ảnh. Bà
 
 Tin CAND có các mốc tuyên dương chưa thống nhất ngay trong bài, đồng thời gọi cổng vào Huyền Không là “Thiên Phước Địa” và chữ Nôm, khác các nguồn địa điểm. Chỉ dùng phần hồi ức có người kể rõ để bổ sung lớp ký ức; không dùng mở đầu ấy để đổi tên **Huyền Không Quan**, không gán mọi chiến tích/số tổn thất cho riêng lòng động, chưa chốt ngày tuyên dương từ bài này. [^24][^39]
 
-**Gợi ý tìm hiểu:** nhìn riêng ánh sáng–không gian thờ–chữ trên đá–bệ Chăm–ký ức chiến tranh. [Hồ sơ Huyền Không cũ](../../dong-huyen-khong/tong-quan.md) có các trích dẫn khảo sát trước, cần đọc cùng ghi chú đối chiếu này.
+**Gợi ý tìm hiểu:** nhìn riêng ánh sáng–không gian thờ–chữ trên đá–bệ Chăm–ký ức chiến tranh. [Hồ sơ Huyền Không](dong-huyen-khong/tong-quan.md) nay có từng khu thờ, lớp lịch sử và [danh mục hiện vật kèm ảnh nguồn](dong-huyen-khong/co-vat/tuong-bia-va-dau-tich-cham.md).
 
 <a id="tang-chon"></a>
 ## Động Tàng Chơn và năm hang nhỏ
@@ -101,7 +103,7 @@ Tin CAND có các mốc tuyên dương chưa thống nhất ngay trong bài, đ�
 - **Linga–yoni:** nguồn bảo tàng ghi lời người tại chỗ rằng mới đặt thờ mấy chục năm, gần với lời hướng dẫn viên **Đặng Hoàng Dương** ở bài Ngọc Hà 2017. Chỉ chứng minh có lời kể về **thời điểm bố trí**, không đủ định năm tạo tác và không chứng minh cả bộ còn nguyên vị trí Chăm xưa. [^19][^34]
 - **Mai Viên Nguyễn Khoa Nghi:** là người **đề danh** trong nguồn Cục Di sản, chưa có bằng chứng là người khắc bia, người dựng đài thờ hay người sáng lập chùa. [^2]
 
-**Gợi ý tìm hiểu:** ưu tiên từng bệ Chăm và từng văn khắc, phân biệt nguồn nhận định của nhà nghiên cứu, hướng dẫn viên và lời kể dân gian. Chưa có mã kiểm kê xác minh cho từng hộ pháp, linga–yoni hoặc bia, nên không tự gắn mã từ số chú thích. [Hồ sơ Tàng Chơn cũ](../../dong-tang-chon/tong-quan.md).
+**Gợi ý tìm hiểu:** ưu tiên từng bệ Chăm và từng văn khắc, phân biệt nguồn nhận định của nhà nghiên cứu, hướng dẫn viên và lời kể dân gian. Chưa có mã kiểm kê xác minh cho từng hộ pháp, linga–yoni hoặc bia, nên không tự gắn mã từ số chú thích. [Hồ sơ Tàng Chơn cũ](dong-tang-chon/tong-quan.md).
 
 <a id="van-thong"></a>
 ## Động Vân Thông
@@ -115,7 +117,9 @@ Tin CAND có các mốc tuyên dương chưa thống nhất ngay trong bài, đ�
 
 **Bổ sung hình thức và ý nghĩa văn bản:** Tổ Quảng bá du lịch năm 2012 mô tả bia cổ có trán dạng mái chùa, các ô đại tự, lòng **14 dòng**, nội dung là lời phát nguyện giữ việc thờ Phật, hướng thiện, cầu giải thoát. Bài không ghi người dịch riêng và lại đọc năm **Tân Tỵ 1641**, khác **Tân Mùi 1631** trong nguồn Cục Di sản/MOWCAP; chỉ dẫn nội dung theo bài, chưa coi là bản dịch chuẩn, chưa tái dựng chữ mờ. Nhân vật trọng tâm là **Huệ Đạo Minh** ở văn bản sớm và **Minh Mạng** ở đề danh muộn, không phải hai tác giả cùng viết năm 1837. [^2][^4][^40]
 
-**Gợi ý tìm hiểu:** đây là điểm trọng tâm cho hoạt động Phật giáo thế kỷ XVII, không chỉ leo chụp ảnh. Không tự chui qua khe hẹp chỉ vì bài cũ mô tả có thể đi; hỏi tình trạng mở tuyến và điều kiện phù hợp.
+Bài đăng lại năm 2014 kể người khảo đọc dòng cuối bia là **“Tân vị”, tháng 10** và chép **Trần Thị Thế, hiệu Từ Lễ cúng 30 quan làm tượng Phật**. Đây là cách đọc trong bài, chưa chứng minh tượng **xi măng cách cửa khoảng 5 m** được bài Ban Quản lý 2019 mô tả chính là tượng cúng thế kỷ XVII. Ảnh bản dập 2014 không đủ nét để tự đọc niên khoản; nguồn 2019 mô tả lối lên sau tượng tối, hẹp, không thay thông báo mở tuyến hiện nay. [^58][^59]
+
+**Gợi ý tìm hiểu:** phân biệt lời phát nguyện, người góp cúng, tượng đang thấy và đại tự đề tên động. Không tự chui qua khe hẹp chỉ vì bài cũ mô tả có thể đi; hỏi tình trạng mở tuyến và điều kiện phù hợp. [Hồ sơ Vân Thông, bản dịch và giới hạn nguồn](dong-van-thong/tong-quan.md).
 
 <a id="linh-nham"></a>
 ## Động Linh Nham — tên gọi động Ngọc Hoàng trong bài Ban Quản lý
@@ -124,9 +128,11 @@ Tin CAND có các mốc tuyên dương chưa thống nhất ngay trong bài, đ�
 
 **Ma nhai:** Cục Di sản thống kê **3**; đề tên **“Linh Nham Động”** gắn Minh Mạng **1837** còn rõ, **hai văn bản khác mờ không đọc được** theo hồ sơ. Chưa có cơ sở phục nguyên tên tác giả, toàn văn hoặc niên đại hai văn bản mờ. [^2]
 
-**Nhân vật có thể kể:** **Minh Mạng** gắn với đề danh; **Ngọc Hoàng, Nam Tào, Bắc Đẩu** là thần linh trong hệ thờ được Ban Quản lý thuật, không phải nhân vật dựng bia năm 1837. Chưa có người kể trực tiếp riêng cho lần chuyển thờ hoặc chuyên gia xác định niên đại tượng Linh Nham trong nguồn bổ sung. Không lấy mô tả tượng cùng tên ở Âm Phủ làm hồ sơ tượng nơi này. [^1][^2]
+**Bản đọc khác:** hồ sơ đề cử MOWCAP ghi hai bản kia **bị xi măng phủ, không rõ nội dung**; Xuân Lan (2019) thuật chúng là thơ thời Bảo Đại, còn Cục Di sản chỉ gọi mờ không đọc được. Chưa có danh mục từng mặt hoặc bản đọc đối chiếu. Bài Ngọc Hà đăng lại còn nêu **1825** cho nhóm đề tên động do Minh Mạng, khác mốc **1837** của hồ sơ và Cục Di sản đối với Linh Nham; giữ hai cách ghi theo nguồn. Bài Thanh Niên đăng lại dẫn Thích Không Nhiên về hai bản bị che, nhưng nhận định làm lộ chữ không phải kế hoạch xử lý được phê duyệt. [^2][^4][^21][^48][^62]
 
-**Gợi ý tìm hiểu:** phân biệt tên khắc, tên dân gian và thay đổi đối tượng thờ; không lấy năm 1837 làm ngày khai lập miếu Ngọc Hoàng khi nguồn không nói vậy.
+**Nhân vật có thể kể:** **Minh Mạng** gắn với đề danh; **Ngọc Hoàng, Nam Tào, Bắc Đẩu** là thần linh trong hệ thờ được Ban Quản lý thuật, không phải nhân vật dựng bia năm 1837. **Phan Bân** hồi tưởng lời mẹ kể chuyện hai vị ghi sổ Sinh–Tử tâu Ngọc Hoàng: đây là ký ức tín ngưỡng, không mô tả pho tượng cầm sổ hay niên đại thay lớp thờ. Không lấy mô tả tượng cùng tên ở Âm Phủ làm hồ sơ tượng nơi này. [^1][^2][^63]
+
+**Gợi ý tìm hiểu:** phân biệt tên khắc, tên dân gian và thay đổi đối tượng thờ; không lấy năm 1837 làm ngày khai lập miếu Ngọc Hoàng. Xem [hồ sơ Linh Nham và ảnh đại tự](dong-linh-nham/tong-quan.md), cùng [đối chiếu ba ma nhai và nơi thờ](dong-linh-nham/co-vat/ma-nhai-va-tuong-tho.md).
 
 <a id="am-phu"></a>
 ## Động Âm Phủ
@@ -152,7 +158,7 @@ Toàn bảng diễn ý bài Thái Mỹ, không phải bảng khảo sát các ph
 
 **Văn khắc:** bài thuật khảo sát của Huỳnh Hùng/Xuân Lan có nhắc Âm Phủ trong hệ nhóm cũ, còn phân bố bộ 78 của Cục Di sản tách Hoa Nghiêm, Huyền Không, Tàng Chơn, Vân Thông, Linh Nham và ba vị trí khác. Chưa đối sánh văn bản nên không tự chuyển ba bia nhóm khác vào Âm Phủ. [^2][^18][^21]
 
-**Gợi ý tìm hiểu:** phù hợp chủ đề tín ngưỡng, hiếu đạo, sự kết hợp hang tự nhiên với tượng/tiểu cảnh nhân tạo. Cân nhắc nội dung hình phạt khi đi cùng trẻ; không hứa thời gian, vé hoặc độ an toàn dựa trên bài 2022. [Hồ sơ Âm Phủ cũ](../../dong-am-phu/tong-quan.md).
+**Gợi ý tìm hiểu:** phù hợp chủ đề tín ngưỡng, hiếu đạo, sự kết hợp hang tự nhiên với tượng/tiểu cảnh nhân tạo. Cân nhắc nội dung hình phạt khi đi cùng trẻ; không hứa thời gian, vé hoặc độ an toàn dựa trên bài 2022. [Hồ sơ Âm Phủ cũ](dong-am-phu/tong-quan.md).
 
 <a id="ngu-coc"></a>
 ## Hang Ngũ Cốc
@@ -193,3 +199,11 @@ Các tên trên được giữ để tra cứu, không phải danh sách đườ
 [^37]: **Quản lý Di tích Danh thắng Ngũ Hành Sơn** — [Không gian văn hóa mùa Vu Lan và câu chuyện hiếu đạo trong Động Âm Phủ](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-viet/ngu-hanh-son-khong-gian-van-hoa-cua-mua-vu-lan-va-cau-chuyen-hieu-dao-trong-dong-am-phu/), 14/08/2026; diễn giải tín ngưỡng, không phải khảo cổ/phả hệ nhân vật.
 [^39]: **Thân Lai/Công an Nhân dân** — [Anh hùng ở Ngũ Hành Sơn 28 lần được phong dũng sĩ](https://cand.vn/anh-hung-o-ngu-hanh-son-28-lan-duoc-phong-dung-si-post603476.html), 26/04/2021; ký ức Nguyễn Văn Trí; không lấy lỗi tên cổng/loại chữ hoặc mốc tuyên dương chưa nhất quán làm kết luận.
 [^40]: **Tổ Quảng bá du lịch/Ban Quản lý** — [Các văn bia cổ và kí tự…](https://nguhanhson.org/news/quan-the-ngu-hanh-son/van-hoa-lich-su/cac-vn-bia-c-va-ki-t-ti-danh-thng-ng-hanh-sn/), 30/10/2012; miêu tả hình thức/vị trí chữ, bản dịch không nêu người dịch riêng của bia Vân Thông; giữ bất đồng 1641/1631.
+[^48]: **Ngọc Hà/Báo Đà Nẵng**, Ban Quản lý đăng lại — [Bài 2: Ngự bút vua Minh Mạng và thơ đề](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-bao/bai-2-ngu-but-vua-minh-mang-va-tho-de/), 09/04/2019; mốc 1825 cho nhóm tên động.
+[^55]: **Khánh Hòa/Báo Đà Nẵng**, Ban Quản lý đăng lại — [Nét son trên bản đồ bia ký tại Việt Nam](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-bao/net-son-tren-ban-do-bia-ky-tai-viet-nam/), 12/12/2022; vị trí bia 1640 và các hệ số khác nhau trong bài.
+[^56]: **Đặng Hoàng Dương/Ban Quản lý** — [Dấu tích Bài Ca trù tại Ngũ Hành Sơn](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-viet/dau-tich-bai-ca-tru-tai-ngu-hanh-son/), 06/08/2017; lời ca và ảnh bia.
+[^57]: **Hoàng Sơn/Thanh Niên** — [Chuyện Nhật trên đất Việt: Công đức người Nhật trên tấm bia cổ](https://thanhnien.vn/chuyen-nhat-tren-dat-viet-cong-duc-nguoi-nhat-tren-tam-bia-co-185230502103400555.htm), 03/05/2023; 300 quan khác 500 quan ở nguồn 30.
+[^58]: Ban Quản lý đăng lại — [Tấm bia xưa nhất tại Ngũ Hành Sơn](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-bao/tm-bia-xa-nht-ti-ng-hanh-sn/), 13/08/2014; bài có phiên âm/dịch bia, cuối ghi “St kiến thức ngày nay online của Nguyễn Công Thuần”, chưa rõ tác giả gốc.
+[^59]: **Tổ Quảng bá du lịch/Ban Quản lý** — [Cổng trời – nét riêng biệt ở Ngũ Hành Sơn](https://nguhanhson.org/news/vn-hoa-ngh-thut/cong-troi-net-rieng-biet-o-ngu-hanh-son/), 30/09/2019; tuyến và tượng Vân Thông.
+[^62]: **Thanh Niên**, Ban Quản lý đăng lại — [Bí ẩn Ngũ Hành Sơn: Tàng thư ẩn trên vách núi](https://nguhanhson.org/news/bi-an-ngu-hanh-son-tang-thu-an-tren-vach-nui/), 29/05/2022 trên trang đăng lại; dẫn Thích Không Nhiên về đợt khảo sát 2019 và hai bản ở Linh Nham.
+[^63]: **Phan Bân/Ban Quản lý** — [Đầu năm theo Mẹ lên chùa](https://nguhanhson.org/news/vn-hoa-ngh-thut/bai-viet/u-nm-theo-m-len-chua/), 06/12/2012; bài hồi tưởng tuổi thơ, không phải khảo sát hiện vật.
