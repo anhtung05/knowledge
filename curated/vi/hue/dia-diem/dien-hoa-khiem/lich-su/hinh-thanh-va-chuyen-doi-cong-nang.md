@@ -22,7 +22,9 @@ Các nguồn đã đọc chưa cho biết ngày cụ thể đưa từng bài v�
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Trung tâm Lưu trữ quốc gia I, Đoàn Thị Thu Thủy — [Khiêm Lăng – Lăng của hoàng đế Tự Đức](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm), 2022-01-02.
 - [2] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc/), 2022-07-14.

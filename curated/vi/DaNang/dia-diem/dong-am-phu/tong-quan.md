@@ -1,5 +1,7 @@
 # Động Âm Phủ
 
+**Bổ sung đối chiếu 08/12/2026:** xem [Âm Phủ — từng không gian, biểu tượng và giới hạn sử liệu](../danh-thang-ngu-hanh-son/thuy-son/hang-dong.md#am-phu). Phần dưới giữ trích dẫn cũ, chưa rà soát toàn văn. Chuyện thả bưởi tìm thấy ở biển là **truyền thuyết**, không phải chứng minh địa chất/thủy văn; Thiên Giới trong Âm Phủ không tự đồng nhất với lối Vân Thông trên núi.
+
 ## Khái quát và đặc điểm
 
 > Vào động Âm Phủ sẽ càng hiểu thêm triết lý nhân sinh sâu sắc về luật nhân - quả. [^1]

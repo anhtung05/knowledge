@@ -16,6 +16,8 @@ Nghị quyết 98/NQ-HĐND ghi rõ “tu bổ án thờ, tủ thờ và các đ�
 
 Hai lư xông trầm hình nghê và bốn ché rượu sứ có mã kiểm kê được công bố năm 2013 từng trưng bày trong điện. Chúng có thể tham gia không gian bài trí, nhưng nguồn báo chí không gọi từng món là bộ đồ thờ trên án nào. Không nên nhập chúng vào danh mục án thờ, tủ thờ chỉ dựa trên vị trí trưng bày. [3]
 
+Khảo cứu Trần Đức Anh Sơn năm 2003 còn nhắc bộ ấn triện ngà, xăm hường ngà và chóe pháp lam tại điện. Chúng được tách thành [hồ sơ ấn triện và chóe pháp lam](an-trien-va-choe-phap-lam.md), [xăm hường](xam-huong-bang-nga.md) để không biến danh sách cổ vật trong một không gian thành bộ đồ thờ có cùng công năng. [4]
+
 ## Các dữ kiện còn thiếu
 
 Để lập hồ sơ hiện vật hoàn chỉnh cần tối thiểu:
@@ -30,8 +32,11 @@ Khi chưa có các trường trên, bài này chỉ mô tả nhóm nội thất 
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Trung tâm Lưu trữ quốc gia I, Đoàn Thị Thu Thủy — [Khiêm Lăng – Lăng của hoàng đế Tự Đức](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm), 2022-01-02.
 - [2] HĐND tỉnh Thừa Thiên Huế — [Nghị quyết 98/NQ-HĐND](https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf), 2021-10-14.
 - [3] Thanh Niên, Bùi Ngọc Long — [Cổ vật quý tại lăng vua Tự Đức bị mất trộm](https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm), 2013-11-09.
+- [4] Trần Đức Anh Sơn — [Cổ vật trong các di tích triều Nguyễn ở Huế](https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%203/0310_Co%20vat%20trong%20cac%20di%20tich%20trieu%20Nguyen%20o%20Hue.pdf), Tạp chí Di sản văn hóa số 3, 2003, tr. 47/PDF 2.

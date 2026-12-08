@@ -12,15 +12,21 @@
 | 08/11/2013 | Vụ trộm cổ vật tại Hòa Khiêm | Hai lư nghê và ba ché bị mang khỏi hiện trường; ché thứ tư vỡ, được thu hồi. [4][5] |
 | 14/10/2021 | Phê duyệt chủ trương đầu tư dự án tu bổ phần còn lại của Lăng Tự Đức | Nghị quyết ghi chi tiết phạm vi Hòa Khiêm; tổng vốn gần 100 tỷ đồng là của toàn dự án. [6] |
 | 04/2024 | Triển khai dự án | Báo Chính phủ ghi kế hoạch đến năm 2027. [7] |
+| 25/01/2026 | Bài Huế Ngày Nay ghi Hòa Khiêm hoàn thành khoảng ba phần tư | Bài có ghi nhận cuối năm 2025; ngày đăng không phải ngày nghiệm thu. [9] |
+| 11/03/2026 | Dân trí dẫn nhà thầu: Hòa Khiêm đạt khoảng 90% | Không đồng nhất với thông tin có thể mở cửa tạm thời dành cho Minh Khiêm Đường trong cùng bài. [10] |
 | 13/08/2026 | Công bố tiến độ Hòa Khiêm khoảng 90% | Hệ khung và mái đã xong; nền, sàn, chi tiết tiếp tục hoàn thiện tại thời điểm bài báo. [8] |
 
 ## Mốc chưa xác định
 
 Các nguồn đã đọc chưa xác định chính xác ngày hoàn thành riêng Hòa Khiêm, ngày đưa bài vị vua và hoàng hậu vào điện, niên đại chế tác từng tranh gương, ngày nhập kho của cặp lư nghê và bốn ché, hoặc kết quả thu hồi năm món bị mang đi năm 2013.
 
+Hai bài tháng 3 và tháng 8 cùng nêu khoảng 90% nhưng không công bố bảng đo khối lượng cùng phương pháp; không dùng chúng để tính tốc độ thi công. Đến đợt đối chiếu 07/12/2026, mục tiêu hoàn thành cuối năm 2026 vẫn chưa có nguồn trong hồ sơ xác nhận đã đạt. [8][10]
+
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Trung tâm Lưu trữ quốc gia I — [Khiêm Lăng – Lăng của hoàng đế Tự Đức](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm), 2022-01-02.
 - [2] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc/), 2022-07-14.
@@ -30,3 +36,5 @@ Thu thập, đối chiếu: 2026-11-16.
 - [6] HĐND tỉnh Thừa Thiên Huế — [Nghị quyết 98/NQ-HĐND](https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf), 2021-10-14.
 - [7] Báo Điện tử Chính phủ — [Bảo đảm yếu tố gốc khi triển khai tu bổ, phục hồi di tích lăng Vua Tự Đức](https://baochinhphu.vn/bao-dam-yeu-to-goc-khi-trien-khai-tu-bo-phuc-hoi-di-tich-lang-vua-tu-duc-102241218101144181.htm), 2024-12-17.
 - [8] Dân trí, Vi Thảo — [Mở lại các ô cửa bị bịt kín của nhà hát cổ xưa trong lăng vua Tự Đức](https://dantri.com.vn/du-lich/mo-lai-cac-o-cua-bi-bit-kin-cua-nha-hat-co-xua-trong-lang-vua-tu-duc-20260812175712002.htm), 2026-08-13.
+- [9] Huế Ngày Nay, Liên Minh — [Minh Khiêm Đường dần hé lộ dáng xưa](https://huengaynay.vn/van-hoa-nghe-thuat/minh-khiem-duong-dan-he-lo-dang-xua-162200.html), 2026-01-25; chỉ dùng phần tiến độ.
+- [10] Dân trí, Cao Tiến — [Hiện trạng một trong những nhà hát cổ nhất còn tồn tại ở Việt Nam](https://dantri.com.vn/du-lich/hien-trang-mot-trong-nhung-nha-hat-co-nhat-con-ton-tai-o-viet-nam-20260310202345917.htm), 2026-03-11.

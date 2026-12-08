@@ -1,0 +1,1184 @@
+{
+  "collection": "Điện Hòa Khiêm — nguồn thô và đối chiếu bộ bài hiện có",
+  "retrieved_local_date": "2026-12-07",
+  "scope": "Tài liệu nguồn thô phục vụ đối chiếu nội bộ; không tự upload, publish hoặc ingestion. Tổng 28 nguồn: giữ 15 nguồn đợt đầu, bổ sung 13 nguồn về cổ vật, trò chơi cung đình, bảo tồn và lời người được báo chí dẫn. Mở rộng cùng bộ curated lên 23 bài, không tạo bộ trùng lặp.",
+  "path_conventions": "local_file, file của ảnh và transport_original.file tính từ raw/dien-hoa-khiem/; curated_documents.file tính từ gốc repository. null là chưa xác minh, không phải ngày giả định.",
+  "sources": [
+    {
+      "id": "hdnd-nghi-quyet-98-2021",
+      "title": "Nghị quyết 98/NQ-HĐND về chủ trương đầu tư dự án Bảo quản, tu bổ, phục hồi di tích Lăng vua Tự Đức (phần còn lại)",
+      "author_or_organization": "HĐND tỉnh Thừa Thiên Huế",
+      "published_date": "2021-10-14",
+      "published_date_precision": "day",
+      "url": "https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf",
+      "final_url": "https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:13:30.288605+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "content_encoding": null,
+      "local_file": "nguon/hdnd-nghi-quyet-98-2021.pdf",
+      "bytes": 501616,
+      "sha256": "7612c584921bafda1168dbef8e416b9ea8128c379ec0e73b684cc105307ea867",
+      "access_note": "Máy chủ yêu cầu cookie D1N qua JavaScript; tải lại với cookie do máy chủ cấp.",
+      "pages": 3,
+      "use_and_limitations": "Văn bản chủ trương đầu tư, 3 trang; Điều 1, mục quy mô đầu tư nêu phạm vi Hòa Khiêm. Tổng mức 99.823 triệu đồng và thời gian 4 năm dành cho toàn dự án, không phải riêng điện. Không chứng minh thi công hay nghiệm thu thực tế."
+    },
+    {
+      "id": "bao-chinh-phu-giu-yeu-to-goc-2024",
+      "title": "Bảo đảm yếu tố gốc khi triển khai tu bổ, phục hồi di tích lăng Vua Tự Đức",
+      "author_or_organization": "NA / Báo Điện tử Chính phủ",
+      "published_date": "2024-12-17",
+      "published_date_precision": "day",
+      "url": "https://baochinhphu.vn/bao-dam-yeu-to-goc-khi-trien-khai-tu-bo-phuc-hoi-di-tich-lang-vua-tu-duc-102241218101144181.htm",
+      "final_url": "https://baochinhphu.vn/bao-dam-yeu-to-goc-khi-trien-khai-tu-bo-phuc-hoi-di-tich-lang-vua-tu-duc-102241218101144181.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:30.773470+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "local_file": "nguon/bao-chinh-phu-giu-yeu-to-goc-2024.html",
+      "bytes": 341410,
+      "sha256": "2079a3d488080afbe6068039e12510cca83be23eba1c735cb7e3dac335e83505",
+      "transport_original": {
+        "file": "nguon/bao-chinh-phu-giu-yeu-to-goc-2024.html.gz",
+        "sha256": "5768dab255eb432988a6646f5bcd3d76ae7fdcef8c7ac4a361e950f0b67a607e",
+        "bytes": 62670
+      },
+      "use_and_limitations": "Tin về nguyên tắc giữ yếu tố gốc và dự án triển khai từ tháng 4/2024, kế hoạch đến năm 2027. Giữ ngày hiển thị trong bài, không suy ngày xuất bản từ chuỗi số URL. Không có tỷ lệ cấu kiện nguyên gốc riêng Hòa Khiêm. Lưu cả phản hồi gzip và HTML chỉ giải nén, không sửa nội dung."
+    },
+    {
+      "id": "dantri-tien-do-2026-08",
+      "title": "Mở lại các ô cửa bị bịt kín của nhà hát cổ xưa trong lăng vua Tự Đức",
+      "author_or_organization": "Vi Thảo / Dân trí",
+      "published_date": "2026-08-13",
+      "published_date_precision": "day",
+      "url": "https://dantri.com.vn/du-lich/mo-lai-cac-o-cua-bi-bit-kin-cua-nha-hat-co-xua-trong-lang-vua-tu-duc-20260812175712002.htm",
+      "final_url": "https://dantri.com.vn/du-lich/mo-lai-cac-o-cua-bi-bit-kin-cua-nha-hat-co-xua-trong-lang-vua-tu-duc-20260812175712002.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:34.093797+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dantri-tien-do-2026-08.html",
+      "bytes": 547028,
+      "sha256": "57d3d0dbb50dad67fffd917ca4a450009b97caf0843867139e2121060611f999",
+      "use_and_limitations": "Đoạn cuối có tiến độ riêng Hòa Khiêm: khung, mái xong; nền, sàn, chi tiết còn thi công; khoảng 90%. Mục tiêu hoàn thành cuối năm 2026 là của toàn dự án; không phải thông báo nghiệm thu hoặc mở lại điện. Ảnh thứ ba có chú thích Hòa Khiêm; ngày đăng không tự xác nhận ngày chụp."
+    },
+    {
+      "id": "thanh-nien-co-vat-2013",
+      "title": "Cổ vật quý tại lăng vua Tự Đức bị mất trộm",
+      "author_or_organization": "Bùi Ngọc Long / Thanh Niên",
+      "published_date": "2013-11-09",
+      "published_date_precision": "day",
+      "url": "https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm",
+      "final_url": "https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:31.147603+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/thanh-nien-co-vat-2013.html",
+      "bytes": 349762,
+      "sha256": "4238fd176b086c471986ecb05d8d892abb9af30a9429b8b2a8b72b4dd705f369",
+      "use_and_limitations": "Dẫn thông tin Trung tâm Bảo tồn; mã, kích thước, minh văn hai lư nghê và bốn ché. Sáu món bị di chuyển, một ché vỡ bỏ lại được thu hồi, năm món bị mang đi. Ảnh ghi công Bảo tàng Cổ vật Cung đình Huế. Không xác nhận kết quả điều tra hoặc thu hồi về sau."
+    },
+    {
+      "id": "vnexpress-mat-trom-2013",
+      "title": "Lăng Tự Đức bị trộm cổ vật",
+      "author_or_organization": "An Bình / VnExpress",
+      "published_date": "2013-11-08",
+      "published_date_precision": "day",
+      "url": "https://vnexpress.net/lang-tu-duc-bi-trom-co-vat-2907510.html",
+      "final_url": "https://vnexpress.net/lang-tu-duc-bi-trom-co-vat-2907510.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:31.595091+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": null,
+      "local_file": "nguon/vnexpress-mat-trom-2013.html",
+      "bytes": 279733,
+      "sha256": "f479f02f6a601e58f31413adf8dd11327d1a94dc08a0ea08c23a0c6f60030035",
+      "use_and_limitations": "Đối chiếu thời điểm phát hiện và năm món bị mang khỏi hiện trường: hai nghê, ba chóe. Vụ trộm hiện vật phục chế trước đó là sự kiện khác, không được nhập vào vụ 08/11/2013. Bài đăng trước bài Thanh Niên một ngày, không phải cùng ngày."
+    },
+    {
+      "id": "kham-pha-hue-tranh-guong-2003",
+      "title": "Tổng quan về tranh gương cung đình Huế",
+      "author_or_organization": "TS. Phan Thanh Hải / Khám Phá Huế; ghi nguồn Trung tâm Bảo tồn Di tích Cố đô Huế",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "url": "https://khamphahue.com.vn/Van-hoa/Chi-tiet/tid/Tong-quan-ve-tranh-guong-cung-dinh-Hue.html/pid/9332/cid/81",
+      "final_url": "https://khamphahue.com.vn/Van-hoa/Chi-tiet/tid/Tong-quan-ve-tranh-guong-cung-dinh-Hue.html/pid/9332/cid/81",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:42.597180+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/kham-pha-hue-tranh-guong-2003.html",
+      "bytes": 280443,
+      "sha256": "7110875b3d91367a272d4f0c89e6ed37f3f705b78c910f9c45972827fb0c7dfb",
+      "work_date": "2003",
+      "use_and_limitations": "Cuối bài ghi Huế, 2003: mốc tác phẩm, chưa xác minh ngày đăng trực tuyến. Thống kê 16 tranh tại Hòa Khiêm, 24 tại Hòa Khiêm và Lương Khiêm; không phải kiểm kê năm 2026. Bảng HTML thiếu nhãn nhóm sáu mục giữa, không tự đặt nhóm. Không gán kỹ thuật, niên đại hoặc xuất xứ riêng cho từng bức từ nhận định chung."
+    },
+    {
+      "id": "bao-tang-tho-tren-di-tich-2012",
+      "title": "Độc đáo thơ trên di tích ở cố đô Huế",
+      "author_or_organization": "CTV Ngô Minh Thuyên / VOV online; Bảo tàng Lịch sử quốc gia đăng lại",
+      "published_date": "2012-10-10",
+      "published_date_precision": "day",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66361/djoc-djao-tho-tren-di-tich-o-co-djo-hue.html",
+      "final_url": "https://baotanglichsu.vn/vi/Articles/2001/66361/djoc-djao-tho-tren-di-tich-o-co-djo-hue.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:31.958117+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/bao-tang-tho-tren-di-tich-2012.html",
+      "bytes": 64251,
+      "sha256": "733c7ce6f5578be8dad553580ac8fd01f5375afd891e5916c4a801626cd39441",
+      "use_and_limitations": "Xác nhận Nông Lạc của Thiệu Trị được thể hiện tại Hòa Khiêm, dùng từ chạm khắc. Khác mô tả tranh gương trong bài Phan Thanh Hải; giữ khác biệt, chưa kết luận kỹ thuật hiện vật. Không tự chép toàn văn Hán/Nôm hoặc dựng bản dịch."
+    },
+    {
+      "id": "luu-tru-quoc-gia-khiem-lang-2022",
+      "title": "Khiêm Lăng – Lăng của hoàng đế Tự Đức",
+      "author_or_organization": "Đoàn Thị Thu Thủy / Trung tâm Lưu trữ quốc gia I",
+      "published_date": "2022-01-02",
+      "published_date_precision": "day",
+      "url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm",
+      "final_url": "https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:31.537092+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/luu-tru-quoc-gia-khiem-lang-2022.html",
+      "bytes": 73537,
+      "sha256": "0860b17d1355502394f5cda0990349ff65890aa7c6fba5797b6dc353aac2f43f",
+      "use_and_limitations": "Bài giới thiệu dẫn tài liệu lưu trữ: Khiêm Cung xây 1864–1867, Hòa Khiêm là nơi làm việc rồi thờ Tự Đức và hoàng hậu. Tin sửa chữa năm 1896 nói Khiêm Cung nói chung, không chứng minh một danh mục thay thế riêng Hòa Khiêm. Bản lưu là bài giới thiệu, không phải toàn bộ hồ sơ Châu bản."
+    },
+    {
+      "id": "lao-dong-tranh-guong-2023",
+      "title": "Tranh gương - di sản độc đáo hai trong một của cung đình Huế",
+      "author_or_organization": "Tường Minh / Lao Động",
+      "published_date": "2023-02-28",
+      "published_date_precision": "day",
+      "url": "https://laodong.vn/van-hoa/tranh-guong-di-san-doc-dao-hai-trong-mot-cua-cung-dinh-hue-1151896.ldo",
+      "final_url": "https://laodong.vn/van-hoa/tranh-guong-di-san-doc-dao-hai-trong-mot-cua-cung-dinh-hue-1151896.ldo",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:13:30.740847+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/lao-dong-tranh-guong-2023.html",
+      "bytes": 115341,
+      "sha256": "fcb81ccd5e11383806ccfa84c7449d7d3a2ccb476277c94afbcfc41d5ed5fa45",
+      "access_note": "Máy chủ yêu cầu cookie D1N qua JavaScript; tải lại với cookie do máy chủ cấp.",
+      "use_and_limitations": "Dẫn TS. Phan Thanh Hải, nhắc tổng 24 tranh tại Hòa Khiêm và Lương Khiêm; không công bố đợt kiểm kê mới, không chia lại số từng điện. Không coi là lần kiểm đếm độc lập với thống kê ghi năm 2003. Ảnh nói về Long An hoặc tranh ngự chế nói chung, không dùng nhận diện từng tranh Hòa Khiêm.",
+      "related_source_ids": [
+        "kham-pha-hue-tranh-guong-2003"
+      ]
+    },
+    {
+      "id": "khoa-hoc-hue-mang-xoi-2024",
+      "title": "Máng xối - Biểu tượng di sản kiến trúc",
+      "author_or_organization": "Nguyễn Khoa Thanh Vân / Tạp chí Khoa học và Công nghệ, Trường Đại học Khoa học, Đại học Huế",
+      "published_date": "2024",
+      "published_date_precision": "year",
+      "url": "https://vjol.info.vn/khoahochue/vi/article/download/168647/144861/291595",
+      "final_url": "https://vjol.info.vn/khoahochue/vi/article/download/168647/144861/291595",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:35.323826+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "content_encoding": null,
+      "local_file": "nguon/khoa-hoc-hue-mang-xoi-2024.pdf",
+      "bytes": 1946569,
+      "sha256": "dd3b73f374027b84a934154d5ef4274d578bd7d242aae519ba871f4b4d8a0d43",
+      "pages": 16,
+      "use_and_limitations": "Tập 25, số 1D (2024), tr. 59–74, 16 trang PDF. Bảng 2, trang in 64/PDF 6: phân gian, gỗ lim, tường 0,4 m của Hòa Khiêm. Bảng 1, trang in 62/PDF 4 ghi 1866 nhưng không phải hồ sơ niên đại độc lập; không thay mốc xây Khiêm Cung 1864–1867 bằng mốc này. Ngày 24/07/2024 là duyệt đăng, không tự coi là ngày xuất bản."
+    },
+    {
+      "id": "hoa-sen-trang-tri-gom-2024",
+      "title": "Nghệ thuật trang trí gốm trong kiến trúc cung đình Huế",
+      "author_or_organization": "Ngô Ngân Hà, Trần Minh Nhựt / Tạp chí Khoa học Trường Đại học Hoa Sen",
+      "published_date": "2024-06",
+      "published_date_precision": "month",
+      "url": "https://vjol.info.vn/dhs/vi/article/download/101444/85574/210800",
+      "final_url": "https://vjol.info.vn/dhs/vi/article/download/101444/85574/210800",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:34.251246+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "content_encoding": null,
+      "local_file": "nguon/hoa-sen-trang-tri-gom-2024.pdf",
+      "bytes": 2801017,
+      "sha256": "dbe2bde3a0093c22f1fabce989235ff1b5921eb8de205e9762c5a6cd48a8a33a",
+      "pages": 14,
+      "use_and_limitations": "Số 04, tháng 6/2024, tr. 70–83, 14 trang PDF. Hình 3, trang in 76/PDF 7 xác định nền Hòa Khiêm lát thanh lưu ly và hoàng lưu ly. Lịch sử lò gốm chung không chứng minh lò sản xuất từng viên; ảnh nghiên cứu không xác nhận nền hoàn thiện sau tu bổ năm 2026."
+    },
+    {
+      "id": "husta-lang-vua-tu-duc-2022",
+      "title": "Lăng Vua Tự Đức",
+      "author_or_organization": "Phan Thanh Hải / Liên hiệp các Hội Khoa học và Kỹ thuật Huế (HUSTA)",
+      "published_date": "2022-07-14",
+      "published_date_precision": "day",
+      "url": "https://husta.vn/lang-vua-tu-duc/",
+      "final_url": "https://husta.vn/lang-vua-tu-duc/",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:32.388982+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": null,
+      "local_file": "nguon/husta-lang-vua-tu-duc-2022.html",
+      "bytes": 231342,
+      "sha256": "7961fe4ea31e85c59d4884b38b0cf977288944b1166d13c3e0e2483bf2b9e7c3",
+      "use_and_limitations": "Dẫn Khiêm Cung Ký về ý định chuyển nơi ở thành nơi thờ và gỗ mới dùng cho Hòa Khiêm, Lương Khiêm, Di Khiêm. Là bài khảo cứu dẫn văn bản, không phải bản số hóa toàn văn bia hoặc kiểm kê cấu kiện còn nguyên gốc năm 2026."
+    },
+    {
+      "id": "vov-lang-hoang-hau-2022",
+      "title": "Nơi lưu giữ kiến trúc điển hình của lăng mộ hoàng hậu triều Nguyễn",
+      "author_or_organization": "CTV Lê Huy Hoàng Hải / VOV",
+      "published_date": "2022-05-19",
+      "published_date_precision": "day",
+      "url": "https://vov.vn/van-hoa/di-san/noi-luu-giu-kien-truc-dien-hinh-cua-lang-mo-hoang-hau-trieu-nguyen-post944730.vov",
+      "final_url": "https://vov.vn/van-hoa/di-san/noi-luu-giu-kien-truc-dien-hinh-cua-lang-mo-hoang-hau-trieu-nguyen-post944730.vov",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:34.080441+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": null,
+      "local_file": "nguon/vov-lang-hoang-hau-2022.html",
+      "bytes": 262009,
+      "sha256": "68703c1789f734493c49fde50c2a8b42ad5934cf4bfe680f0cd29eba3f836b02",
+      "use_and_limitations": "Bối cảnh Vũ Thị Duyên, Khiêm Thọ Lăng; phân biệt lăng mộ và nơi thờ. Không dùng để suy đồ tùy táng hoặc thi hài nằm dưới điện Hòa Khiêm."
+    },
+    {
+      "id": "dantri-tien-do-2026-03",
+      "title": "Hiện trạng một trong những nhà hát cổ nhất còn tồn tại ở Việt Nam",
+      "author_or_organization": "Cao Tiến / Dân trí",
+      "published_date": "2026-03-11",
+      "published_date_precision": "day",
+      "url": "https://dantri.com.vn/du-lich/hien-trang-mot-trong-nhung-nha-hat-co-nhat-con-ton-tai-o-viet-nam-20260310202345917.htm",
+      "final_url": "https://dantri.com.vn/du-lich/hien-trang-mot-trong-nhung-nha-hat-co-nhat-con-ton-tai-o-viet-nam-20260310202345917.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:34.905642+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dantri-tien-do-2026-03.html",
+      "bytes": 545349,
+      "sha256": "2cadc146d9f3e9988660643ef18c1b7ef135b98d7434175e404726069a28090f",
+      "use_and_limitations": "Dẫn nhà thầu: riêng Hòa Khiêm khoảng 90%, toàn dự án phấn đấu cuối năm 2026. Khả năng mở cửa tạm thời được nói cho Minh Khiêm Đường, không phải Hòa Khiêm. Không có bảng đo cùng phương pháp để so phần trăm với bài tháng 8."
+    },
+    {
+      "id": "hue-ngay-nay-tien-do-2026-01",
+      "title": "Minh Khiêm Đường dần hé lộ dáng xưa",
+      "author_or_organization": "Liên Minh / Huế Ngày Nay",
+      "published_date": "2026-01-25",
+      "published_date_precision": "day",
+      "url": "https://huengaynay.vn/van-hoa-nghe-thuat/minh-khiem-duong-dan-he-lo-dang-xua-162200.html",
+      "final_url": "https://huengaynay.vn/van-hoa-nghe-thuat/minh-khiem-duong-dan-he-lo-dang-xua-162200.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:12:34.605240+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/hue-ngay-nay-tien-do-2026-01.html",
+      "bytes": 145574,
+      "sha256": "2a7ad281b7b2eb4a1b8aa216088562e3e20d2632437958828d5c16e8b2617690",
+      "use_and_limitations": "Mở đầu bằng ghi nhận cuối năm 2025; Hòa Khiêm khoảng ba phần tư, mục tiêu toàn dự án tháng 8–9/2026. Mô tả giữ nền móng không thay thế phạm vi cho phép trong nghị quyết. Con số tái sử dụng 60% tập trung câu chuyện Minh Khiêm, không gán riêng Hòa Khiêm. Không sử dụng đoạn niên đại xây lăng 1866–1873 vì khác nguồn lưu trữ."
+    },
+    {
+      "id": "dantri-can-canh-co-vat-2013",
+      "title": "Cận cảnh những cổ vật quý hiếm vừa bị đánh cắp",
+      "author_or_organization": "Đại Dương / Dân trí",
+      "published_date": "2013-11-12",
+      "published_date_precision": "day",
+      "url": "https://dantri.com.vn/van-hoa/can-canh-nhung-co-vat-quy-hiem-vua-bi-danh-cap-1384648248.htm",
+      "final_url": "https://dantri.com.vn/van-hoa/can-canh-nhung-co-vat-quy-hiem-vua-bi-danh-cap-1384648248.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:38.628914+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dantri-can-canh-co-vat-2013.html",
+      "bytes": 528338,
+      "sha256": "56046a4ebddc7fbafed6def32d6b558718d0383e79a85f95ed5e8068c3ec6197",
+      "use_and_limitations": "Minh văn chữ Hán và ảnh riêng từng món; lời Nguyễn Phước Hải Trung về hội đồng định giá. Mô tả cả hai nghê quay phải khác Thanh Niên; không hòa trộn. Cùng nhóm thông tin kiểm kê 2013, không phải kiểm kê mới."
+    },
+    {
+      "id": "tuoi-tre-mat-co-vat-2013",
+      "title": "Mất cổ vật tiền tỉ ở lăng vua Tự Đức",
+      "author_or_organization": "Thái Lộc / Tuổi Trẻ",
+      "published_date": "2013-11-09",
+      "published_date_precision": "day",
+      "url": "https://tuoitre.vn/mat-co-vat-tien-ti-o-lang-vua-tu-duc-579125.htm",
+      "final_url": "https://tuoitre.vn/mat-co-vat-tien-ti-o-lang-vua-tu-duc-579125.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:36.816925+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/tuoi-tre-mat-co-vat-2013.html",
+      "bytes": 485796,
+      "sha256": "9e5ae66b6c916e598adb8168b11e8f925b09509b1e51f3e3a489cff03ce7b33b",
+      "use_and_limitations": "Ước giá 2 tỉ do chuyên gia không nêu tên, không phải hội đồng thẩm định. Câu cả bốn chóe trên 60 cm khác mô tả chi tiết TĐ 124 cao 43 cm. Số người trực và giả thuyết thuốc mê chưa được kết luận điều tra xác nhận."
+    },
+    {
+      "id": "thanh-tra-bao-dong-2014",
+      "title": "Báo động tình trạng mất cổ vật ở các di tích",
+      "author_or_organization": "Nguyên Ngọc / Báo Thanh tra",
+      "published_date": "2014-03-15",
+      "published_date_precision": "day",
+      "url": "https://thanhtra.com.vn/an-sinh-AFA9C5670/bao-dong-tinh-trang-mat-co-vat-o-cac-di-tich-D0C57B65.html",
+      "final_url": "https://thanhtra.com.vn/an-sinh-AFA9C5670/bao-dong-tinh-trang-mat-co-vat-o-cac-di-tich-D0C57B65.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:36.858698+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/thanh-tra-bao-dong-2014.html",
+      "bytes": 186485,
+      "sha256": "539ead86e9c233146f283266e59ded27588a631ae3a01f096dacd87060f7eb51",
+      "use_and_limitations": "Lời Nguyễn Phước Hải Trung, Phạm Văn Thiện, Phan Thanh Hải; cập nhật điều tra đến tháng 3/2014. Bản án Nguyễn Tiến Khanh trong cùng bài là vụ Khải Định/Thiệu Trị, không phải Hòa Khiêm."
+    },
+    {
+      "id": "cand-bao-ve-co-vat-2020",
+      "title": "Hành trình truy tìm cổ vật bị mất trộm",
+      "author_or_organization": "Anh Khoa / Công an nhân dân",
+      "published_date": "2020-03-25",
+      "published_date_precision": "day",
+      "url": "https://cand.vn/hanh-trinh-truy-tim-co-vat-bi-mat-trom-post558908.html",
+      "final_url": "https://cand.vn/hanh-trinh-truy-tim-co-vat-bi-mat-trom-post558908.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:36.666725+00:00",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "content_encoding": "gzip",
+      "local_file": "nguon/cand-bao-ve-co-vat-2020.html",
+      "bytes": 93870,
+      "sha256": "c28aef7e7496d442a64e130b910c9f37aacd08064165b2af2a6226b6f38eb674",
+      "use_and_limitations": "Khuyến nghị của TS. Trần Đình Hằng và Thượng tá Đinh Xuân Đại thuộc bối cảnh bảo vệ cổ vật đình, chùa, phủ thờ ở Huế; không phải quy trình hiện hành riêng Hòa Khiêm. Chuông 1877 được tìm lại thuộc phủ Quốc Uy Công, không phải năm món của Hòa Khiêm."
+    },
+    {
+      "id": "dan-sinh-bao-ton-tranh-guong-2021",
+      "title": "Bảo tồn tranh gương cung đình Huế",
+      "author_or_organization": "Dân Sinh (trang bài chưa xác minh tên tác giả)",
+      "published_date": "2021-09-30",
+      "published_date_precision": "day",
+      "url": "https://dansinh.dantri.com.vn/dien-dan-dan-sinh/bao-ton-tranh-guong-cung-dinh-hue-20210930083916000.htm",
+      "final_url": "https://dansinh.dantri.com.vn/dien-dan-dan-sinh/bao-ton-tranh-guong-cung-dinh-hue-20210930083916000.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:38.803404+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dan-sinh-bao-ton-tranh-guong-2021.html",
+      "bytes": 1195019,
+      "sha256": "82eb615a25203a56a83393e2c99be64e6a26a023257b211af4923b702282de1c",
+      "use_and_limitations": "Dẫn Phan Thanh Bình về kỹ thuật, Nguyễn Xuân Hoa về ký kiểu, Phan Thanh Hải về bảo tồn. Các nhận định nói về dòng tranh, không phải giám định từng bức Hòa Khiêm. Số tranh hư hại trong kho bảo tàng không gán riêng Hòa Khiêm."
+    },
+    {
+      "id": "tran-duc-anh-son-dau-ho-2015",
+      "title": "TRÒ CHƠI ĐẦU HỒ Ở HUẾ",
+      "author_or_organization": "Trần Đức Anh Sơn / trang nghiên cứu cá nhân của tác giả",
+      "published_date": "2015-02-23",
+      "published_date_precision": "day",
+      "url": "https://anhsontranduc.wordpress.com/2015/02/23/tro-choi-dau-ho-o-hue/",
+      "final_url": "https://anhsontranduc.wordpress.com/2015/02/23/tro-choi-dau-ho-o-hue/",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:37.647361+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": null,
+      "local_file": "nguon/tran-duc-anh-son-dau-ho-2015.html",
+      "bytes": 187059,
+      "sha256": "6116ecd8a50d11e2b6dd1473844e8d42f45daa492f5a79c19d0b0e61acda6d48",
+      "use_and_limitations": "Nguồn tự công bố của nhà nghiên cứu, không phải bài báo phản biện hay thông báo bảo tàng hiện tại. Mục 3.1 mô tả đầu hồ pháp lam từng ở Hòa Khiêm, lúc bài viết ở Long An; không biết ngày chuyển. Không coi các bộ gỗ/sứ khác cũng từng ở Hòa Khiêm. Tác giả dẫn Orband 1917 nhưng chưa đối chiếu bản gốc đó."
+    },
+    {
+      "id": "tuoi-tre-hon-tet-2005",
+      "title": "Hồn tết Huế xưa",
+      "author_or_organization": "T.Đ.A.S. / Tuổi Trẻ",
+      "published_date": "2005-02-05",
+      "published_date_precision": "day",
+      "url": "https://tuoitre.vn/hon-tet-hue-xua-65888.htm",
+      "final_url": "https://tuoitre.vn/hon-tet-hue-xua-65888.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:37.326860+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/tuoi-tre-hon-tet-2005.html",
+      "bytes": 489242,
+      "sha256": "4156c462ba8213d899994532df1f4dd9eacaf360f3bf0882c8e964350f954176",
+      "use_and_limitations": "Bộ xăm hường ngà từng ở Hòa Khiêm, luật khắc lưng thẻ, hộp gỗ cẩn xà cừ. Giữ đúng bút danh viết tắt trang báo, không tự mở rộng tên. Các bộ ấn, đồ trà, khay mứt khác trong bài thuộc trưng bày Long An, không mặc nhiên của Hòa Khiêm."
+    },
+    {
+      "id": "dai-doan-ket-tranh-guong-2016",
+      "title": "Tranh gương xứ Huế",
+      "author_or_organization": "Thy Vân / Đại Đoàn Kết",
+      "published_date": "2016-08-24",
+      "published_date_precision": "day",
+      "url": "https://daidoanket.vn/tranh-guong-xu-hue-10048038.html",
+      "final_url": "https://daidoanket.vn/tranh-guong-xu-hue-10048038.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:37.681505+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dai-doan-ket-tranh-guong-2016.html",
+      "bytes": 77060,
+      "sha256": "1409a5d5723545bcf6313ae7ed094f720e8da34a56c6760058dd8575d34d67e6",
+      "use_and_limitations": "Dẫn Phan Thanh Bình, Phan Thanh Hải và họa sĩ Dương Văn Kính; giải thích kỹ thuật và giá trị tư liệu. Lời dẫn trùng nội dung một số bài sau, không tính thành kiểm kê độc lập. Kích thước xấp xỉ chung không dùng cho từng tranh Hòa Khiêm."
+    },
+    {
+      "id": "phu-nu-bao-ton-tranh-guong-2017",
+      "title": "Gian nan bảo tồn tranh gương cung đình Huế",
+      "author_or_organization": "Thuận Hoá / Báo Phụ Nữ; trang lưu trên Tuổi Trẻ",
+      "published_date": "2017-06-06",
+      "published_date_precision": "day",
+      "url": "https://tuoitre.vn/phunuonline/gian-nan-bao-ton-tranh-guong-cung-dinh-hue-11044692.htm",
+      "final_url": "https://tuoitre.vn/phunuonline/gian-nan-bao-ton-tranh-guong-cung-dinh-hue-11044692.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:37.949084+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/phu-nu-bao-ton-tranh-guong-2017.html",
+      "bytes": 150188,
+      "sha256": "654190fa07ba4426ace6a68660abca547e08e66bc6e800c85d940d46f9d699ad",
+      "use_and_limitations": "Lời Phan Thanh Hải về giấy trung tính chỉ tạm thời, chủ trương đưa gốc về bảo tàng và làm phiên bản. Đây là phát biểu/chủ trương năm 2017 cho tranh gương nói chung, không xác nhận đã chuyển toàn bộ tranh Hòa Khiêm. Sáu tranh được mô tả là ở Long An."
+    },
+    {
+      "id": "dantri-dinh-danh-co-vat-2024",
+      "title": "Ngắm 10 cổ vật triều Nguyễn vừa được định danh số",
+      "author_or_organization": "Vi Thảo / Dân trí",
+      "published_date": "2024-05-20",
+      "published_date_precision": "day",
+      "url": "https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm",
+      "final_url": "https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:41.958025+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": null,
+      "local_file": "nguon/dantri-dinh-danh-co-vat-2024.html",
+      "bytes": 559931,
+      "sha256": "ecd99b02a5b1af0a3d1be3c4d774cdcbc16ed0957df336ab365170d7ceeb4452",
+      "use_and_limitations": "Nguồn gốc bài năm 2024, không dùng mốc đăng lại 2025 ở Vietnam.vn làm ngày gốc. Xăm hường ngà Tự Đức trong nhóm định danh; nhắc lịch sử lưu giữ xăm hường/đầu hồ tại Hòa Khiêm. Không khẳng định mọi món trong bài hoặc cả 10 món đặt ở Long An/Hòa Khiêm, không có mã đối chiếu để chứng minh tuyệt đối cùng bộ năm 2005."
+    },
+    {
+      "id": "vnexpress-thu-choi-dau-ho-2019",
+      "title": "Thú chơi đầu hồ ngày Tết trong hoàng cung triều Nguyễn",
+      "author_or_organization": "Võ Thạnh / VnExpress",
+      "published_date": "2019-02-08",
+      "published_date_precision": "day",
+      "url": "https://vnexpress.net/thu-choi-dau-ho-ngay-tet-trong-hoang-cung-trieu-nguyen-3873863.html",
+      "final_url": "https://vnexpress.net/thu-choi-dau-ho-ngay-tet-trong-hoang-cung-trieu-nguyen-3873863.html",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:39.593146+00:00",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": null,
+      "local_file": "nguon/vnexpress-thu-choi-dau-ho-2019.html",
+      "bytes": 293775,
+      "sha256": "4ca7b9fe6072018b625e01837b82b31e7c6741338db826837be158af6a343d49",
+      "use_and_limitations": "Dẫn Trần Đức Anh Sơn và thuyết minh viên Huỳnh Thị Bích Nhàn về cách chơi; bộ gỗ trong ảnh ở bảo tàng, không gán cho Hòa Khiêm. Trải nghiệm Tết năm bài viết không xác nhận lịch tổ chức hiện tại."
+    },
+    {
+      "id": "dsvh-co-vat-di-tich-2003",
+      "title": "Cổ vật trong các di tích triều Nguyễn ở Huế",
+      "author_or_organization": "Trần Đức Anh Sơn / Tạp chí Di sản văn hóa số 3 (2003), Cục Di sản văn hóa lưu PDF",
+      "published_date": "2003",
+      "published_date_precision": "year",
+      "url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%203/0310_Co%20vat%20trong%20cac%20di%20tich%20trieu%20Nguyen%20o%20Hue.pdf",
+      "final_url": "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%203/0310_Co%20vat%20trong%20cac%20di%20tich%20trieu%20Nguyen%20o%20Hue.pdf",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:41.524357+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "content_encoding": null,
+      "local_file": "nguon/dsvh-co-vat-di-tich-2003.pdf",
+      "bytes": 1552663,
+      "sha256": "fc6b0901d4f1463d6b2d022ef326b248f2117e871ec21dc6c7ecf032d0c69b73",
+      "use_and_limitations": "Đã đọc hình bản quét 4 trang, tr. in 46–49. Đoạn Hòa Khiêm tr.47/PDF 2 nêu xăm hường và ấn triện ngà, chóe pháp lam ngũ sắc; cách nói gần 20 tranh khác danh mục 16 của Phan Thanh Hải. Đề xuất trưng bày tr.49/PDF 4 là quan điểm năm 2003, không phải quy định hiện hành. Không lấy lỗi OCR làm thông tin hiện vật.",
+      "pages": 4
+    },
+    {
+      "id": "bao-tang-phap-lang-phap-lam-2017",
+      "title": "Pháp lang, pháp lam và shipouyaky",
+      "author_or_organization": "Trần Đức Anh Sơn / Thông báo Khoa học 2017, Bảo tàng Lịch sử Quốc gia",
+      "published_date": "2017",
+      "published_date_precision": "year",
+      "url": "https://baotanglichsu.vn/DataFiles/asset/upload/data_hung_/thong_bao_khoa_hoc/so_1_nam_2017/Tran_Duc_Anh_Son_-_Phap_lang_phap_lam....pdf",
+      "final_url": "https://baotanglichsu.vn/DataFiles/asset/upload/data_hung_/thong_bao_khoa_hoc/so_1_nam_2017/Tran_Duc_Anh_Son_-_Phap_lang_phap_lam....pdf",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:29:59.843591+00:00",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "content_encoding": null,
+      "local_file": "nguon/bao-tang-phap-lang-phap-lam-2017.pdf",
+      "bytes": 10201878,
+      "sha256": "6cb4858330e84452f32c756754f59dace81bf41ab45838717d73d1fbd7d87aa2",
+      "use_and_limitations": "11 trang, tr. in 74–84; đã đọc bản PDF, giữ cách viết shipouyaky của nhan đề. Định nghĩa cốt kim loại tr.77/PDF 4; phân loại tr.81–82/PDF 8–9. Ảnh hồi long bờ quyết Hòa Khiêm tr.82/PDF 9; ảnh đầu hồ tr.83/PDF 10 không ghi thuộc Hòa Khiêm. Không suy xưởng, niên đại riêng từng bộ từ lịch sử chung.",
+      "pages": 11
+    }
+  ],
+  "reference_images": [
+    {
+      "file": "anh-tham-chieu/bon-che-su-thanh-nien-2013.jpg",
+      "source_id": "thanh-nien-co-vat-2013",
+      "image_url": "https://thanhnien.mediacdn.vn/Uploaded/2014/Pictures201311/Cong_Dong/081113/langtuduc2.jpg",
+      "final_url": "https://thanhnien.mediacdn.vn/Uploaded/2014/Pictures201311/Cong_Dong/081113/langtuduc2.jpg",
+      "credit": "Bảo tàng Cổ vật Cung đình Huế / Thanh Niên",
+      "caption_in_source": "Bốn chiếc ché rượu bằng sứ bị mất cắp",
+      "article_published_date": "2013-11-09",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:14:17.664627+00:00",
+      "bytes": 78584,
+      "sha256": "fcccfe9c5390c14e09bc096a6d894b26289f9be1f3154e47b38dd2b227665762",
+      "format": "JPEG",
+      "pixel_dimensions": [
+        500,
+        703
+      ],
+      "source_page": "https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm",
+      "transformations": "Không; lưu nguyên byte tải về, đã mở và quan sát.",
+      "observed_content": "Ảnh ghép bốn ché: trên trái 3.TĐ 120 Gm 02, trên phải 4.TĐ 121 Gm 03, dưới trái 5.TĐ 124 Gm 06, dưới phải 6.TĐ 123 Gm 05.",
+      "cautions": "Bố cục ảnh không phải vị trí trưng bày. Không đo kích thước từ ảnh; ché TĐ 123 còn nguyên hình dáng trong ảnh không phản ánh sau khi vỡ. Ngày chụp chưa xác minh.",
+      "rights": "Chưa xác minh giấy phép tái sử dụng công khai; chỉ tham chiếu nội bộ và dẫn nguồn, kiểm tra quyền trước khi xuất bản."
+    },
+    {
+      "file": "anh-tham-chieu/hai-lu-nghe-thanh-nien-2013.jpg",
+      "source_id": "thanh-nien-co-vat-2013",
+      "image_url": "https://thanhnien.mediacdn.vn/Uploaded/2014/Pictures201311/Cong_Dong/081113/langtuduc3.jpg",
+      "final_url": "https://thanhnien.mediacdn.vn/Uploaded/2014/Pictures201311/Cong_Dong/081113/langtuduc3.jpg",
+      "credit": "Bảo tàng Cổ vật Cung đình Huế / Thanh Niên",
+      "caption_in_source": "Hai lư đồng hình nghê bị mất trộm",
+      "article_published_date": "2013-11-09",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:14:17.791586+00:00",
+      "bytes": 21029,
+      "sha256": "288fc31ca3cdecee33aface081dd133930df75e98d8f2ba42ee1ed6a5c6355a2",
+      "format": "JPEG",
+      "pixel_dimensions": [
+        500,
+        176
+      ],
+      "source_page": "https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm",
+      "transformations": "Không; lưu nguyên byte tải về, đã mở và quan sát.",
+      "observed_content": "Hai lư hình nghê, đầu hướng vào nhau qua vạch đỏ; ảnh 500 × 176 pixel.",
+      "cautions": "Không đọc rõ mã, minh văn hoặc ô lưng; không gán trái/phải cho TĐ 194/TĐ 195. Ảnh tư liệu không xác nhận thu hồi hoặc hiện trạng. Ngày chụp chưa xác minh.",
+      "rights": "Chưa xác minh giấy phép tái sử dụng công khai; chỉ tham chiếu nội bộ và dẫn nguồn, kiểm tra quyền trước khi xuất bản."
+    },
+    {
+      "file": "anh-tham-chieu/dien-hoa-khiem-dantri-2026-08.jpg",
+      "source_id": "dantri-tien-do-2026-08",
+      "image_url": "https://cdnphoto.dantri.com.vn/fixv9Y_9rKnzc4rPKkgn0_Uw9Hk=/2026/08/12/doi-song-nha-hat-co-ben-trong-lang-tu-duc1-edited-1786531654957.jpg?watermark=true",
+      "final_url": "https://cdnphoto.dantri.com.vn/fixv9Y_9rKnzc4rPKkgn0_Uw9Hk=/2026/08/12/doi-song-nha-hat-co-ben-trong-lang-tu-duc1-edited-1786531654957.jpg?watermark=true",
+      "credit": "Vi Thảo / Dân trí",
+      "caption_in_source": "Điện Hòa Khiêm, công trình quan trọng bên trong lăng vua Tự Đức sau thời gian trùng tu",
+      "article_published_date": "2026-08-13",
+      "retrieved_local_date": "2026-12-07",
+      "archived_at_utc": "2026-12-07T09:14:18.862708+00:00",
+      "bytes": 1154165,
+      "sha256": "7ade13c3e6146fe45d17e56375dd634237f29af36e880e058d978721628a5f5a",
+      "format": "JPEG",
+      "pixel_dimensions": [
+        2676,
+        1784
+      ],
+      "source_page": "https://dantri.com.vn/du-lich/mo-lai-cac-o-cua-bi-bit-kin-cua-nha-hat-co-xua-trong-lang-vua-tu-duc-20260812175712002.htm",
+      "transformations": "Không; lưu nguyên byte tải về, đã mở và quan sát.",
+      "observed_content": "Mái ngói vàng cam, hàng cột gỗ, vật liệu gỗ cạnh bậc thang; đúng ảnh có chú thích Hòa Khiêm trong bài.",
+      "cautions": "Ảnh thứ ba trong bài; không chứng minh hoàn thành, mở cửa hay toàn bộ nội thất. Ngày bài đăng không phải ngày chụp đã xác minh; giữ watermark.",
+      "rights": "Chưa xác minh giấy phép tái sử dụng công khai; chỉ tham chiếu nội bộ và dẫn nguồn, kiểm tra quyền trước khi xuất bản."
+    }
+  ],
+  "curated_documents": [
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/bao-ton/du-an-2021-2027.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "bao-chinh-phu-giu-yeu-to-goc-2024"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "dantri-tien-do-2026-08"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "hue-ngay-nay-tien-do-2026-01"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "dantri-tien-do-2026-03"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/an-trien-va-choe-phap-lam.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "tuoi-tre-hon-tet-2005"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "bao-tang-phap-lang-phap-lam-2017"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/che-ruou-su-men-lam.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "dantri-can-canh-co-vat-2013"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "tuoi-tre-mat-co-vat-2013"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/danh-muc-tranh-guong.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "bao-tang-tho-tren-di-tich-2012"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/dau-ho-phap-lam.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "tran-duc-anh-son-dau-ho-2015"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "vnexpress-thu-choi-dau-ho-2019"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "bao-tang-phap-lang-phap-lam-2017"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/do-tho-va-noi-that.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/lu-xong-tram-hinh-nghe.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "dantri-can-canh-co-vat-2013"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/nguyen-tac-nhan-dien-va-tinh-trang.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "lao-dong-tranh-guong-2023"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/nhan-dinh-chuyen-gia.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "dantri-can-canh-co-vat-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "thanh-tra-bao-dong-2014"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "dai-doan-ket-tranh-guong-2016"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "phu-nu-bao-ton-tranh-guong-2017"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "dan-sinh-bao-ton-tranh-guong-2021"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "tran-duc-anh-son-dau-ho-2015"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "vnexpress-thu-choi-dau-ho-2019"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "cand-bao-ve-co-vat-2020"
+        },
+        {
+          "citation": "[9]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        },
+        {
+          "citation": "[10]",
+          "source_id": "tuoi-tre-mat-co-vat-2013"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/tong-quan-va-phan-loai.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "lao-dong-tranh-guong-2023"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "tran-duc-anh-son-dau-ho-2015"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "tuoi-tre-hon-tet-2005"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "dantri-dinh-danh-co-vat-2024"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/tranh-guong.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "lao-dong-tranh-guong-2023"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "bao-tang-tho-tren-di-tich-2012"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "dai-doan-ket-tranh-guong-2016"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "phu-nu-bao-ton-tranh-guong-2017"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "dan-sinh-bao-ton-tranh-guong-2021"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/vu-mat-trom-2013.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "thanh-tra-bao-dong-2014"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "cand-bao-ve-co-vat-2020"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "tuoi-tre-mat-co-vat-2013"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "dantri-can-canh-co-vat-2013"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/co-vat/xam-huong-bang-nga.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "tuoi-tre-hon-tet-2005"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "dantri-dinh-danh-co-vat-2024"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/kien-truc/bo-cuc-va-ket-cau.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "khoa-hoc-hue-mang-xoi-2024"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "bao-chinh-phu-giu-yeu-to-goc-2024"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/kien-truc/vat-lieu-va-trang-tri.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "hoa-sen-trang-tri-gom-2024"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "husta-lang-vua-tu-duc-2022"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/lich-su/cham-nom-va-do-tho.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/lich-su/hinh-thanh-va-chuyen-doi-cong-nang.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "husta-lang-vua-tu-duc-2022"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/tham-quan/luu-y-khi-tham-quan.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "bao-chinh-phu-giu-yeu-to-goc-2024"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "dantri-tien-do-2026-08"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "khoa-hoc-hue-mang-xoi-2024"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "hoa-sen-trang-tri-gom-2024"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "lao-dong-tranh-guong-2023"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/tham-quan/tu-van-tim-hieu-co-vat.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "dsvh-co-vat-di-tich-2003"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "tran-duc-anh-son-dau-ho-2015"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "tuoi-tre-hon-tet-2005"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "dantri-dinh-danh-co-vat-2024"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "bao-tang-phap-lang-phap-lam-2017"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "tuoi-tre-mat-co-vat-2013"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "dantri-can-canh-co-vat-2013"
+        },
+        {
+          "citation": "[9]",
+          "source_id": "phu-nu-bao-ton-tranh-guong-2017"
+        },
+        {
+          "citation": "[10]",
+          "source_id": "thanh-tra-bao-dong-2014"
+        },
+        {
+          "citation": "[11]",
+          "source_id": "cand-bao-ve-co-vat-2020"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/tho-van/nong-lac.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "bao-tang-tho-tren-di-tich-2012"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/timeline/cac-moc-lich-su.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "husta-lang-vua-tu-duc-2022"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "vnexpress-mat-trom-2013"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "bao-chinh-phu-giu-yeu-to-goc-2024"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "dantri-tien-do-2026-08"
+        },
+        {
+          "citation": "[9]",
+          "source_id": "hue-ngay-nay-tien-do-2026-01"
+        },
+        {
+          "citation": "[10]",
+          "source_id": "dantri-tien-do-2026-03"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/tong-quan/gioi-thieu.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "husta-lang-vua-tu-duc-2022"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "khoa-hoc-hue-mang-xoi-2024"
+        },
+        {
+          "citation": "[4]",
+          "source_id": "hoa-sen-trang-tri-gom-2024"
+        },
+        {
+          "citation": "[5]",
+          "source_id": "hdnd-nghi-quyet-98-2021"
+        },
+        {
+          "citation": "[6]",
+          "source_id": "kham-pha-hue-tranh-guong-2003"
+        },
+        {
+          "citation": "[7]",
+          "source_id": "thanh-nien-co-vat-2013"
+        },
+        {
+          "citation": "[8]",
+          "source_id": "dantri-tien-do-2026-08"
+        }
+      ]
+    },
+    {
+      "file": "curated/vi/hue/dia-diem/dien-hoa-khiem/tong-quan/vi-tri-va-cong-nang.md",
+      "citations": [
+        {
+          "citation": "[1]",
+          "source_id": "luu-tru-quoc-gia-khiem-lang-2022"
+        },
+        {
+          "citation": "[2]",
+          "source_id": "husta-lang-vua-tu-duc-2022"
+        },
+        {
+          "citation": "[3]",
+          "source_id": "vov-lang-hoang-hau-2022"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Chưa có nguồn trong hồ sơ xác nhận nghiệm thu, ngày mở lại riêng điện hoặc toàn dự án sau tháng 8/2026.",
+    "Chưa có kết quả thu hồi năm món bị mang đi năm 2013 và hồ sơ bảo quản ché vỡ.",
+    "Chưa có kiểm kê mới kèm ảnh, vị trí và mã của 16 tranh gương; Lao Động 2023 không phải kiểm đếm độc lập.",
+    "Chưa đối chiếu hồ sơ hiện vật để giải quyết khác biệt chạm khắc/tranh gương của Nông Lạc.",
+    "Chưa xác minh ngày đăng trực tuyến bài ghi Huế, 2003; chưa có ảnh định danh riêng từng tranh.",
+    "Chưa xác minh ngày chụp và quyền tái sử dụng công khai ba ảnh tham chiếu.",
+    "Chưa có mã và ngày di chuyển để nối chắc chắn bộ xăm hường, ấn ngà, đầu hồ trong các bài khác năm; chưa có lịch trưng bày hiện tại từng món.",
+    "Chưa có số lượng, mã, kích thước và hiện trạng riêng ấn triện ngà và chóe pháp lam được nghiên cứu 2003 nhắc tại Hòa Khiêm.",
+    "Chưa giải quyết khác biệt gần 20/16 tranh, hướng đầu nghê trái-phải/cả hai phải và số bảo vệ ca trực. Giữ mô tả chi tiết TĐ 124 cao 43 cm thay vì câu tóm tắt tất cả chóe trên 60 cm.",
+    "Chưa có báo cáo giám định giá, hồ sơ phục chế và thông báo thực hiện chủ trương thay tranh gốc bằng phiên bản riêng Hòa Khiêm; lời báo chí có mốc thời gian không thay hồ sơ đó."
+  ]
+}

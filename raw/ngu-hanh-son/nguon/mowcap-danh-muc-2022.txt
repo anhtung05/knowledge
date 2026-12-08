@@ -1,0 +1,23 @@
+LOẠI BẢN LƯU: Trích văn bản từ công cụ đọc web; không phải HTML gốc hoặc toàn bộ trang.
+Tiêu đề: Ma Nhai (Inscriptions) on the Marble Mountains, Danang City
+Cơ quan: Memory of the World Committee for Asia and the Pacific (MOWCAP) Secretariat
+URL: https://mowcaparchives.org/mwc/inct/detl/128
+Ngày lưu trích đoạn tại máy: 2026-12-08
+Phương pháp: Chép các trường mô tả và Registration Year từ kết quả read_web_page fullContent. Công cụ đọc web trả nội dung; urllib tại máy không phân giải được tên miền. Không gán trạng thái HTTP 200 hay thời điểm tải gốc cho bản này.
+Ngày xuất bản web: Chưa xác minh. Năm ghi danh: 2022.
+
+TRÍCH ĐOẠN
+
+Ma Nhai (Inscriptions) on the Marble Mountains, Danang City
+Vietnam - Da Nang Department of Culture and Sports
+
+Inscriptions on the Marble Mountains, Da Nang City, is a system consisting of 78 documents in Chinese and Nom characters (Sino-Nom) carved on cliffs and caves, with variety in content and literary genres, created by the kings and mandarins of Nguyen Dynasty, venerable monks and intellectuals, dating from the first half of the 17th century to the 20th century
+
+This is a unique and irreplaceable documentary heritage, which get the attention of Vietnamese and foreign researchers by its multi-faceted values in history, religion, geography, literature, language, culture and education.
+
+The Inscriptions on the Marble Mountains store the "memories" of the economic, cultural, political and social contacts between Viet Nam and other countries on the maritime route across the region as well as the role of the Vietnamese women in the international marriages in the 17th century.
+
+Registration Year: 2022
+Related Repositories: Da Nang Department of Culture and Sports
+
+HẾT TRÍCH ĐOẠN

@@ -1,5 +1,7 @@
 # Động Huyền Không
 
+**Bổ sung đối chiếu 08/12/2026:** xem [Huyền Không — điểm thờ, tượng và văn khắc](../danh-thang-ngu-hanh-son/thuy-son/hang-dong.md#huyen-khong) và [Hoa Nghiêm — bia 1640, bia Tiểu Cao](../danh-thang-ngu-hanh-son/thuy-son/hang-dong.md#hoa-nghiem). Phần dưới giữ các trích dẫn cũ, chưa rà soát toàn văn. Số 60 văn bản thuộc nguồn khảo sát cũ, khác bộ 78 ghi danh phân 30 tại Huyền Không/20 tại Hoa Nghiêm; chưa đối sánh để kết luận nguyên nhân chênh lệch.
+
 ## Khái quát và đặc điểm
 
 > Bên cạnh thế giới tâm linh, động Huyền Không còn có giá trị lịch sử to lớn. Trong những năm kháng chiến chống Pháp, đây là căn cứ hoạt động bí mật của cán bộ lãnh đạo địa phương và du kích. Trong cuộc chiến tranh xâm lược Việt Nam, Mỹ đã biến Huyền Không thành nơi huấn luyện biệt kích đồng thời cũng là nơi đồn trú của nhiều đơn vị. Năm 1968 quân giải phóng đã đánh bật chúng ra khỏi nơi đây, đồng loạt tấn công nhiều căn cứ lân cận và sân bay quân sự Nước Mặn. Huyền Không trở thành trạm giải phẫu và nơi cất giấu thương binh của quân giải phóng. Nơi đây còn ghi dấu những trận đánh oai hùng của quân dân Quảng Nam - Đà Nẵng, tiêu biểu là trận đánh của anh hùng Phan Hiệp (người Hòa Quý) rạng sáng ngày 23/8/1968. Đại đội trưởng Phan Hiệp được Nhà nước phong tặng Anh hùng lực lượng vũ trang nhân dân và đổi tên thành Phan Hành Sơn. [^1]

@@ -35,7 +35,9 @@ Con số 16 tranh ở Hòa Khiêm là thống kê năm 2003; tổng 24 tranh ở
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Thanh Niên, Bùi Ngọc Long — [Cổ vật quý tại lăng vua Tự Đức bị mất trộm](https://thanhnien.vn/co-vat-quy-tai-lang-vua-tu-duc-bi-mat-trom-18510583.htm), 2013-11-09.
 - [2] Khám Phá Huế, TS. Phan Thanh Hải — [Tổng quan về tranh gương cung đình Huế](https://khamphahue.com.vn/Van-hoa/Chi-tiet/tid/Tong-quan-ve-tranh-guong-cung-dinh-Hue.html/pid/9332/cid/81), bài viết ghi Huế, 2003.

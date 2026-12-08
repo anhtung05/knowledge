@@ -29,7 +29,9 @@ Nếu đối chiếu với dòng tranh thơ ngự chế, *Nông Lạc* không ch
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Bảo tàng Lịch sử quốc gia, CTV Ngô Minh Thuyên/VOV online — [Độc đáo thơ trên di tích ở cố đô Huế](https://baotanglichsu.vn/vi/Articles/2001/66361/djoc-djao-tho-tren-di-tich-o-co-djo-hue.html), 2012-10-10.
 - [2] Khám Phá Huế, TS. Phan Thanh Hải; nguồn Trung tâm Bảo tồn Di tích Cố đô Huế — [Tổng quan về tranh gương cung đình Huế](https://khamphahue.com.vn/Van-hoa/Chi-tiet/tid/Tong-quan-ve-tranh-guong-cung-dinh-Hue.html/pid/9332/cid/81), bài viết ghi Huế, 2003.

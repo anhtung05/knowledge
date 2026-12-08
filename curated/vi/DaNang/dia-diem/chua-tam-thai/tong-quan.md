@@ -1,5 +1,7 @@
 # Chùa Tam Thai
 
+**Bổ sung đối chiếu 08/12/2026:** xem [Tam Thai — lịch sử, biển đề và kim bài đồng](../danh-thang-ngu-hanh-son/thuy-son/chua-chien.md#tam-thai). Phần dưới là các trích dẫn cũ, chưa rà soát toàn văn; riêng đoạn về **Linh Ứng/chùa Ngoài** mô tả địa điểm khác, không phải vị trí Tam Thai. Bản bổ sung phân biệt ba phần núi với kiến trúc chùa và ghi rõ giới hạn niên đại hiện vật.
+
 ## Khái quát và đặc điểm
 
 > Chùa Tam Thai trải qua hơn 200 năm lịch sử với chất liệu nung, mật mía và vôi đường nhưng giờ đây nó được khang trang hơn bởi gạch ngói vững chắc do con người trùng tu lại năm 1907 vì trước đó bị một trận bão lớn làm hư hại. Chùa dựa vào ba thế núi là Hạ thai, Trung thai và Thượng thai, ba ngọn núi này sắp xếp giống ba ngôi sao trong chùm sao Đại Hùng Tinh, người dân thường gọi là sao cày. [^1]

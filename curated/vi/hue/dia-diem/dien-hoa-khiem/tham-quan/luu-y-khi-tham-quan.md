@@ -2,6 +2,8 @@
 
 Hòa Khiêm nằm trong tuyến tham quan Lăng Tự Đức, nhưng từ tháng 4/2024 công trình thuộc dự án tu bổ. Bài Dân trí ngày 13/8/2026 cho biết khối lượng điện đạt khoảng 90% và vẫn còn thi công nền, sàn, chi tiết hoàn thiện. Vì tiến độ và vùng hạn chế có thể thay đổi, cần kiểm tra thông báo của Trung tâm Bảo tồn Di tích Cố đô Huế trước khi đi. [1][2]
 
+Đợt đối chiếu ngày 07/12/2026 chưa có nguồn xác nhận điện đã nghiệm thu hoặc mở lại. Bài báo có tiêu đề nói về nhà hát Minh Khiêm, nhưng đoạn tiến độ Hòa Khiêm là một hạng mục khác; không dùng tình trạng mở/đóng cửa của nhà hát để kết luận khả năng vào điện. Xem [các lần công bố tiến độ](../bao-ton/du-an-2021-2027.md).
+
 ## Những gì nên quan sát
 
 Khi điện mở lại và điều kiện cho phép, các lớp giá trị đáng chú ý gồm:
@@ -21,13 +23,17 @@ Không nên mặc định đồ đang trưng bày là đồ nguyên gốc thời
 
 Không chạm vào tranh gương, đồ gỗ, pháp lam hoặc bề mặt men. Tranh gương có lớp hình ở mặt sau và khung chạm thếp; rung động, độ ẩm và thao tác lau chùi sai có thể gây hại. [8]
 
+Muốn tìm hiểu thêm các đồ trò chơi từng ở điện, cách phân biệt pháp lam với sứ men lam, hoặc ai đưa ra nhận định về giá trị cổ vật, xem [12 câu hỏi tư vấn có dẫn nguồn](tu-van-tim-hieu-co-vat.md) và [bảng người phát biểu](../co-vat/nhan-dinh-chuyen-gia.md). Các bài mới không bảo đảm hiện vật lịch sử đang được trưng bày tại điện.
+
 ## Chụp ảnh và thông tin hiện hành
 
 Quy định chụp ảnh, giờ mở cửa, giá vé, tuyến đi và khu vực công trường là thông tin vận hành có thể đổi. Hồ sơ này không chốt các dữ kiện đó từ nguồn cũ. Hãy theo biển tại di tích và hướng dẫn của nhân viên quản lý.
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Báo Điện tử Chính phủ — [Bảo đảm yếu tố gốc khi triển khai tu bổ, phục hồi di tích lăng Vua Tự Đức](https://baochinhphu.vn/bao-dam-yeu-to-goc-khi-trien-khai-tu-bo-phuc-hoi-di-tich-lang-vua-tu-duc-102241218101144181.htm), 2024-12-17.
 - [2] Dân trí, Vi Thảo — [Mở lại các ô cửa bị bịt kín của nhà hát cổ xưa trong lăng vua Tự Đức](https://dantri.com.vn/du-lich/mo-lai-cac-o-cua-bi-bit-kin-cua-nha-hat-co-xua-trong-lang-vua-tu-duc-20260812175712002.htm), 2026-08-13.

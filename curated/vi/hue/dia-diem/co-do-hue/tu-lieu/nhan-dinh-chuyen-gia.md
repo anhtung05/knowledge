@@ -1,0 +1,101 @@
+# Cố đô Huế — Ai nói gì, bài báo nào dẫn?
+
+Tất cả nội dung dưới đây là **diễn ý**, không phải trích dẫn nguyên văn hoặc cuộc phỏng vấn mới. Chức danh theo cách nguồn giới thiệu lúc đăng. Người phát biểu khác tác giả bài và cơ quan đăng lại; nhiều báo lặp cùng lời không thành nhiều cuộc khảo sát độc lập.
+
+| Người được dẫn | Vai trò theo bài | Diễn ý phát biểu | Bài, ngày và vị trí | Giới hạn sử dụng |
+| --- | --- | --- | --- | --- |
+| Tống Trung Tín | PGS.TS., Viện trưởng Viện Khảo cổ | Giá trị Cửu đỉnh thể hiện ở hình ảnh non sông; nghệ nhân Dương Xuân được cho là tham gia đúc | Ngô An/Thanh Niên, Bảo tàng Lịch sử quốc gia đăng lại 2/12/2011, đầu bài và mục “Kỹ thuật không kém châu Âu”. [18] | Nhận định được báo dẫn, không phải hồ sơ phân tích hợp kim hay danh sách thợ có chữ ký |
+| Phan Thuận An | Nhà nghiên cứu | Các hình Đông Hải, Nam Hải, Tây Hải trên ba đỉnh đầu thể hiện sự quan tâm đến biển | Cùng bài 2011, mục “Ý thức biển trên cửu đỉnh”. [18] | Cách đọc hình và ý nghĩa lịch sử; không phải bản đồ tọa độ |
+| Phan Thanh Hải | TS., Phó giám đốc Trung tâm trong bài 2011 | Nêu cách hiểu về các hình đảo cùng sóng nước trên đỉnh | Cùng bài 2011, mục “Ý thức biển trên cửu đỉnh”. [18] | Giữ tính chất diễn giải của người nói, không biến thành kết luận UNESCO về chủ quyền |
+| Huỳnh Thị Anh Vân | ThS., Giám đốc Bảo tàng Cổ vật Cung đình Huế | Cổ vật cần được hiểu trong không gian văn hóa; áo tế Giao mang ý nghĩa biểu trưng và cần bảo quản đặc biệt | Tiền Phong 8/12/2015, ghi “Theo Dân Trí”; phần mở đầu, mục Áo tế Trời. [12] | Bản đăng lại chưa xác minh tên phóng viên gốc; số lượng hiện vật và danh hiệu thuộc thời điểm 2015 |
+| Phan Thanh Hải | TS., Giám đốc Trung tâm trong bài 2018 | Thuật mức thiệt hại sau chiến tranh; nhấn mạnh nguyên tắc khoa học khi tu bổ | Thế Phong/Báo Chính phủ 11/9/2018, đoạn đầu và cuối. [8] | Các số 1.400/400 là lời được bài dẫn, không phải kiểm kê mới của bộ này |
+| Nguyễn Phước Hải Trung | Phó giám đốc Trung tâm | Bảo tồn cần phối hợp nhiều ngành, công nghệ và nghề truyền thống | Bộ VHTTDL 10/9/2024, theo SGGP; mục “Di sản văn hóa, sinh thái, cảnh quan, thân thiện với môi trường”. [6] | Không phải hướng dẫn tự phục chế; bản lưu chưa nêu phóng viên SGGP |
+| Nguyễn Thanh Bình | Phó chủ tịch thường trực UBND tỉnh Thừa Thiên Huế | Bảo tồn gắn với phát huy giá trị, phát triển du lịch và kinh tế – xã hội | Cùng bài 2024, đoạn cuối. [6] | Quan điểm quản lý theo thời điểm; không coi khẩu hiệu “1 điểm đến 5 di sản” là tổng danh hiệu hiện tại |
+| Ngô Văn Minh | Giám đốc Bảo tàng Cổ vật Cung đình Huế | Áo tế Giao là chất liệu dệt nên cần kiểm soát môi trường, chỉ bày ngắn hạn khi cần | Vi Thảo/Dân trí 6/10/2024, các đoạn sau hai ảnh áo. [13] | Không có ngưỡng nhiệt ẩm hoặc lịch trưng bày hiện hành trong bài |
+| Nguyễn Văn Tưởng | Phòng quản lý kho cổ vật bảo tàng | Kể quá trình nhận ra ngai Duy Tân qua đặc điểm khác ngai thờ và đối chiếu ảnh lịch sử | Nhật Linh/Tuổi Trẻ 28/1/2025, mục “Bảo vật quốc gia từng được xem là đồ thờ tự”. [14] | Lời thuật quá trình nhận diện, chưa thay biên bản kiểm kê và báo cáo hội đồng |
+| Vũ Kim Lộc | Nhà nghiên cứu, người chuyên phục dựng mũ vua Nguyễn | Kể việc được mời xem ngai, đánh giá ý nghĩa hiện vật Duy Tân và vui khi được công nhận | Cùng bài 2025, đoạn sau cuộc họp đối chiếu ảnh. [14] | Không gán cho ông vai trò người chế tác hoặc người một mình phát hiện ngai |
+| Ngô Văn Minh | Giám đốc Bảo tàng | Nêu vị trí bày ngai Duy Tân ở số 3 Lê Trực và dự kiến triển lãm trong năm 2025 | Cùng bài Tuổi Trẻ 28/1/2025, gần cuối. [14] | Kế hoạch triển lãm không tự chứng minh mọi triển lãm đã diễn ra |
+| Ngô Văn Minh | Giám đốc Bảo tàng | Sẽ tăng cường an ninh bảo vệ ngai và hiện vật sau khi ngai Thái Hòa được đưa lại | Vi Thảo/Dân trí 4/6/2026, chú thích ảnh thứ bảy. [17] | Không suy rằng từ đó không thể có mọi rủi ro |
+
+## Bổ sung về cổ vật bảo tàng và hành trình trở về
+
+Các dòng dưới đây gồm cả chuyên gia, người quản lý, người trong cuộc và đại diện hiến tặng; **không phải mọi người phát biểu đều là chuyên gia giám định**. Xem [hồ sơ cổ vật bảo tàng](../co-vat/bao-tang-co-vat-cung-dinh-hue.md) để nối lời dẫn với đúng hiện vật.
+
+| Người được dẫn | Vai trò theo bài | Diễn ý phát biểu | Bài, ngày và vị trí | Giới hạn sử dụng |
+| --- | --- | --- | --- | --- |
+| Trần Đức Anh Sơn | TS., nguyên Giám đốc Bảo tàng Cổ vật Cung đình Huế | Đánh giá mũ quan hồi hương là chiếc mũ quan văn thời Nguyễn còn nguyên vẹn nhất trong những món ông từng thấy | Tường Minh/Lao Động 16/4/2022, mục “Chiếc mũ quan văn thời Nguyễn còn nguyên vẹn nhất”. [25] | Phạm vi kinh nghiệm của người nói, không kiểm kê tuyệt đối toàn thế giới |
+| Vũ Kim Lộc | Nhà nghiên cứu và phục chế cổ vật | Đọc hai giao long như dấu hiệu đặc ân; đối sánh ảnh và dè dặt nghiêng về thời Bảo Đại | Cùng bài Lao Động, các đoạn cuối. [25] | Không chứng minh chủ nhân là Bùi Bằng Đoàn, không phải quyết định định niên đại chính thức |
+| Nguyễn Văn Phương | Chủ tịch UBND tỉnh Thừa Thiên Huế | Cổ vật là nguồn sử liệu; tiếp nhận hiến tặng giúp bảo tồn, phát huy giá trị và phục vụ cộng đồng | Lưu Hương/Báo Chính phủ 17/4/2022, đoạn “Phát biểu tại buổi tiếp nhận…”. [24] | Phát biểu quản lý tại lễ tiếp nhận, không kết luận kỹ thuật về mũ/áo |
+| Đinh Chí Hiếu | Phó Giám đốc Công ty CP Tập đoàn Sunshine theo bài | Kể việc lập nhóm tìm hiểu, đấu giá; mong hai hiện vật giúp nghiên cứu, gìn giữ và phát huy văn hóa Huế | Cùng bài Báo Chính phủ, đoạn sau ảnh áo Nhật Bình. [24] | Đại diện bên hiến tặng, không tự coi là chuyên gia thẩm định; khoảng 35 tỉ trong bài không phải giá riêng mũ |
+| Hoàng Việt Trung | Giám đốc Trung tâm Bảo tồn, người theo dõi phiên đấu | Cho biết áo Nhật Bình được chốt ở 160.000 euro | Võ Thạnh/VnExpress 17/4/2022, đoạn cuối. [26] | Bài ghi không thấy thông tin áo trên website đấu giá; không coi lời dẫn là hóa đơn hay giá hiện tại |
+| Nguyễn Văn Mễ | Nguyên Chủ tịch UBND tỉnh; thuật thời làm Chủ tịch UBND TP Huế năm 1987 | Nhớ việc nhận công văn rồi họp bàn phương án kiện đòi cổ vật | Quang Thành – Thanh Hải – Hương Lài/VietNamNet 9/5/2021, mục “Gian nan đưa cổ vật hồi hương”. [23] | Không gán cả phần dẫn chuyện Bảo Đại cho ông; 1987 không tự là năm phán quyết hoặc bàn giao |
+| Huỳnh Thị Anh Vân | TS., Giám đốc Bảo tàng trong bài 2021 | Nêu quy mô hơn 11.500 hiện vật do đơn vị quản lý tại kho và nhiều điểm di tích | Cùng bài VietNamNet, đầu mục “Gian nan…”. [23] | Không phải toàn bộ trưng bày ở điện Long An hoặc kiểm kê hiện tại |
+| Phan Thanh Hải | TS., Giám đốc Sở Văn hóa Thể thao tỉnh | Đánh giá huy động nguồn lực ngoài ngân sách là hướng hồi hương; kiến nghị cơ chế khuyến khích tổ chức, cá nhân | Tường Minh/Lao Động 17/4/2022, mục “Cần sớm ban hành cơ chế thoả đáng” và “Lần nữa, Huế tiên phong…”. [29] | Kiến nghị/dự báo, không khẳng định chính sách đã được ban hành |
+| Trần Đức Anh Sơn | TS., nguyên Giám đốc Bảo tàng | Nêu kinh nghiệm lập hồ sơ, mời cổ vật về triển lãm và thương lượng trong công cuộc hồi hương | Cùng bài Lao Động, mục “Chính sách linh hoạt của các nước”. [29] | Bình luận kinh nghiệm quốc tế, không hướng dẫn pháp lý hoặc thuế hiện hành; mượn triển lãm không đồng nghĩa chuyển sở hữu |
+| Trần Kỳ Phương | Nhà nghiên cứu văn hóa | Giải thích một phần nguồn gốc sưu tập Chăm từ châu Ô, châu Lý và Trà Kiệu | Cổng thông tin du lịch 24/11/2016, nguồn Báo Nhân dân, đoạn “Theo nhà nghiên cứu…”. [27] | Bản đăng lại chưa xác minh tên phóng viên; không cộng sưu tập tư nhân trong đoạn tiếp vào 86 món bảo tàng |
+
+## Tác giả nghiên cứu bảo tàng và lời báo dẫn về mũ áo, ấn, ngự dụng
+
+Khác hai bảng trên, phần này ghi cả **tác giả trực tiếp viết nghiên cứu**. Không đổi văn của tác giả thành lời trả lời phỏng vấn; không coi người tổng hợp là người đã trực tiếp khảo sát toàn bộ sưu tập. Các sách/đề tài được bài dẫn chưa tự trở thành tài liệu đã đọc toàn văn.
+
+| Người / tác giả | Vai trò và loại nguồn | Diễn ý nội dung | Bài, ngày và vị trí | Giới hạn sử dụng |
+| --- | --- | --- | --- | --- |
+| Trần Đức Anh Sơn | TS., Phó Viện trưởng Viện Nghiên cứu phát triển kinh tế – xã hội Đà Nẵng theo bài 2015; **tác giả** | Phân biệt phục trang theo lễ/cấp bậc; mô tả áo thường triều Khải Định tại Huế có hồng/cúc | Bảo tàng Lịch sử quốc gia, *Trang phục cung đình triều Nguyễn*, 3/7/2015, đoạn áo Khải Định; *Hình ảnh con rồng…*, 5/8/2015, đoạn áo/mũ/hia. [30][31] | Không suy thêm chức vụ tại BTLSQG từ nơi đăng bài; tên mũ bình thiên chưa thống nhất giữa các đoạn/bài |
+| Lan Phương | Ký **Tổng hợp**, không tự thêm học vị/chức vụ | Hệ tên ấn/quan phòng/đồ ký/kiềm ký, dấu kiềm, vật liệu và quy chế | Bảo tàng Lịch sử quốc gia, *Ấn triện đồng triều Nguyễn*, 14/10/2015, các đề mục và thư mục. [32] | Bài tổng hợp dẫn Đặng Văn Thắng, Phạm Hữu Công, Nguyễn Công Việt; không gán họ trực tiếp nói toàn bài |
+| Nguyễn Đình Chiến | TS.; **tác giả chuyên khảo web** | Mô tả kim ấn Tự Đức thần hàn, ấn Dực Tông và các ngọc tỷ Tự Đức | Bảo tàng Lịch sử quốc gia, *Những Kim bảo đời vua Tự Đức*, 21/5/2020, mục 1–4; *Ngọc tỷ ấn vương triều Nguyễn*, 9/10/2015, phần Tự Đức. [33][34] | Không nhập sưu tập này vào Huế; không tự hòa giải Tân Tỵ với suy luận 1879, không đổi Chính Mông bạc thành vàng |
+| Nguyễn Đình Chiến – Đinh Ngọc Triển | TS., nguyên Phó giám đốc; ThS., Trưởng phòng Quản lý hiện vật BTLSQG theo chú thích; **đồng tác giả** | Đồ thư phòng gồm nhiều nhóm; đa số chưa xác định người dùng cụ thể | *Thông báo Khoa học* 2016, *Tìm hiểu các loại bảo vật thuộc văn phòng tứ bảo…*, tr. 60–67/PDF 1–8; chức danh tr. 60, kết luận tr. 67. [35] | Bài nghiên cứu sưu tập BTLSQG, không phải hồ sơ tất cả món ở Huế; các sách/đề tài trong thư mục chưa lưu toàn văn |
+| Nguyễn Đình Chiến | TS.; tác giả, ảnh Quế Hương | Đọc niên hiệu/ngự đề và công năng mực nho/son trên bốn nghiên Thiệu Trị | Bảo tàng Lịch sử quốc gia, *Những chiếc nghiên ngọc đề thơ vua Thiệu Trị*, 13/8/2017, bốn đoạn mô tả. [36] | Không quy lời tác giả cho người chụp ảnh; không dùng lỗi năm mất, phép đếm chữ thơ hoặc câu “duy nhất” thành kết luận tuyệt đối |
+| Trần Đức Anh Sơn – Trần Đình Sơn | Ghi **Bài, ảnh**, không tách phần đóng góp khi nguồn không tách | Công năng tống–tốt–dầm–bàn, bộ theo mùa, nhóm đồ trà châu Âu tại Huế | Bảo tàng Lịch sử quốc gia, *Những bộ đồ trà thời Nguyễn*, 26/6/2016, đoạn đặt hàng, bộ phận và xuân–hạ–đông ẩm. [37] | Không coi mọi ảnh đều hiện vật Huế; mô hình bộ không có dầm và câu khái quát sau đó chưa nhất quán |
+| Nguyễn Đình Chiến – Đinh Ngọc Triển | Đồng tác giả nghiên cứu web | Đồ ăn trầu vàng/bạc/ngọc; minh văn ống nhổ ghi Nguyễn Tận, Ty Vũ khố, 1824 | Bảo tàng Lịch sử quốc gia, *Những bảo vật thuộc bộ đồ ăn trầu…*, 20/6/2016, mục 1–4, đặc biệt mục 4. [38] | Tác giả đọc minh văn, bộ mới chưa tự đọc ảnh; dấu hỏi về chủ nhân không thành tên người sử dụng chắc chắn |
+| Huỳnh Thị Anh Vân | TS., Giám đốc Bảo tàng Cổ vật Cung đình Huế theo bài; **người được báo dẫn** | Điển chế mũ áo làm rõ phẩm trật và nghi lễ | Đồng Văn/Báo Thừa Thiên Huế (nay Huế Ngày Nay), *Hoàng bào triều Nguyễn*, 19/1/2020, đoạn “TS. Huỳnh Thị Anh Vân…”. [39] | Không gán phần mô tả năm mẫu phục chế hoặc kế hoạch triển lãm ở cuối bài thành lời riêng của bà |
+| Trần Quang Đức | Nhà nghiên cứu, tác giả *Ngàn năm áo mũ* theo báo; **người được dẫn** | Hệ tên mũ, trang sức và áo bào tạo đặc trưng phục trang Nguyễn | Cùng bài Đồng Văn, đoạn “Trong Ngàn năm áo mũ” và “Những chiếc mũ…”. [39] | Đây là báo dẫn/diễn giải sách, không phải đã đọc toàn văn sách hoặc một giám định độc lập chiếc mũ hồi hương |
+
+## Tác giả các bản đối chiếu minh văn và mã
+
+Các dòng này là **diễn ý nghiên cứu**, không phải lời phỏng vấn mới. Xem [bảng từng trường hợp](../co-vat/minh-van-va-ma-kiem-ke.md) để biết chỗ nào có bản phiên âm, chỗ nào chỉ là diễn giải hoặc chưa có mã.
+
+| Người / tác giả | Vai trò và loại nguồn | Diễn ý nội dung | Bài, ngày và vị trí | Giới hạn sử dụng |
+| --- | --- | --- | --- | --- |
+| Vũ Huyền Trang | Tác giả bài nghiên cứu, không tự gán chức vụ bảo tàng | Công bố mã BTH06/ĐD05 và số đo áo tế Giao | *Văn hóa Nghệ thuật* số 421, tháng 7/2019; web 16/7/2019, mục Tạo hình áo Long Cổn. [41] | Dạng cũ BTH 06-Đd 05 xuất hiện ở VUSTA 28/3/2006, dẫn Cổ vật tinh hoa 5/2005 nhưng chưa rõ tác giả [42]; không gán bài ấy cho Vũ Huyền Trang hoặc coi là ảnh sổ gốc |
+| Nguyễn Đình Chiến | Tác giả; bài nghiệp vụ giới thiệu là nguyên Phó Giám đốc BTLSQG | Phiên âm Nguyễn Văn Tận trên ống nhổ; phân biệt các trường số hiện vật; mô tả bốn nghiên Thiệu Trị trong bài tạp chí | BTLSQG, Các tượng nhân…, 21/1/2016, mục 1.1/1.3 [40]; PDF quản lý kho tr. 88–89 [43]; Di sản văn hóa 1 (50)/2015, tr. 57–63 [45] | Các nghiên cứu cùng tác giả không thành giám định độc lập; hai mô tả ống nhổ/phiến ngọc chưa đủ gộp; nghiên cứu hệ mã không cấp mã cho từng món |
+| Mai Châm | Ký Tổng hợp, ghi nguồn tác giả gốc Nguyễn Đình Chiến | Tóm lược nghiên ngọc và bộ trà ngọc Thiệu Trị | BTLSQG, Những cổ ngọc đặc sắc…, 26/9/2011; phần nghiên và phần đồ trà. [44] | Chưa đọc bản Di sản văn hóa số 36-2011 được bài dẫn; “cung thiên” khác “cung tả” trong bản 2017, chưa có ảnh đủ rõ để chọn một cách đọc |
+
+## Không gán lời khi bài không nêu người nói
+
+Thông báo hoàn thành phục chế tháng 6/2026 dẫn **Trung tâm Bảo tồn**; không tự gán toàn bộ mô tả kỹ thuật cho Ngô Văn Minh hay một nghệ nhân cụ thể. Bài Dân trí về định danh số 2024 dẫn **đại diện bảo tàng** không nêu tên; không đặt lời ấy vào miệng một giám đốc chỉ vì ông giữ chức cùng thời. [16][19]
+
+## Nguồn
+
+Thu thập, đối chiếu: 2026-12-07. [Hồ sơ nguồn](../../../../../../raw/co-do-hue/README.md).
+
+- [6] Bộ VHTTDL, theo SGGP — [Bảo tồn và phát huy giá trị di sản Cố đô Huế](https://bvhttdl.gov.vn/bao-ton-va-phat-huy-gia-tri-di-san-co-do-hue-20240910161912217.htm), 2024-09-10.
+- [8] Thế Phong/Báo Chính phủ — [Bảo tồn di sản văn hóa Huế: Sự hồi sinh kỳ diệu](https://baochinhphu.vn/bao-ton-di-san-van-hoa-hue-su-hoi-sinh-ky-dieu-102244507.htm), 2018-09-11.
+- [12] Tiền Phong, theo Dân Trí — [Điểm danh những báu vật cung đình](https://tienphong.vn/diem-danh-nhung-bau-vat-cung-dinh-con-lai-o-co-do-hue-post833459.tpo), 2015-12-08.
+- [13] Vi Thảo/Dân trí — [Quy trình lưu giữ đặc biệt với bảo vật quốc gia](https://dantri.com.vn/thoi-su/tiet-lo-quy-trinh-luu-giu-dac-biet-voi-bao-vat-quoc-gia-quy-hiem-20241006100204742.htm), 2024-10-06.
+- [14] Nhật Linh/Tuổi Trẻ — [Ngai vua Duy Tân – báu vật suýt bị lãng quên](https://tuoitre.vn/ngai-vua-duy-tan-bau-vat-suyt-bi-lang-quen-20250127085242105.htm), 2025-01-28.
+- [16] Bộ VHTTDL, theo TTXVN — [Bảo tồn tối đa yếu tố gốc khi phục chế Ngai vua](https://bvhttdl.gov.vn/hue-bao-ton-toi-da-yeu-to-goc-khi-phuc-che-bao-vat-quoc-gia-ngai-vua-trieu-nguyen.htm), 2026-06-04.
+- [17] Vi Thảo/Dân trí — [Sử dụng vàng thật phục chế ngai vua triều Nguyễn](https://dantri.com.vn/du-lich/su-dung-vang-that-phuc-che-ngai-vua-trieu-nguyen-20260604141321549.htm), 2026-06-04.
+- [18] Ngô An/Thanh Niên, Bảo tàng Lịch sử quốc gia đăng lại — [Bộ bách khoa Việt bằng đồng](https://baotanglichsu.vn/vi/Articles/3096/9616/bo-bach-khoa-viet-bang-djong.html), 2011-12-02.
+- [19] Vi Thảo/Dân trí — [Ngắm 10 cổ vật triều Nguyễn vừa được định danh số](https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm), 2024-05-20.
+- [23] Quang Thành – Thanh Hải – Hương Lài/VietNamNet — [Báu vật cung đình triều Nguyễn lưu lạc đến Pháp, gian nan hồi hương](https://vietnamnet.vn/bau-vat-cung-dinh-trieu-nguyen-luu-lac-den-phap-gian-nan-hoi-huong-732793.html), 2021-05-09.
+- [24] Lưu Hương/Báo Chính phủ — [Thừa Thiên Huế: Tiếp nhận và trưng bày hai cổ vật triều Nguyễn](https://baochinhphu.vn/thua-thien-hue-tiep-nhan-va-trung-bay-hai-co-vat-trieu-nguyen-102220417123120836.htm), 2022-04-17.
+- [25] Tường Minh/Lao Động — [Mũ quan triều Nguyễn và trường hợp hi hữu, đặc ân chưa có tiền lệ](https://laodong.vn/van-hoa/mu-quan-trieu-nguyen-va-truong-hop-hi-huu-dac-an-chua-co-tien-le-1034429.ldo), 2022-04-16; bản trích văn bản.
+- [26] Võ Thạnh/VnExpress — [Hai cổ vật triều Nguyễn được đưa vào bảo tàng](https://vnexpress.net/hai-co-vat-trieu-nguyen-duoc-dua-vao-bao-tang-4452467.html), 2022-04-17.
+- [27] Cổng thông tin du lịch, ghi nguồn Báo Nhân dân — [Mở cửa Khu trưng bày cổ vật Chàm tại Huế](https://vietnamtourism.gov.vn/post/22038), 2016-11-24; bản trích văn bản, chưa xác minh phóng viên gốc.
+- [29] Tường Minh/Lao Động — [Mũ quan triều Nguyễn và hướng đi mới cho đấu giá, hồi hương cổ vật](https://laodong.vn/van-hoa/mu-quan-trieu-nguyen-va-huong-di-moi-cho-dau-gia-hoi-huong-co-vat-1034728.ldo), 2022-04-17; bản trích văn bản.
+- [30] Trần Đức Anh Sơn/Bảo tàng Lịch sử quốc gia — [Trang phục cung đình triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3096/18303/trang-phuc-cung-djinh-trieu-nguyen.html), 2015-07-03.
+- [31] Trần Đức Anh Sơn/Bảo tàng Lịch sử quốc gia — [Hình ảnh con rồng trên trang phục cung đình triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3096/18431/hinh-anh-con-rong-tren-trang-phuc-cung-djinh-trieu-nguyen.html), 2015-08-05.
+- [32] Lan Phương (tổng hợp)/Bảo tàng Lịch sử quốc gia — [Ấn triện đồng triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/18676/an-trien-djong-trieu-nguyen.html), 2015-10-14.
+- [33] Nguyễn Đình Chiến/Bảo tàng Lịch sử quốc gia — [Những Kim bảo đời vua Tự Đức](https://baotanglichsu.vn/vi/Articles/3101/71504/nhung-kim-bao-djoi-vua-tu-djuc-1848-1883.html), 2020-05-21.
+- [34] Nguyễn Đình Chiến/Bảo tàng Lịch sử quốc gia — [Ngọc tỷ ấn vương triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/18657/ngoc-ty-an-vuong-trieu-nguyen.html), 2015-10-09.
+- [35] Nguyễn Đình Chiến – Đinh Ngọc Triển/Bảo tàng Lịch sử Quốc gia — [Tìm hiểu các loại bảo vật thuộc văn phòng tứ bảo trong cung vua Nguyễn](https://baotanglichsu.vn/DataFiles/asset/upload/data_hung_/thong_bao_khoa_hoc/so_2_nam_2016/Nguyen_Dinh_Chien_-_Tim_hieu_cac_loai_bao_vat....pdf), *Thông báo Khoa học* 2016, tr. 60–67.
+- [36] Nguyễn Đình Chiến, ảnh Quế Hương/Bảo tàng Lịch sử quốc gia — [Những chiếc nghiên ngọc đề thơ vua Thiệu Trị](https://baotanglichsu.vn/vi/Articles/3101/62045/nhung-chiec-nghien-ngoc-dje-tho-vua-thieu-tri.html), 2017-08-13.
+- [37] Bài, ảnh Trần Đức Anh Sơn – Trần Đình Sơn/Bảo tàng Lịch sử quốc gia — [Những bộ đồ trà thời Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/19310/nhung-bo-djo-tra-thoi-nguyen.html), 2016-06-26.
+- [38] Nguyễn Đình Chiến – Đinh Ngọc Triển/Bảo tàng Lịch sử quốc gia — [Những bảo vật thuộc bộ đồ ăn trầu trong Hoàng cung triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/19292/nhung-bao-vat-thuoc-bo-djo-an-trau-trong-hoang-cung-trieu-nguyen.html), 2016-06-20.
+- [39] Đồng Văn/Báo Thừa Thiên Huế, nay Huế Ngày Nay — [Hoàng bào triều Nguyễn](https://huengaynay.vn/van-hoa-nghe-thuat/thong-tin-van-hoa/hoang-bao-trieu-nguyen-81961.html), 2020-01-19.
+- [40] Nguyễn Đình Chiến/Bảo tàng Lịch sử quốc gia — [Các tượng nhân Ngự xưởng dưới đời vua Minh Mệnh](https://baotanglichsu.vn/vi/Articles/3101/18958/cac-tuong-nhan-ngu-xuong-duoi-djoi-vua-minh-menh.html), 2016-01-21.
+- [41] Vũ Huyền Trang/Tạp chí Văn hóa Nghệ thuật — [Nghệ thuật trang trí trên áo long cổn trong lễ tế Nam giao của Vua triều Nguyễn](https://vanhoanghethuat.vn/nghe-thuat-trang-tri-tren-ao-long-con-trong-le-te-nam-giao-cua-vua-trieu-nguyen.htm), 2019-07-16; số 421, tháng 7/2019.
+- [42] VUSTA — [Tế Giao và áo tế của vua thời Nguyễn](https://vusta.vn/te-giao-va-ao-te-cua-vua-thoi-nguyen-p83636.html), 2006-03-28; ghi nguồn Cổ vật tinh hoa, số 12, tháng 5/2005; chưa rõ tác giả cá nhân.
+- [43] Nguyễn Đình Chiến/Bảo tàng Lịch sử Quốc gia — [Mấy điều suy nghĩ về hoạt động quản lý kho hiện vật tại Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/DataFiles/2023/02/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/1.2.2023/Thong%20bao%20KH%20so%202%20nam%202023/009.pdf), tr. 86–92/PDF 1–7; chưa rõ ngày đăng cụ thể.
+- [44] Mai Châm tổng hợp, ghi tác giả gốc Nguyễn Đình Chiến/Bảo tàng Lịch sử quốc gia — [Những cổ ngọc đặc sắc chế tác dưới thời vua Thiệu Trị](https://baotanglichsu.vn/vi/Articles/3096/9281/nhung-co-ngoc-djac-sac-che-tac-duoi-thoi-vua-thieu-tri-1841-1847.html), 2011-09-26.
+- [45] Nguyễn Đình Chiến — [Cổ ngọc thời Lê–Nguyễn lưu giữ tại Bảo tàng Lịch sử quốc gia](https://dsvh.gov.vn/Upload/files/5012_Co%20ngoc%20thoi%20le%20nguyen.pdf), *Di sản văn hóa* 1 (50)/2015, tr. 57–63; ngày duyệt bài 19/1 không phải ngày đăng đã xác minh.

@@ -2,10 +2,9 @@
 
 Đây là cây thư mục làm việc trên máy, chưa phải corpus đã publish.
 
-- `raw/chua-thien-mu/`: đặt tài liệu nguồn nguyên bản (HTML, PDF, TXT…). Không sửa bản nguồn; giữ URL, tiêu đề, tác giả/cơ quan và ngày thu thập trong hồ sơ nguồn.
-- `curated/vi/hue/dia-diem/chua-thien-mu/`: các file TXT mẫu để biên soạn và review theo chủ đề. Lưu bằng UTF-8, thay các phần trong dấu `[...]` bằng nội dung thực và dẫn nguồn.
-- `curated/vi/hue/nhan-vat/`: hồ sơ nhân vật, mỗi nhân vật có thư mục riêng.
-- `curated/vi/hue/am-thuc/`: hồ sơ món ăn, mỗi món có thư mục riêng.
+- `curated/vi/hue/dia-diem/` và `curated/vi/DaNang/dia-diem/`: hồ sơ các địa điểm được chọn tại Huế và Đà Nẵng, gồm Hội An và Ngũ Hành Sơn. Các điểm thành phần của Ngũ Hành Sơn vẫn có hồ sơ riêng.
+- `curated/vi/DaNang/lich-su-su-kien/champa-tai-vung-quang-nam-da-nang/`: tư liệu về Champa trong vùng.
+- `raw/`: tài liệu nguồn cho các địa điểm còn lại. Không sửa bản nguồn; giữ URL, tiêu đề, tác giả/cơ quan và ngày thu thập trong hồ sơ nguồn.
 
 Các file mẫu chưa có tri thức thực, không được ingestion hoặc publish khi còn placeholder. Chỉ giữ chủ đề có tài liệu; không cần điền mọi chủ đề nếu chưa có nguồn.
 

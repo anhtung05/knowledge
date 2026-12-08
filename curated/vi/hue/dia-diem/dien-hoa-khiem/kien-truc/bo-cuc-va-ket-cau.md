@@ -2,6 +2,8 @@
 
 Một nghiên cứu đăng năm 2024 trong *Tạp chí Khoa học và Công nghệ, Trường Đại học Khoa học, Đại học Huế* xếp Hòa Khiêm vào kiểu nhà kép “trùng lương trùng thiềm”. Theo bảng khảo sát của tác giả, tiền doanh có bảy gian hai chái, chính doanh có năm gian hai chái. [1]
 
+Chi tiết nằm tại **bảng 2, trang in 64 (trang PDF 6)** của nguồn [1]. Bảng 1 ở trang in 62 còn ghi năm xây điện là 1866, nhưng không dẫn hồ sơ khởi công riêng. Không lấy mốc tổng hợp này để thay mốc xây Khiêm Cung 1864–1867 được nguồn lưu trữ và HUSTA đối chiếu trong [hồ sơ lịch sử](../lich-su/hinh-thanh-va-chuyen-doi-cong-nang.md).
+
 ## Nhà kép và hai phần không gian
 
 “Tiền doanh” là tòa phía trước, “chính doanh” là tòa phía sau. Hai khối ghép thành một tổng thể có hệ mái nhiều lớp. Cách tổ chức này tạo không gian phía trước cho tiếp cận và nghi lễ, phía trong cho phần chính của điện; tuy nhiên, nguồn kiến trúc không cung cấp sơ đồ bài trí từng bàn thờ hoặc lối sử dụng từng gian theo thời kỳ.
@@ -20,7 +22,9 @@ Việc hồ sơ dự án nêu “phục hồi” không có nghĩa toàn bộ c�
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Nguyễn Khoa Thanh Vân — [Máng xối – Biểu tượng di sản kiến trúc](https://vjol.info.vn/khoahochue/vi/article/download/168647/144861/291595), *Tạp chí Khoa học và Công nghệ, Trường Đại học Khoa học, Đại học Huế*, tập 25, số 1D, 2024, tr. 59–74.
 - [2] HĐND tỉnh Thừa Thiên Huế — [Nghị quyết 98/NQ-HĐND](https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf), 2021-10-14.

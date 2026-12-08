@@ -1,5 +1,7 @@
 # Động Tàng Chơn
 
+**Bổ sung đối chiếu 08/12/2026:** xem [Tàng Chơn — năm hang nhỏ, văn khắc và bệ Chăm](../danh-thang-ngu-hanh-son/thuy-son/hang-dong.md#tang-chon). Phần dưới là trích dẫn cũ, chưa rà soát toàn văn. Bản bổ sung tách lời hướng dẫn viên với giả thuyết của nhà nghiên cứu về việc di chuyển hiện vật; không xem linga–yoni hay mọi bệ đá là đã chứng minh nguyên vị trí từ thời Chăm. Số lượng ma nhai cần đọc theo phạm vi từng nguồn.
+
 ## Khái quát và đặc điểm
 
 > Động Tàng Chơn và động Huyền Không nằm trên ngọn Thủy Sơn là hai không gian tiêu biểu còn bảo tồn nhiều dấu tích tín ngưỡng Chăm. Trong đó, nổi bật nhất là hệ thống thờ linga - yoni, đây được cho là biểu tượng trung tâm của Ấn Độ giáo. [^1]

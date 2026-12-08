@@ -4,7 +4,7 @@ Vật liệu của Hòa Khiêm tạo thành nhiều lớp: khung gỗ chịu l�
 
 ## Nền gạch thanh lưu ly và hoàng lưu ly
 
-Nghiên cứu của Ngô Ngân Hà và Trần Minh Nhựt năm 2024 ghi nhận nền Điện Hòa Khiêm lát xen kẽ gạch thanh lưu ly màu lục và hoàng lưu ly màu vàng. Bài có ảnh minh họa trực tiếp và xếp đây vào nhóm gạch tráng men dùng ở các công trình cung đình quan trọng. [1]
+Nghiên cứu của Ngô Ngân Hà và Trần Minh Nhựt năm 2024 ghi nhận nền Điện Hòa Khiêm lát xen kẽ gạch thanh lưu ly màu lục và hoàng lưu ly màu vàng. **Hình 3, trang in 76 (trang PDF 7)** có chú thích xác định trực tiếp nền Hòa Khiêm; bài xếp đây vào nhóm gạch tráng men dùng ở các công trình cung đình quan trọng. Đây là tư liệu nghiên cứu năm 2024, không phải xác nhận nền sau khi tu bổ đã hoàn thành năm 2026. [1]
 
 Nghiên cứu trình bày bối cảnh sản xuất gạch ngói tráng men ở Huế và các nguồn cung khác nhau, nhưng không xác định lò sản xuất hoặc niên đại riêng của từng viên gạch tại Hòa Khiêm. Không nên dùng lịch sử chung của lò Long Thọ để gán xuất xứ cho nền điện khi chưa có phân tích vật liệu.
 
@@ -24,7 +24,9 @@ Phan Thanh Hải dẫn *Khiêm Cung Ký* cho biết Hòa Khiêm ban đầu dùng
 
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Ngô Ngân Hà, Trần Minh Nhựt — [Nghệ thuật trang trí gốm trong kiến trúc cung đình Huế](https://vjol.info.vn/dhs/vi/article/download/101444/85574/210800), *Tạp chí Khoa học Trường Đại học Hoa Sen*, số 04, 2024, tr. 70–83.
 - [2] HĐND tỉnh Thừa Thiên Huế — [Nghị quyết 98/NQ-HĐND](https://hdnd.hue.gov.vn/Portals/0/upload/cd2898-NQ-HDND-2021.pdf), 2021-10-14.

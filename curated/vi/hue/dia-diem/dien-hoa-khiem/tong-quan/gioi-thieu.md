@@ -25,9 +25,13 @@ Những nhóm trên có chế độ tư liệu khác nhau. Kiến trúc, đồ t
 
 Dự án “Bảo quản, tu bổ, phục hồi di tích Lăng vua Tự Đức (phần còn lại)” khởi công tháng 4/2024. Phạm vi riêng Hòa Khiêm gồm nền móng, nền lát, tường, khung gỗ, mái, cửa, liên ba, sàn, trang trí mái, án thờ, tủ thờ, nội thất và chiếu sáng. Tháng 8/2026, Dân trí dẫn đại diện Ban quản lý dự án cho biết khối lượng Hòa Khiêm ước đạt khoảng 90%; hệ khung và mái đã hoàn thành, phần nền, sàn và chi tiết hoàn thiện tiếp tục thi công. Đây là ảnh chụp tiến độ tại thời điểm bài báo, không phải xác nhận công trình đã hoàn thành. [5][8]
 
+Đối chiếu ngày 07/12/2026 chưa tìm được nguồn xác nhận nghiệm thu hoặc mở cửa trở lại của riêng Hòa Khiêm. Các mốc ước lượng tháng 1, tháng 3 và tháng 8/2026 được tách riêng trong [hồ sơ bảo tồn](../bao-ton/du-an-2021-2027.md); không dùng thông tin mở cửa tạm thời của nhà hát Minh Khiêm để suy ra điện Hòa Khiêm cũng đã mở.
+
 ## Nguồn
 
-Thu thập, đối chiếu: 2026-11-16.
+Thu thập ban đầu: 2026-11-16. Tải nguồn thô và đối chiếu lại: 2026-12-07.
+
+Bản nguồn và giới hạn sử dụng: [hồ sơ nguồn thô](../../../../../../raw/dien-hoa-khiem/README.md). Ánh xạ nguồn theo bài: `curated_documents` trong [sources.json](../../../../../../raw/dien-hoa-khiem/sources.json).
 
 - [1] Trung tâm Lưu trữ quốc gia I, Đoàn Thị Thu Thủy — [Khiêm Lăng – Lăng của hoàng đế Tự Đức](https://archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/khiem-lang-%E2%80%93-lang-cua-hoang-de-tu-duc.htm), 2022-01-02.
 - [2] Liên hiệp các Hội Khoa học và Kỹ thuật Huế, Phan Thanh Hải — [Lăng Vua Tự Đức](https://husta.vn/lang-vua-tu-duc/), 2022-07-14.
