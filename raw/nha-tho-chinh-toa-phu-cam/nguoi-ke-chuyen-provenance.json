@@ -1,0 +1,13 @@
+{
+  "kind": "editorial_derivation_record",
+  "source_count_unchanged": true,
+  "not_a_primary_source": true,
+  "derived_from_manifest": "sources.json",
+  "narrator_data_path": "tour-context/vi/nha-tho-chinh-toa-phu-cam/nguoi-ke-chuyen.json",
+  "fictional_narrator_ids": [
+    "nha-tho-chinh-toa-phu-cam:linh",
+    "nha-tho-chinh-toa-phu-cam:an",
+    "nha-tho-chinh-toa-phu-cam:mai"
+  ],
+  "limits": "No real-person biography, voice recording, community endorsement or production scene mapping collected."
+}

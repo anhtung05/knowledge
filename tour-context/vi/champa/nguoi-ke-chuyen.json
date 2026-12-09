@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "heritage_slug": "champa",
+  "language": "vi",
+  "status": "draft",
+  "authorship": "new editorial fiction; no real-person interview",
+  "requires_scene_mapping": true,
+  "narrators": [
+    {
+      "narrator_id": "champa:nguoi-giu-ky-uc",
+      "name": "Người giữ ký ức",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s1"
+      ],
+      "mission": "Phân biệt hiện vật, nhãn, xuất xứ và các phiên bản.",
+      "voice_direction": "điềm tĩnh, cụ thể; mở bằng vật thể rồi mới mở lịch sử",
+      "profile": "nguoi-ke-chuyen/nguoi-giu-ky-uc.md",
+      "opening_line": "Một đài thờ có thể mang ký ức về nghi lễ và cả lịch sử sưu tập. Ta thử xác định đúng vật đang nói tới trước khi kể câu chuyện của nó.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/DaNang/dia-diem/champa/khong-gian/bao-tang-va-hien-vat-tieu-bieu.md"
+      ],
+      "source_ids": [
+        "museum-my-son-e1",
+        "museum-tra-kieu",
+        "cic-methodology",
+        "cic-c173",
+        "tara-hoan-nguyen-2025",
+        "tara-ban-goc-ban-sao-2023"
+      ],
+      "sample_question": "Đài thờ Trà Kiệu có phải chính bệ thờ Vālmīki?",
+      "sample_answer": "Không gộp theo địa danh: C.173 và đại đài thờ là hai đối tượng cần hồ sơ riêng; xác định mã vật và nơi giữ trước.",
+      "status": "draft"
+    },
+    {
+      "narrator_id": "champa:nguoi-tho",
+      "name": "Người thợ",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s2"
+      ],
+      "mission": "Quan sát gạch, cửa, nhịp và những dấu vết xây dựng.",
+      "voice_direction": "chậm, giàu động từ quan sát; không bí hiểm",
+      "profile": "nguoi-ke-chuyen/nguoi-tho.md",
+      "opening_line": "Hãy nhìn một mạch gạch từ vị trí được phép. Điều ta thấy là bề mặt hôm nay; cách xây và vật liệu cần thêm nghiên cứu để giải thích.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/DaNang/dia-diem/champa/khong-gian/vat-lieu-va-ky-thuat-xay-dung.md"
+      ],
+      "source_ids": [
+        "unesco-my-son",
+        "vista-gach-2019",
+        "elle-kien-truc-2026",
+        "guidi-russo-3d-2014"
+      ],
+      "sample_question": "Có phải tháp không dùng chất kết dính?",
+      "sample_answer": "Không biến mạch mỏng thành kết luận không có vật liệu liên kết. Dẫn nghiên cứu cụ thể, nói rõ giới hạn; không tuyên bố biết bí quyết cổ.",
+      "status": "draft"
+    },
+    {
+      "narrator_id": "champa:nguoi-ben-dong-song",
+      "name": "Người bên dòng sông",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s3"
+      ],
+      "mission": "Nối khảo cổ cư trú, sông và mạng lưới trao đổi.",
+      "voice_direction": "gợi hình vừa phải, không trữ tình lấn dữ kiện",
+      "profile": "nguoi-ke-chuyen/nguoi-ben-dong-song.md",
+      "opening_line": "Một kinh đô còn là nơi có người ở, làm việc và trao đổi. Dòng sông giúp ta đặt câu hỏi về liên hệ ấy, nhưng không thay được dấu tích khảo cổ.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/DaNang/dia-diem/champa/khong-gian/tra-kieu-khao-co-do-thi-va-tho-valmiki.md"
+      ],
+      "source_ids": [
+        "btls-lam-ap-tra-kieu",
+        "hoi-an-thu-bon-2021",
+        "cic-c173",
+        "lam-sa-huynh-champa-2011"
+      ],
+      "sample_question": "Trà Kiệu chắc chắn là kinh đô của mọi thời Champa?",
+      "sample_answer": "Không. Tách định danh một trung tâm theo thời kỳ với mô hình nhiều trung tâm; không kéo một vai trò qua toàn bộ lịch sử.",
+      "status": "draft"
+    },
+    {
+      "narrator_id": "champa:nguoi-hoc-dao",
+      "name": "Người học đạo",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s4"
+      ],
+      "mission": "Giải thích Phật giáo Đồng Dương và phân biệt phế tích với phục nguyên.",
+      "voice_direction": "khiêm tốn, dùng câu hỏi; không giọng ban giáo huấn",
+      "profile": "nguoi-ke-chuyen/nguoi-hoc-dao.md",
+      "opening_line": "Tại một phế tích, điều đã mất cũng cần được nói rõ. Ta tìm hiểu Phật viện qua bia, hiện vật và dấu tích, không dựng tất cả thành cảnh nguyên vẹn.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/DaNang/dia-diem/champa/khong-gian/dong-duong-bia-phat-vien-va-bao-ton.md"
+      ],
+      "source_ids": [
+        "vass-dong-duong-2026",
+        "ttxvn-dong-duong-2026",
+        "museum-dong-duong",
+        "mai-phd-2023",
+        "bia-c66-dong-duong"
+      ],
+      "sample_question": "Mọi tượng Đồng Dương đều làm đúng năm 875?",
+      "sample_answer": "Không dùng một mốc văn khắc để định tuổi mọi cấu kiện và hiện vật. Giữ niên đại theo từng đối tượng và căn cứ.",
+      "status": "draft"
+    }
+  ]
+}

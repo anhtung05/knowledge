@@ -1,21 +1,19 @@
-# Nhà thờ chính tòa Phủ Cam — Kiến trúc
+# Phủ Cam — kiến trúc và đường dẫn hồ sơ chuyên sâu
 
-Mặt bằng xây dựng nhà thờ mang dạng thánh giá, đầu hướng về phía Nam đuôi hướng Bắc. Nhà thờ có kết cấu theo kỹ thuật xây dựng hiện đại nhưng phần trang trí vẫn theo nghệ thuật cổ điển của phương Tây. Các trụ đỡ được đúc sát vào tường, chạy uốn cong dần về phía trước, mềm mại. Bốn góc mỗi góc có ba trụ đỡ vươn dần ra, tạo thành một không gian đủ rộng ôm kín Cung thánh và bàn thờ.
+Nhà thờ hiện nay do Ngô Viết Thụ thiết kế, thi công từ đầu thập niên 1960 và cung hiến ngày 29/6/2000. Công trình sử dụng bê tông cốt thép, mặt bằng thánh giá Latin và các cấu kiện cong góp phần tạo hình nội thất. Những đặc điểm này khác lớp nhà thờ Gothic tiền nhiệm xây cuối thế kỷ XIX–đầu XX. [1][3]
 
-Lòng nhà thờ rộng, có thể chứa được 2500 người đến dự lễ. Có hai dãy cửa gương màu nằm ở phần trên bên trong lòng nhà thờ cung cấp ánh sáng cho nội thất.
+Hồ sơ kiến trúc đã được triển khai vào thư mục `khong-gian/` để đồng bộ nhóm chủ đề. Đường dẫn cũ này được giữ để những liên kết đã tồn tại vẫn có nơi tiếp tục đọc.
 
-Cung thánh là một hình tròn có các cấp đi lên, trên cung là một hình tròn nhưng nhỏ hơn với bàn thờ bằng đá cẩm thạch nguyên khối.
+- [Mặt bằng và trục](../khong-gian/mat-bang-thanh-gia-va-truc-khong-gian.md).
+- [Kết cấu bê tông và ngôn ngữ hiện đại](../khong-gian/ket-cau-be-tong-va-ngon-ngu-hien-dai.md).
+- [Mặt đứng và hai tháp](../khong-gian/mat-dung-hai-thap-va-tuong-tong-do.md).
+- [Ánh sáng, vật liệu và khí hậu](../khong-gian/anh-sang-vat-lieu-va-khi-hau.md).
+- [Cung thánh và đồ dùng phụng vụ](../khong-gian/cung-thanh-ban-tho-giang-dai-nha-tam.md).
+- [Hình học và giới hạn đo đạc](../khong-gian/hinh-hoc-ty-le-va-gioi-han-do-dac.md).
 
-Nhà tạm, được xây sát vào phần hậu thân nhà thờ, nằm gọn vào phần lõm phía sau và được đặt trên một bệ cao ngay chính giữa.
-
-Bên trong nhà thờ, cánh trái là phần mộ Tổng Giám mục Philípphê Nguyễn Kim Điền, cánh phải đối diện là bàn thờ thánh tử đạo Tống Viết Bường (người gốc Phủ Cam, mất năm 1833).
-
-Phía trước nhà thờ Chính toà Phủ Cam có hai tượng đúc: bên phải là thánh Phêrô, bên trái thánh Phaolô cũng là những bổn mạng của giáo xứ Phủ Cam.
-
-Nhìn tổng thể, nhà thờ Phủ Cam với đỉnh nhà thờ vươn thẳng lên trời trông vẫn thanh thoát nhẹ nhàng, mang tính nghệ thuật và tôn giáo.
+Không công bố kích thước, tỷ lệ vàng hoặc tình trạng kỹ thuật mà chưa có bản vẽ và khảo sát. Hai tháp, nhóm trụ hay các bậc có thể được quan sát về hình học, nhưng việc gắn số đếm với thần học cần chứng cứ thiết kế riêng.
 
 ## Nguồn
 
-- [Nhà thờ chính tòa Phủ Cam – Wikipedia tiếng Việt](https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Ph%E1%BB%A7_Cam) — thu thập 2026-10-31.
-
-Phần nội dung được biên tập, tách mục từ Wikipedia: bỏ giao diện, ảnh, chú thích đánh số và nội dung trùng; áp dụng giấy phép CC BY-SA 4.0 của bài gốc. Lịch sử sửa đổi và tác giả đóng góp có tại liên kết Wikipedia ở trên.
+- [1] [Lược sử Giáo xứ Chính Tòa Phủ Cam](https://tonggiaophanhue.org/tgp-hue/hat-chinh-toa/luoc-su-giao-xu-chinh-toa-phu-cam/) — Nhóm Biên sử Tổng Giáo phận Huế; xuất bản 2020-01-06; tra cứu 2026-12-09.
+- [3] [Nhà thờ Phủ Cam](https://www.tapchikientruc.com.vn/tac-gia-tac-pham/nha-tho-phu-cam.html) — Nguyễn Trần Đức Anh (Hà Thành) – Tạp chí Kiến Trúc; xuất bản 2026-10-28; tra cứu 2026-12-09.

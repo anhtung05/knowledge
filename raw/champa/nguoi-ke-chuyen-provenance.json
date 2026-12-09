@@ -1,0 +1,14 @@
+{
+  "kind": "editorial_derivation_record",
+  "source_count_unchanged": true,
+  "not_a_primary_source": true,
+  "derived_from_manifest": "sources.json",
+  "narrator_data_path": "tour-context/vi/champa/nguoi-ke-chuyen.json",
+  "fictional_narrator_ids": [
+    "champa:nguoi-giu-ky-uc",
+    "champa:nguoi-tho",
+    "champa:nguoi-ben-dong-song",
+    "champa:nguoi-hoc-dao"
+  ],
+  "limits": "No real-person biography, voice recording, community endorsement or production scene mapping collected."
+}

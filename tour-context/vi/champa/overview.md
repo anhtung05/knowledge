@@ -65,6 +65,13 @@ Với câu hỏi về một tập tục đang sống, nêu cộng đồng, ngư�
 Đối chiếu nhãn vật, trạng thái trưng bày, gốc/phiên bản và lối đi đang mở. Nếu có thay đổi, bỏ câu chỉ vật hoặc dùng ảnh có chú thích thời điểm. Tara có lịch sử hợp nguyên và các lần trưng bày có thời hạn; không viết một lời chỉ vật vĩnh viễn dựa trên tin triển lãm. [66][67]
 
 Những số đo dùng ở chặng Mỹ Sơn phải nói rõ là **ví dụ so sánh từ di tích Đà Nẵng khác** khi lấy từ báo cáo Cấm Mít/Phong Lệ/Quá Giáng. Không đổi nơi đo thành tháp đang đứng trước mặt. [65]
+## Bổ sung chuyên sâu và người kể chuyện
+
+- [Champa — nghiên cứu quyền lực qua văn khắc và cảnh quan](../../../curated/vi/DaNang/dia-diem/champa/lich-su/ho-so-quyen-luc-tu-bia-den-canh-quan.md).
+- [Champa — đọc đền tháp theo chuỗi tiếp cận và nghi lễ](../../../curated/vi/DaNang/dia-diem/champa/khong-gian/doc-mot-quan-the-theo-chuoi-nghi-le.md).
+- [Champa — từ thuộc tính hình tượng đến nhận diện có điều kiện](../../../curated/vi/DaNang/dia-diem/champa/van-hoa/than-tuong-hinh-tuong-va-nhan-dien.md).
+- [Hồ sơ người kể chuyện](nguoi-ke-chuyen.md): vai, giọng, lời thoại mẫu, cảnh gợi ý và giới hạn hư cấu.
+
 ## Nguồn đối chiếu
 
 - [6] École française d’Extrême-Orient (EFEO). [Le Champa, une civilisation peu connue](https://www.efeo.fr/exposition-virtuelle/le-champa/Intro/intro.htm). Đối chiếu 2026-12-09.

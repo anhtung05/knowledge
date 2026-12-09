@@ -78,6 +78,13 @@ Các số [N] trong bộ Champa dùng chung một danh mục ở `raw/champa/sou
 - [36 câu hỏi chuyên sâu có nguồn](van-hoa/hoi-dap-chuyen-sau-co-nguon.md).
 
 Nguồn mới gồm ấn bản văn khắc có bản đọc/bản dịch, luận án có mô tả điền dã, nghiên cứu khảo cổ và hồ sơ hiện vật. Các trường hợp chỉ tiếp cận abstract hoặc trích đoạn được ghi trong manifest, không tuyên bố đã đọc phần sau paywall. [48][59][60][61][62]
+## Bổ sung chuyên sâu và người kể chuyện
+
+- [Champa — nghiên cứu quyền lực qua văn khắc và cảnh quan](lich-su/ho-so-quyen-luc-tu-bia-den-canh-quan.md).
+- [Champa — đọc đền tháp theo chuỗi tiếp cận và nghi lễ](khong-gian/doc-mot-quan-the-theo-chuoi-nghi-le.md).
+- [Champa — từ thuộc tính hình tượng đến nhận diện có điều kiện](van-hoa/than-tuong-hinh-tuong-va-nhan-dien.md).
+- [Hồ sơ người kể chuyện](../../../../../tour-context/vi/champa/nguoi-ke-chuyen.md): vai, giọng, lời thoại mẫu, cảnh gợi ý và giới hạn hư cấu.
+
 ## Nguồn
 
 - [1] UNESCO World Heritage Centre. [My Son Sanctuary](https://whc.unesco.org/en/list/949). Đối chiếu 2026-12-09.

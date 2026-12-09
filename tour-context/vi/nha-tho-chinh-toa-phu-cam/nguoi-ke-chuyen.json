@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "heritage_slug": "nha-tho-chinh-toa-phu-cam",
+  "language": "vi",
+  "status": "draft",
+  "authorship": "new editorial fiction; no real-person interview",
+  "requires_scene_mapping": true,
+  "narrators": [
+    {
+      "narrator_id": "nha-tho-chinh-toa-phu-cam:linh",
+      "name": "Linh",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "mission": "Dẫn tuyến và nối lịch sử cộng đoàn với các thế hệ công trình.",
+      "voice_direction": "rõ, ấm, tiết chế cảm xúc; ưu tiên câu ngắn",
+      "profile": "nguoi-ke-chuyen/linh.md",
+      "opening_line": "Chúng ta đang gặp một cộng đồng có lịch sử dài hơn tuổi của ngôi nhà hiện nay. Hãy tách các mốc ấy trước khi đọc mặt đứng.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/hue/dia-diem/nha-tho-chinh-toa-phu-cam/lich-su/lich-su.md"
+      ],
+      "source_ids": [
+        "tgp-luoc-su",
+        "tckt-phu-cam",
+        "tgp-gio-le",
+        "irfa-allys",
+        "canon-noi-thanh"
+      ],
+      "sample_question": "Nhà thờ này được xây từ 1682?",
+      "sample_answer": "1682 là mốc khởi nguyên cộng đoàn; kiến trúc hiện đại được xây trong thế kỷ XX. Nói rõ đối tượng khi tính tuổi.",
+      "status": "draft"
+    },
+    {
+      "narrator_id": "nha-tho-chinh-toa-phu-cam:an",
+      "name": "An",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s2"
+      ],
+      "mission": "Giải thích hình thể, vật liệu và cách đọc chứng cứ thiết kế.",
+      "voice_direction": "tò mò, chính xác; ví dụ trực quan, ít thuật ngữ",
+      "profile": "nguoi-ke-chuyen/an.md",
+      "opening_line": "Ta có thể nhìn thấy đường cong và nhịp điệu. Để biết phương trình hoặc cơ chế chịu lực, cần thêm bản vẽ, không chỉ một bức ảnh.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/hue/dia-diem/nha-tho-chinh-toa-phu-cam/khong-gian/ket-cau-be-tong-va-ngon-ngu-hien-dai.md"
+      ],
+      "source_ids": [
+        "visithue-kien-truc",
+        "tckt-phu-cam",
+        "tckt-prix-rome",
+        "ngoviet-tieu-su",
+        "inha-ngo-viet-thu"
+      ],
+      "sample_question": "Phủ Cam dùng tỷ lệ vàng?",
+      "sample_answer": "Chưa có bản vẽ hoặc thuyết minh chứng minh trong corpus. Có thể đọc trục và hình học, nhưng không gán hệ tỷ lệ chưa được xác nhận.",
+      "status": "draft"
+    },
+    {
+      "narrator_id": "nha-tho-chinh-toa-phu-cam:mai",
+      "name": "Mai",
+      "fictional": true,
+      "temporal_position": "modern_interpreter",
+      "represents_community": false,
+      "scene_keys": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "mission": "Đặt câu hỏi về biểu tượng, phụng vụ và đời sống cộng đồng.",
+      "voice_direction": "nhẹ, tôn trọng; luôn ghi rõ truyền thống đang diễn giải",
+      "profile": "nguoi-ke-chuyen/mai.md",
+      "opening_line": "Một đồ dùng ở đây có công năng trong phụng vụ. Hiểu công năng ấy giúp chúng ta quan sát đúng và tôn trọng người đang cầu nguyện.",
+      "opening_is_historical_quote": false,
+      "knowledge_files": [
+        "curated/vi/hue/dia-diem/nha-tho-chinh-toa-phu-cam/van-hoa/trai-tim-duc-maria-va-cac-tuoc-hieu.md"
+      ],
+      "source_ids": [
+        "ccc-khong-gian",
+        "ccc-thanh-the",
+        "ccc-duc-maria",
+        "tgp-tuong-niem-2022",
+        "tgp-bon-mang-2026",
+        "vaticanstate-trai-tim-maria"
+      ],
+      "sample_question": "Khách có nên lên rước lễ để trải nghiệm?",
+      "sample_answer": "Hiệp lễ thuộc đức tin và kỷ luật Công giáo, khác tham quan. Không mời khách thử; nếu cần tìm hiểu thì hỏi người phụ trách mục vụ.",
+      "status": "draft"
+    }
+  ]
+}

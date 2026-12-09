@@ -1,10 +1,13 @@
 # Tài liệu chuẩn bị cho R2
 
+Hồ sơ người kể chuyện: [Champa](tour-context/vi/champa/nguoi-ke-chuyen.md) và [Phủ Cam](tour-context/vi/nha-tho-chinh-toa-phu-cam/nguoi-ke-chuyen.md). Mỗi bộ có registry JSON cùng thư mục, vai hư cấu hiện đại, liên kết cảnh và nguồn kiến thức; dữ liệu mới ở trạng thái dự thảo.
+
 Đây là cây thư mục làm việc trên máy, chưa phải corpus đã publish.
 
 - `curated/vi/hue/dia-diem/` và `curated/vi/DaNang/dia-diem/`: hồ sơ các địa điểm được chọn tại Huế và Đà Nẵng, gồm Hội An và Ngũ Hành Sơn. Các điểm thành phần của Ngũ Hành Sơn vẫn có hồ sơ riêng.
 - `curated/vi/DaNang/lich-su-su-kien/champa-tai-vung-quang-nam-da-nang/`: tư liệu về Champa trong vùng.
 - [Chuyên đề Champa](curated/vi/DaNang/dia-diem/champa/tong-quan.md): lịch sử, kiến trúc, biểu tượng, văn hóa và tham quan; [nguồn thô](raw/champa/README.md) ánh xạ trích dẫn `[N]` cho từng bài.
+- [Nhà thờ Chính tòa Phủ Cam](curated/vi/hue/dia-diem/nha-tho-chinh-toa-phu-cam/tong-quan.md): lịch sử giáo xứ và công trình, kiến trúc hiện đại, biểu tượng Công giáo, cộng đồng và tham quan; [nguồn thô](raw/nha-tho-chinh-toa-phu-cam/README.md) có đối chiếu sai biệt, giới hạn xác minh và ánh xạ `[N]`.
 - `raw/`: tài liệu nguồn cho các địa điểm còn lại. Không sửa bản nguồn; giữ URL, tiêu đề, tác giả/cơ quan và ngày thu thập trong hồ sơ nguồn.
 
 Các file mẫu chưa có tri thức thực, không được ingestion hoặc publish khi còn placeholder. Chỉ giữ chủ đề có tài liệu; không cần điền mọi chủ đề nếu chưa có nguồn.
@@ -48,6 +51,8 @@ bộ đọc và luồng chat phải được nối riêng. Chỉ nhập cảnh k
 thực tế để kiểm chứng.
 
 Riêng [tuyến Champa](tour-context/vi/champa/overview.md) có kịch bản mới biên soạn theo yêu cầu, được đánh dấu `draft`, `scene_id: null` và `requires_scene_mapping: true`. Đây là bản thảo để duyệt nội dung, chưa phải các cảnh vận hành đã được xác nhận; cần gắn ID thực tế trước khi tích hợp. Bộ Champa dùng tiêu đề `#`, trích dẫn `[N]`, mục `## Nguồn` trong curated; YAML frontmatter chỉ nằm ở `tour-context/vi/`.
+
+[Tuyến Phủ Cam](tour-context/vi/nha-tho-chinh-toa-phu-cam/overview.md) cũng là kịch bản mới theo yêu cầu, dùng vai kể hư cấu hiện đại và cùng trạng thái dự thảo. Các nhãn vùng chỉ là đề xuất, cần khảo sát, xác nhận quyền tiếp đón và ánh xạ ID trước khi vận hành. Hồ sơ Phủ Cam giữ đường dẫn `kien-truc/kien-truc.md` cũ làm bài dẫn tới các mục chuyên sâu ở `khong-gian/`; curated không có YAML frontmatter.
 
 Tên file dễ đọc trên máy, ví dụ `lich-su.txt`, là bản làm việc. Khi upload theo contract trong `docs/chatbot.md`, công cụ cần tính hash nội dung và tạo object key bất biến, ví dụ:
 

@@ -2404,6 +2404,40 @@
         "23": "btls-makara",
         "24": "btls-linga-yoni"
       }
+    },
+    {
+      "file": "curated/vi/DaNang/dia-diem/champa/lich-su/ho-so-quyen-luc-tu-bia-den-canh-quan.md",
+      "title": "Champa — nghiên cứu quyền lực qua văn khắc và cảnh quan",
+      "citations": {
+        "48": "cic-methodology",
+        "49": "cic-c87",
+        "53": "cic-c42",
+        "56": "cic-c30b1",
+        "62": "griffiths-15c-2019"
+      }
+    },
+    {
+      "file": "curated/vi/DaNang/dia-diem/champa/khong-gian/doc-mot-quan-the-theo-chuoi-nghi-le.md",
+      "title": "Champa — đọc đền tháp theo chuỗi tiếp cận và nghi lễ",
+      "citations": {
+        "1": "unesco-my-son",
+        "9": "vista-gach-2019",
+        "10": "elle-kien-truc-2026",
+        "24": "btls-linga-yoni",
+        "60": "guidi-russo-3d-2014"
+      }
+    },
+    {
+      "file": "curated/vi/DaNang/dia-diem/champa/van-hoa/than-tuong-hinh-tuong-va-nhan-dien.md",
+      "title": "Champa — từ thuộc tính hình tượng đến nhận diện có điều kiện",
+      "citations": {
+        "16": "museum-brahma",
+        "17": "museum-visnu",
+        "19": "museum-ganesha",
+        "66": "tara-hoan-nguyen-2025",
+        "67": "tara-ban-goc-ban-sao-2023",
+        "70": "mai-dancing-shiva"
+      }
     }
   ],
   "tour_documents": [
@@ -2524,6 +2558,105 @@
       "scene_id": null,
       "active_area_id": "phat-vien-dong-duong",
       "status": "draft"
+    },
+    {
+      "file": "tour-context/vi/champa/nguoi-ke-chuyen/nguoi-giu-ky-uc.md",
+      "title": "Người giữ ký ức — hồ sơ người kể chuyện",
+      "citations": {
+        "13": "museum-my-son-e1",
+        "15": "museum-tra-kieu",
+        "48": "cic-methodology",
+        "50": "cic-c173",
+        "66": "tara-hoan-nguyen-2025",
+        "67": "tara-ban-goc-ban-sao-2023"
+      },
+      "content_type": "narrator_profile",
+      "heritage_slug": "champa",
+      "language": "vi",
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "last_verified": "2026-12-09",
+      "narrator_id": "champa:nguoi-giu-ky-uc",
+      "scene_keys": [
+        "s1"
+      ]
+    },
+    {
+      "file": "tour-context/vi/champa/nguoi-ke-chuyen/nguoi-tho.md",
+      "title": "Người thợ — hồ sơ người kể chuyện",
+      "citations": {
+        "1": "unesco-my-son",
+        "9": "vista-gach-2019",
+        "10": "elle-kien-truc-2026",
+        "60": "guidi-russo-3d-2014"
+      },
+      "content_type": "narrator_profile",
+      "heritage_slug": "champa",
+      "language": "vi",
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "last_verified": "2026-12-09",
+      "narrator_id": "champa:nguoi-tho",
+      "scene_keys": [
+        "s2"
+      ]
+    },
+    {
+      "file": "tour-context/vi/champa/nguoi-ke-chuyen/nguoi-ben-dong-song.md",
+      "title": "Người bên dòng sông — hồ sơ người kể chuyện",
+      "citations": {
+        "4": "btls-lam-ap-tra-kieu",
+        "8": "hoi-an-thu-bon-2021",
+        "50": "cic-c173",
+        "58": "lam-sa-huynh-champa-2011"
+      },
+      "content_type": "narrator_profile",
+      "heritage_slug": "champa",
+      "language": "vi",
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "last_verified": "2026-12-09",
+      "narrator_id": "champa:nguoi-ben-dong-song",
+      "scene_keys": [
+        "s3"
+      ]
+    },
+    {
+      "file": "tour-context/vi/champa/nguoi-ke-chuyen/nguoi-hoc-dao.md",
+      "title": "Người học đạo — hồ sơ người kể chuyện",
+      "citations": {
+        "11": "vass-dong-duong-2026",
+        "12": "ttxvn-dong-duong-2026",
+        "14": "museum-dong-duong",
+        "61": "mai-phd-2023",
+        "68": "bia-c66-dong-duong"
+      },
+      "content_type": "narrator_profile",
+      "heritage_slug": "champa",
+      "language": "vi",
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "last_verified": "2026-12-09",
+      "narrator_id": "champa:nguoi-hoc-dao",
+      "scene_keys": [
+        "s4"
+      ]
+    },
+    {
+      "file": "tour-context/vi/champa/nguoi-ke-chuyen.md",
+      "title": "Dữ liệu người kể chuyện — danh mục và quy tắc phối hợp",
+      "citations": {},
+      "content_type": "narrator_catalog",
+      "heritage_slug": "champa",
+      "language": "vi",
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "last_verified": "2026-12-09"
     }
   ],
   "editorial_status": "working_corpus_not_published",
@@ -2568,5 +2701,11 @@
   "supplemental_evidence_files": [
     "nguon/southworth-oxford-champa.web.txt",
     "nguon/oxford-and-ngo-van-doanh-search.web.txt"
-  ]
+  ],
+  "narrator_dataset": {
+    "file": "tour-context/vi/champa/nguoi-ke-chuyen.json",
+    "narrators": 4,
+    "status": "draft",
+    "fictional": true
+  }
 }

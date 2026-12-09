@@ -1,24 +1,23 @@
 {
+  "collection": "champa",
   "checked_local_date": "2026-12-09",
-  "checks": {
-    "source_count": 75,
-    "source_files_hash_checked": 75,
-    "source_formats": {
-      "html_response": 56,
-      "original_pdf": 8,
-      "research_notes_with_short_excerpt": 1,
-      "web_tool_output": 10
-    },
-    "curated_documents": 42,
-    "tour_documents": 5,
-    "local_links_checked": 201,
-    "sourced_faq_count": 36,
-    "glossary_entries": 75,
-    "derived_ratios_checked": 6,
-    "topic_terms_checked": 30,
-    "curated_word_tokens": 50542,
-    "tour_word_tokens": 6826
-  },
+  "status": "pass",
+  "curated_documents": 45,
+  "tour_markdown_documents": 10,
+  "source_count": 75,
+  "fictional_narrators": 4,
+  "local_links_checked": 219,
+  "checks": [
+    "all source hashes and sizes",
+    "all markdown file coverage and citation mappings",
+    "local links",
+    "frontmatter location",
+    "narrator source/scene/knowledge references",
+    "fictional status"
+  ],
   "errors": [],
-  "limitations": "Kiểm tra cấu trúc, citation, liên kết, hash, phạm vi và phép tính. Không là phản biện học thuật độc lập, khảo sát hiện trường, xác nhận vận hành qua điện thoại hoặc triển khai tour production. Số word_tokens đếm theo khoảng trắng, không là số từ ngôn ngữ học tiếng Việt."
+  "limitations": [
+    "No new primary sources or real-person interviews collected in this extension.",
+    "Draft narrator data; no community endorsement, field validation, audio production or deployment."
+  ]
 }

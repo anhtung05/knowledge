@@ -1,0 +1,23 @@
+{
+  "collection": "nha-tho-chinh-toa-phu-cam",
+  "checked_local_date": "2026-12-09",
+  "status": "pass",
+  "curated_documents": 37,
+  "tour_markdown_documents": 9,
+  "source_count": 39,
+  "fictional_narrators": 3,
+  "local_links_checked": 137,
+  "checks": [
+    "all source hashes and sizes",
+    "all markdown file coverage and citation mappings",
+    "local links",
+    "frontmatter location",
+    "narrator source/scene/knowledge references",
+    "fictional status"
+  ],
+  "errors": [],
+  "limitations": [
+    "No new primary sources or real-person interviews collected in this extension.",
+    "Draft narrator data; no community endorsement, field validation, audio production or deployment."
+  ]
+}

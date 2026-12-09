@@ -5,7 +5,7 @@ Thu thập, đối chiếu ngày **2026-12-09**, giờ Việt Nam. Phục vụ [
 ## Quy mô và tra cứu
 
 - **75 nguồn**, số `[N]` dùng ổn định trong toàn bộ chuyên đề Champa; đợt chuyên sâu bổ sung [48]–[75], giữ nguyên số 1–47.
-- **42 bài curated** trong ba nhánh lịch sử, không gian, văn hóa và mục lục; **5 file tour-context** gồm tổng quan và bốn cảnh, đã thêm lớp kể và câu hỏi chuyên sâu.
+- **45 bài curated** trong ba nhánh lịch sử, không gian, văn hóa và mục lục; **5 file tour-context** gồm tổng quan và bốn cảnh, đã thêm lớp kể và câu hỏi chuyên sâu.
 - [sources.json](sources.json) có metadata, bản lưu, phương pháp lấy, kích thước, SHA-256 và ánh xạ citation cho từng bài. `local_file` tính từ thư mục này; đường dẫn bài tính từ gốc repo.
 - `published_date: null` là chưa xác minh; không dùng ngày tải hoặc năm nói trong bài thay ngày xuất bản.
 - Bản HTML/PDF tải thành công giữ nguyên phản hồi nội dung; bản công cụ web là văn bản/trích đoạn có ghi phương pháp, không giả làm HTML/PDF nguyên bản. Các phản hồi bị chặn được phân biệt trong metadata.
@@ -99,3 +99,9 @@ Kịch bản mới có vai hư cấu được công khai; `scene_id: null`, `dra
 | [73] `cic-c79` | CIC / EFEO–ISAW | [C. 79 – Pedestal at Mỹ Sơn](https://isaw.nyu.edu/publications/inscriptions/campa/inscriptions/C0079.html) | [html_response](nguon/cic-c79.html) |
 | [74] `cic-c1` | CIC / EFEO–ISAW | [C. 1 – The back of a Viṣṇu Statue at Biên Hòa](https://isaw.nyu.edu/publications/inscriptions/campa/inscriptions/C0001.html) | [html_response](nguon/cic-c1.html) |
 | [75] `british-library-eap1005` | British Library / Endangered Archives Programme | [Continuing the Digitisation of the Endangered Cham Manuscripts in Vietnam (EAP1005)](https://eap.bl.uk/project/EAP1005) | [web_tool_output](nguon/british-library-eap1005.web.txt) |
+
+## Bổ sung dữ liệu người kể chuyện
+
+Đã thêm 4 hồ sơ vai hư cấu và registry JSON có liên kết nguồn; xem [provenance biên tập](nguoi-ke-chuyen-provenance.json). Lần mở rộng này khai triển các nguồn đã lưu, không tuyên bố thu thêm nguồn sơ cấp hoặc phỏng vấn người thật. Manifest đã bao gồm bài chuyên sâu và hồ sơ vai mới.
+
+Tổng sau mở rộng: 45 bài curated, 10 file Markdown tour (gồm kịch bản và hồ sơ vai); số nguồn giữ nguyên 75.
