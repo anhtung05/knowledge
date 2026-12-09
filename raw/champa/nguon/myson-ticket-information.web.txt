@@ -1,0 +1,315 @@
+Nguồn: myson-ticket-information
+Ngày đối chiếu: 2026-12-09 (Asia/Saigon)
+Phương pháp: indexed_search_excerpt; lưu nguyên đầu ra công cụ đọc/tìm kiếm, không phải HTML gốc hoặc toàn văn đầy đủ.
+Giới hạn: thời điểm máy chủ và HTTP status không do công cụ cung cấp; kết quả tìm kiếm có thể chứa các trang liên quan ngoài nguồn chính.
+
+Thông tin mua vé - Mỹ Sơn Bán vé online (https://www.mysonticketonline.vn/information)
+citeturn25search0 [wordlim: 200] Crawled: 2 months ago; 1  | Vé Khách nước ngoài  | 150.000 vnđ ... ###### THỜI GIAN ĐÓNG / MỞ CỬA ... Để tránh nghi ngờ, trong quá trình giao dịch thanh toán tại website mysonticketonline.vn, Ban quản lý Di sản Văn hoá Mỹ Sơn chỉ lưu giữ thông tin chi tiết về đơn hàng đã thanh toán của khách hàng, các thông tin về tài khoản ngân hàng của khách hàng sẽ không được lưu giữ. ... Thời gian lưu trữ thông tin
+
+###### PHÍ THAM QUAN THEO TỪNG LOẠI VÉ
+
+STT  | Loại vé  | Giá vé
+--- | --- | ---
+1  | Vé Khách nước ngoài  | 150.000 vnđ
+2  | Vé Khách Việt Nam  | 100.000 vnđ
+3  | Vé dịch vụ  | 30.000 vnđ
+
+Giá vé được niêm yết tại website là giá bán cuối cùng đã bao gồm thuế Giá trị gia tăng (VAT).
+
+Giá vé có thể thay đổi tùy thời điểm và sẽ được hiển thị rõ tại trang Mua vé khi quý khách tiến hành đặt hàng.
+
+###### THỜI GIAN ĐÓNG / MỞ CỬA
+
+Thời gian đóng/mở cửa
+---
+• Giờ mở cửa bán vé: Từ 06h00 đến 17h30
+• Giờ tham quan di tích: Từ 06h00 đến 18h00
+
+###### THỜI GIAN BIỂU DIỄN VĂN NGHỆ
+
+Nhà biểu diễn văn nghệ  | Khu tháp G
+--- | ---
+• Suất 1: 09h45  | • Buổi sáng: 09h00
+• Suất 2: 10h30  | • Buổi chiều: 14h45
+• Suất 3: 11h15  |  
+• Suất 4: 14h00  |  
+• Suất 5: 16h00  |  
+
+(Nếu thời tiết không thuận lợi, chương trình biểu diễn sẽ tạm dừng tại khu tháp G)
+
+Chương trình âm vang Mỹ Sơn  | Khu Tháp BCĐ
+Buổi sáng: 9 giờ 00 phút Buổi chiều: 14h45 phút  | Vào ngày 15 dương lịch hằng tháng tại khu tháp BCD
+
+ 
+
+Khung giờ hát Dân ca Chăm  | Tại Dốc Tháp H
+Buổi sáng: 9 giờ 00 phút  Buổi chiều: 14h45 phút   | Thứ Hai, thứ Tư và thứ sáu
+
+*Mọi thông tin chi tiết liên hệ:
+
+- Số điện thoại: 0963.412.068
+
+- Email: mysonstr@gmail.com
+
+- Web: disanvanhoamyson.vn
+
+###### HƯỚNG DẪN MUA VÉ ĐIỆN TỬ THAM QUAN KHU DI TÍCH THÁNH ĐỊA MỸ SƠN
+
+Nhằm phục vụ khách du lịch, các công ty lữ hành được tốt nhất, đồng thời đáp ứng kịp thời nhu cầu mua vé khi lượng khách tăng cao trong các ngày nghỉ lễ tại các địa điểm tham quan,
+
+Ban quản lý Di sản Văn hoá Mỹ Sơn xin hướng dẫn mua vé điện tử tham quan.
+
+Để mua vé điện tử, Quý du khách thực hiện các bước như sau:
+---
+1  | Truy cập trang chủ mua vé điện tử https://mysonticketonline.vn
+2  | Chọn Mua vé
+3  | Nhập số lượng người tham quan theo từng loại vé
+4  | Nhập tên, số điện thoại và email để nhận mã vé
+5  | Thanh toán: Chọn một trong các hình thức thanh toán hiển thị trên màn hình
+6  | Sau khi thanh toán thành công sẽ có xác nhận gửi về email khách hàng đã cũng cấp. Quý du khách có thể lưu mã vé , mã tra cứu hoá đơn thông qua số điện thoại khách hàng hoặc từ email xác nhận.
+   | Lưu ý:
+
+  * Trẻ em từ 5 đến 15 tuổi (mua vé dịch vụ trung chuyển)
+  * Trẻ em dưới 5 tuổi miễn phí vé
+ 
+
+###### Hình thức thanh toán
+
+Di sản Văn hoá Mỹ Sơn cung cấp các hình thức thanh toán:
+
+- Quét QR ngân hàng: Đây là phương thức thanh toán qua mã QR được tạo bởi hệ thống của ngân hàng. Người dùng chỉ cần quét mã QR bằng ứng dụng Mobile Banking của ngân hàng để hoàn tất thanh toán.
+
+Hướng dẫn:
+
+Mở ứng dụng Mobile Banking của ngân hàng mà bạn đang sử dụng.
+
+Chọn tính năng "QR Pay".
+
+Quét mã QR được cung cấp bởi trang web.
+
+Nhập số tiền (nếu cần) và xác nhận giao dịch.
+
+- Thẻ Visa: Phương thức thanh toán này dành cho các loại thẻ thanh toán quốc tế như Visa, MasterCard, JCB, UnionPay, được chấp nhận rộng rãi trên toàn thế giới.
+
+Hướng dẫn:
+
+Nhập thông tin thẻ (số thẻ, ngày hết hạn, mã CVV) khi mua hàng trực tuyến.
+
+Xác nhận giao dịch thông qua OTP (mã xác thực một lần) được gửi về số điện thoại đã đăng ký.
+
+- Thanh toán qua thẻ nội địa: Phương thức này áp dụng cho các thẻ ATM nội địa do các ngân hàng trong nước phát hành.
+
+Hướng dẫn:
+
+Chọn phương thức thanh toán qua thẻ nội địa và nhập thông tin cần thiết (số thẻ, ngày hết hạn, mã PIN hoặc OTP) để hoàn tất giao dịch.
+
+Để đảm bảo an toàn thanh toán, Khách hàng lưu ý:
+
+1. Chỉ thực hiện thanh toán trực tuyến tại cửa sổ liên kết từ website mysonticketonline.vn chuyển đến.
+
+2. Sử dụng và bảo quản thẻ và thông tin tài khoản/thông tin thẻ cẩn thận.
+
+3. Ngay khi phát hiện giao dịch phát sinh bất thường nào tại website,  Khách hàng cần liên hệ ngay với bộ phận chăm sóc Khách hàng để được xử lý kịp thời.
+
+4. Kiểm tra tài khoản ngân hàng của mình thường xuyên để đảm bảo tất cả giao dịch qua thẻ đều được kiểm soát.
+
+###### NỘI QUY DU KHÁCH CẦN BIẾT
+
+Nội quy tham quan di tích thường nhằm mục đích bảo vệ và giữ gìn hiện trạng của di tích, đảm bảo an toàn cho du khách và duy trì trật tự. 
+
+Các nội quy cần tuân thủ khi tham quan di tích Mỹ Sơn:
+---
+1  | Quý khách vào tham quan di tích phải mua vé, khi vào cổng mỗi người cầm một vé/thẻ trên tay để tiện việc kiểm tra/kiểm soát.
+2  | Giữ gìn vệ sinh môi trường, an ninh trật tự, thực hiện các quy định về phòng cháy nổ tại khu vực di tích.
+3  | Tuân thủ các hướng dẫn của nhân viên bảo vệ và hướng dẫn viên. Cấm mang chất nổ, chất cháy, chất độc và vũ khí, hung khí nguy hiểm vào di tích.
+4  | Du khách cần ăn mặc lịch sự, kín đáo, tránh mặc quần áo ngắn, hở hang để tôn trọng văn hóa và tín ngưỡng nơi đây.
+5  | Không chạm vào hoặc leo trèo lên các kiến trúc cổ. Không viết vẽ, khắc chữ lên di tích.
+6  | Không xả rác bừa bãi. Sử dụng các thùng rác được đặt xung quanh khu vực tham quan. Không ăn uống trong khu vực di tích.
+7  | Nên đi theo nhóm có hướng dẫn viên để hiểu rõ hơn về lịch sử và văn hóa của di sản.
+8  | Được phép chụp ảnh nhưng không sử dụng đèn flash để tránh làm hỏng các hiện vật. Không quay phim hoặc chụp ảnh với mục đích thương mại mà không có sự cho phép.
+9  | Thực hiện nghiêm túc các quy định khác của ban quản lý khu di sản.
+
+  * Cung cấp các dịch vụ, sản phẩm theo nhu cầu của khách hàng.
+  * Liên hệ xác nhận khi khách hàng đăng ký sử dụng dịch vụ, xác lập giao dịch trên website mysonticketonline.vn.
+  * Tiếp nhận thông tin, góp ý, đề xuất, khiếu nại của khách hàng nhằm cải thiện chất lượng dịch vụ của chúng tôi.
+  * Bảo đảm quyền lợi của khách hàng khi phát hiện các hành động giả mạo, lừa đảo khách hàng.
+  * Cá nhân hóa trải nghiệm của khách hàng trên website.
+  * Liên hệ với khách hàng về các bản cập nhật hoặc thông báo quan trọng.
+  * Xử lý giao dịch và hỗ trợ dịch vụ khách hàng.
+
+Để tránh nghi ngờ, trong quá trình giao dịch thanh toán tại website mysonticketonline.vn, Ban quản lý Di sản Văn hoá Mỹ Sơn chỉ lưu giữ thông tin chi tiết về đơn hàng đã thanh toán của khách hàng, các thông tin về tài khoản ngân hàng của khách hàng sẽ không được lưu giữ.
+
+3. Phạm vi sử dụng thông tin
+
+Ban quản lý Di sản Văn hoá Mỹ Sơn chỉ sử dụng thông tin cá nhân của khách hàng cho các mục đích quy định tại Mục 2 hoặc mục đích khác (nếu có) với điều kiện đã thông báo và được sự đồng ý của khách hàng.
+
+Ban quản lý Di sản Văn hoá Mỹ Sơn sẽ không sử dụng thông tin cá nhân của khách hàng để gửi quảng cáo, giới thiệu dịch vụ và các thông tin có tính thương mại khác khi chưa được khách hàng chấp thuận.
+
+Khách hàng hiểu và đồng ý rằng, Ban quản lý Di sản Văn hoá Mỹ Sơn có nghĩa vụ phải cung cấp thông tin khách hàng theo yêu cầu/quyết định của Cơ quan nhà nước có thẩm quyền và/hoặc quy định pháp luật. Ban quản lý Di sản Văn hoá Mỹ Sơn sẽ được miễn trừ mọi trách nhiệm liên quan đến bảo mật thông tin trong trường hợp này.
+
+4. Thời gian lưu trữ thông tin
+
+Dữ liệu cá nhân cơ bản của khách hàng đăng ký mua vé trực tuyến sẽ được lưu trữ cho đến khi có yêu cầu hủy bỏ. Các thông tin này sẽ được lưu trữ trong hệ thống máy chủ.
+
+5. Chia sẻ thông tin với bên thứ ba (tổ chức/cá nhân)
+
+Vì vậy, Ban Quản lý Di sản Văn hoá Mỹ Sơn cũng khuyến cáo quý khách nên bảo mật các thông tin liên quan đến mật khẩu truy xuất của quý khách và không nên chia sẻ với bất kỳ người nào khác.  
+
+Nếu sử dụng máy tính chung nhiều người, quý khách nên đăng xuất, hoặc thoát hết tất cả cửa sổ Website đang mở.
+
+7. Phương thức người dùng rà soát, bổ sung và chỉnh sửa thông tin cá nhân trước khi xác nhận giao dịch
+
+Người dùng sau khi điền thông tin đặt vé trên website và xác nhận đặt vé. Người dùng tiến hành các bước sau để chỉnh sửa lại thông tin đặt vé.
+
++ Bước 1: Hiển thị cho khách hàng những thông tin sau trên trang web đặt vé:
+
+a) Tên hàng hóa hoặc dịch vụ, số lượng và chủng loại;
+
+b) Phương thức và thời hạn giao hàng hoặc cung ứng dịch vụ;
+
+c) Tổng giá trị của hợp đồng và các chi tiết liên quan đến phương thức thanh toán được khách hàng lựa chọn.
+Khách hàng có thể thực hiện các quyền trên bằng cách liên hệ với chúng tôi qua email hoặc địa chỉ liên lạc được công bố trên website của Ban quản lý Di sản Văn hoá Mỹ Sơn.
+
+Trường hợp khách hàng cung cấp cho Ban quản lý Di sản Văn hoá Mỹ Sơn các thông tin cá nhân không chính xác hoặc không đầy đủ để xác nhận được nhân thân khách hàng, chúng tôi không thể bảo vệ được quyền bảo mật của khách hàng theo quy định trên.
+
+11. Thay đổi chính sách
+
+Chúng tôi có thể cập nhật chính sách này theo thời gian. Mọi thay đổi sẽ được đăng trên website, và khách hàng nên kiểm tra định kỳ để nắm bắt các thay đổi.
+
+12. Cơ chế tiếp nhận và giải quyết khiếu nại của người tiêu dùng liên quan đến việc sử dụng thông tin cá nhân
+
+Chúng tôi cam kết sẽ đảm bảo an toàn cho thông tin cá nhân của quý khách hàng, tuyệt đối không mua bán, trao đổi thông tin khách hàng với bên thứ 3 vì mục đích thương mại. Trong trường hợp máy chủ lưu trữ thông tin bị hacker tấn công dẫn đến mất mát dữ liệu cá nhân khách hàng, chúng tôi sẽ có trách nhiệm thông báo vụ việc cho cơ quan chức năng điều tra xử lý kịp thời và thông báo cho khách hàng được biết.
+
+Khi phát hiện thông tin cá nhân của mình bị sử dụng sai mục đích hoặc phạm vi, khách hàng gửi email khiếu nại đến email mysonstr@gmail.com hoặc số điện thoại: 0963.412.068 để khiếu nại và cung cấp chứng cứ liên quan tới vụ việc. Chúng tôi cam kết sẽ phản hồi ngay lập tức hoặc muộn nhất là trong vòng 3 ngày làm việc (trừ thứ 7 và chủ nhật) kể từ thời điểm nhận được khiếu nại.
+
+13. Thông tin của Ban Quản lý Di sản Văn hoá Mỹ Sơn
+
+Ban Quản lý Di sản Văn hóa Mỹ Sơn
+
+Địa chỉ: Xã Duy Phú, Huyện Duy Xuyên, Tỉnh Quảng Nam, Việt Nam
+Nếu bạn có bất kỳ câu hỏi hoặc yêu cầu liên quan đến chính sách bảo mật này, vui lòng liên hệ chúng tôi qua email: mysonstr@gmail.com hoặc số điện thoại: 0963.412.068
+
+--------------------------------------------------------------------------------
+Thông tin mua vé - Mỹ Sơn Bán vé online (https://mysonticketonline.vn/information)
+citeturn25search1 [wordlim: 200] Crawled: 2 months ago;   * Sau khi đã xác nhận các thông tin của khách hàng cung cấp về giao dịch không thành công, tùy theo từng loại tài khoản khách hàng sử dụng mà việc hoàn tiền sẽ có thời gian khác nhau: ... - Thời gian hoàn tiền không tính các ngày thứ 7, Chủ nhật và lễ Tết ... Chính sách bảo mật thông tin cá nhân được công bố cách thức mà Ban Quản lý Di sản Văn hoá Mỹ Sơn hoặc “Chúng tôi”) thu thập, lưu trữ và xử lý thông tin hoặc dữ liệu cá nhân (“Thông tin cá nhân”) của các Khách hàng của mình thông qua wesite: mysonticketonline.vn.
+###### ĐIỀU KHOẢN SỬ DỤNG
+
+1. Quyền sử dụng
+
+  * Người dùng được phép sử dụng website để tìm kiếm thông tin và mua vé tham quan Khu di tích Mỹ Sơn.
+  * Người dùng cam kết không sử dụng website với các mục đích bất hợp pháp, gây hại hoặc vi phạm quyền lợi của các bên thứ ba.
+
+2.  Điều kiện sử dụng tính năng mua vé trực tuyến
+
+  * Quý khách phải nhập đầy đủ và đúng các thông tin chúng tôi yêu cầu trong quá trình đặt mua vé.
+  * Chúng tôi không chịu bất kỳ trách nhiệm nào, dù trực tiếp hay gián tiếp, đối với những thiệt hại hoặc mất mát gây ra do quý khách không tuân thủ quy định.
+
+3. Quy định về đặt vé trực tuyến
+
+  * Tính năng đặt vé trực tuyến hiện áp dụng cho tất cả các khách tham quan Khu di tích Mỹ Sơn.
+  * Khi tiến hành các bước thanh toán, cần đọc kĩ các thông tin trên địa điểm tham quan, số lượng người và đối tượng tham quan trước khi hoàn tất việc xác nhận tất cả các thông tin về vé.
+  * Quý khách thanh toán giao dịch đặt vé theo “Hướng dẫn mua vé và thanh toán” trước khi nhận mã vé của giao dịch đó. Khi quý khách nhấn ô “Thanh toán” để tiến hành thanh toán có nghĩa là đã xác nhận và đồng ý với Điều khoản sử dụng cho giao dịch mua vé.
+  * Email xác nhận mua sau khi hoàn thành việc thanh toán vé trực tuyến, quý khách sẽ nhận được thư xác nhận thông tin chi tiết vé đã thanh toán thông qua địa chỉ thư điện tử (email) mà quý khách đã cung cấp. Email xác nhận thông tin mua vé có thể đi vào hộp thư rác (spam mail) của bạn, vì vậy hãy kiểm tra chúng trước khi liên lạc với Ban quản lý Di sản Văn hoá Mỹ Sơn.
+
+4. Chính sách về giao nhận
+
+  * Mỗi giao dịch thành công quý khách sẽ nhận được thư xác nhận thông tin chi tiết vé đã thanh toán thông qua địa chỉ thư điện tử (email) mà quý khách đã cung cấp (bao gồm mã đặt vé, mã tra cứu hoá đơn điện tử, liên kết tải file mẫu vé tham quan).
+  * Để lấy hóa đơn điện tử, khách hàng có thể truy cập vào link: https://tracuuhddt78.hilo.com.vn và nhập mã tra cứu đã gửi kèm trong email xác nhận.
+
+5. Chính sách vé và hoàn trả
+
+  * Người dùng cam kết cung cấp thông tin chính xác và đầy đủ khi đăng ký mua vé trực tuyến.
+  * Vé đã mua trên website không được hoàn trả hoặc chuyển nhượng.
+  * Vui lòng kiểm tra thông tin và điều kiện của vé trước khi đặt mua.
+  * Vé có hạn sử dụng từ thời điểm mua vé thành công đến ngày chọn tham quan.
+  * Hiện tại Ban quản lý Di sản Văn hoá Mỹ Sơn chưa hỗ trợ dịch vụ hủy hoặc thay đổi thông tin vé đã thanh toán thành công trên website.
+  * Hệ thống Mua vé online của Ban quản lý Di sản Văn hoá Mỹ Sơn có liên kết với rất nhiều đối tác khác, bao gồm Cổng thanh toán VNPay, các ngân hàng nội địa. Việc thanh toán thành công hay không phụ thuộc rất nhiều vào kết nối mạng của quý khách, việc truyền dẫn, nhận và trả tín hiệu của các tổ chức đối tác trên. Ban quản lý Di sản Văn hoá Mỹ Sơn chỉ thực hiện hoàn tiền trong trường hợp khi giao dịch, tài khoản của quý khách đã bị trừ tiền nhưng hệ thống của chúng tôi không ghi nhận việc mua vé đó, và quý khách không nhận được xác nhận mua vé thành công. Khi đó, quý khách vui lòng liên hệ hotline 0963.412.068 (từ 6:00 đến 17:00 tất cả các ngày trong tuần) hoặc bạn có thể liên hệ với chúng tôi qua địa chỉ email mysonstr@gmail.com để được hỗ trợ.
+  * Sau khi đã xác nhận các thông tin của khách hàng cung cấp về giao dịch không thành công, tùy theo từng loại tài khoản khách hàng sử dụng mà việc hoàn tiền sẽ có thời gian khác nhau:
+
+- Thẻ ATM ( Nội địa): hoàn tiền trong 07-15 ngày (không tính cuối tuần và ngày lễ)
+
+- Riêng các giao dịch thanh toán bằng tiền trong ví điện tử: sẽ được hoàn trực tiếp vào số dư ví trong vòng 05-10 ngày (không tính cuối tuần và ngày lễ). Còn các trường hợp thanh toán bằng ví nhưng thông qua liên kết thẻ sẽ tương tự 2 trường hợp thẻ nội địa và quốc tế như trên.
+
+- Thời gian hoàn tiền không tính các ngày thứ 7, Chủ nhật và lễ Tết
+
+- Trước khi thanh toán vé trực tuyến, chúng tôi khuyên quý khách nên xác nhận lại Địa điểm, Số lượng người tham quan, đối tượng muốn tham quan
+
+6. Quyền và trách nhiệm của chúng tôi
+
+  * Chúng tôi cam kết cung cấp dịch vụ bán vé trực tuyến chất lượng cao và bảo mật thông tin cá nhân của người dùng.
+  * Chúng tôi không chịu trách nhiệm về bất kỳ thiệt hại trực tiếp, gián tiếp hoặc sự cố nào phát sinh từ việc sử dụng website.
+
+7. Sử dụng dữ liệu cá nhân
+
+  * Thông tin cá nhân của người dùng sẽ được bảo mật theo chính sách bảo mật của chúng tôi. Người dùng đồng ý rằng chúng tôi có quyền sử dụng thông tin này để cung cấp dịch vụ và cải thiện trải nghiệm người dùng.
+  * Chúng tôi sẽ không chia sẻ thông tin cá nhân của người dùng với bất kỳ bên thứ ba nào trừ khi có sự đồng ý của người dùng hoặc theo yêu cầu pháp lý.
+
+8. Thay đổi điều khoản sử dụng
+
+  * Chúng tôi có quyền thay đổi hoặc cập nhật các điều khoản sử dụng này vào bất kỳ thời điểm nào.
+  * Các thay đổi sẽ có hiệu lực ngay sau khi được đăng tải trên website.
+
+9. Liên hệ
+
+  * Nếu bạn có bất kỳ câu hỏi hoặc thắc mắc nào về điều khoản sử dụng, vui lòng liên hệ với chúng tôi qua email  mysonstr@gmail.com hoặc số điện thoại: 0963.412.068
+
+--------------------------------------------------------------------------------
+Thánh địa Mỹ Sơn: giá vé, giờ mở cửa và cách đi | eno.vn (https://eno.vn/huong-dan/thanh-dia-my-son-gia-ve-cach-di)
+citeturn25search2 [wordlim: 200] Published: 5 days ago; Crawled: yesterday; Khách nước ngoài  | Giá:150.000 đ  | Ghi chú:Mỗi người
+Vé dịch vụ (xe điện)  | Giá:30.000 đ  | Ghi chú:Trẻ từ 5 đến 15 tuổi mua vé này để đi xe điện ... Giá vé trên cổng bán vé Mỹ Sơn (mysonticketonline.vn), đọc ngày 27/11/2026. ... Nghị quyết miễn phí cho trẻ em dưới 16 tuổi và học sinh, sinh viên; công dân Việt Nam từ 60 tuổi trở lên; công dân Việt Nam có giấy xác nhận khuyết tật; người hưởng chính sách ưu đãi văn hóa theo Quyết định 170/2003/QĐ-TTg; và khách ngoại giao.
+--------------------------------------------------------------------------------
+Thánh địa Mỹ Sơn cổng bán vé trực tuyến cho du khách - Tuổi Trẻ Online (https://tuoitre.vn/my-son-mo-cong-ban-ve-tham-quan-qua-mang-2024100907371379.htm)
+citeturn25search3 [wordlim: 200] Published: 2.2 years ago; Crawled: last month; Thay vì phải tới quầy, từ nay khách ở bất cứ đâu có nhu cầu vào tham quan Thánh địa Mỹ Sơn thì có thể vào web mysonticketonline.vn bằng tiếng Việt và tiếng Anh để lựa vé phù hợp.
+
+Vé tham quan cho khách nước ngoài là 150.000 đồng/vé, với người có quốc tịch Việt Nam là 100.000 đồng/vé. ... Sau thời gian dài khai quật, một con đường thần đạo dành cho các tín ngưỡng thiêng dẫn vào tháp K trong quần thể Khu đền tháp Mỹ Sơn được phát hiện.
+--------------------------------------------------------------------------------
+ỦY BAN NHÂN DÂN (https://cdn.thuvienphapluat.vn/uploads/nhadat/2025/TTHN/21032025/thong-bao-gia-ve.pdf#page=1)
+citeturn25search12 [wordlim: 200] Giá vé theo thời gian (không giới hạn số lượt đi lại trong thời gian quy định) ... d) Giá vé tháng cho hành khách học sinh – sinh viên: 150.000 đồng/người/vé/ngày (không giới hạn số lượt đi lại trong 30 ngày).
+--------------------------------------------------------------------------------
+Metashow: Triển Lãm Nghệ Thuật Ánh Sáng | Vio (https://vioapp.io/vi-vn/event/metashow-trien-lam-nghe-thuat-anh-sang)
+citeturn25search4 [wordlim: 200] Crawled: today; Từ những không gian nghệ thuật sống động đến các trải nghiệm kính MR, chụp ảnh AI, camera 360° và nhiều hoạt động tương tác, MetaShow hứa hẹn mang đến những khoảnh khắc đáng nhớ cho bạn, gia đình và bạn bè. ...   * Trước khi vào triển lãm, quý khách vui lòng đeo vòng tay theo hướng dẫn của nhân viên tại quầy vé. ... 150,000đ
+--------------------------------------------------------------------------------
+3
+
+gồm cả thời gian tối đa 02 ngày trước ngày thi (https://laichau.gov.vn/upload/2000066/20260202/BAN_SO_SANH__THUYET_MINH_DU_THAO_NGHI_QUYET_THAY_THE_VOI_NGHI_QUYET_SO_10__chinh_e2701.pdf#page=3)
+citeturn25search13 [wordlim: 200] Published: 10 months ago; Crawled: 10 months ago; - Đối với các giải thi đấu thể thao cấp tỉnh: 150.000 đồng/người/ngày; ... - Đối với đối tượng thuộc diện hưởng lương từ ngân sách nhà nước đã được đảm bảo chế độ chi tiền ăn trong thời gian tham dự giải thi đấu thể thao sẽ không được thanh toán phụ cấp tiền lưu trú công tác phí theo quy định tại Điểm b, Khoản 3, Điều 1 Nghị quyết số 15/2017/NQ-HĐND ngày 14 tháng 7 năm 2017 của Hội đồng nhân dân tỉnh quy định mức chi công tác phí, chi hội nghị trên địa bàn tỉnh Lai Châu.
+--------------------------------------------------------------------------------
+Triển lãm nghệ thuật ánh sáng «Metashow» 2026 | CityGuide (https://cityguide.vn/vn/ho-chi-minh/su-kien/van-hoa-va-nghe-thuat/sap-dat-nghe-thuat/trien-lam-nghe-thuat-anh-sang-metashow-0c43f858-4129-4593-b593-29848fd6eef4)
+citeturn25search5 [wordlim: 200] Published: today; Thời gian 10:00–22:00
+
+Vé 150.000 ₫ – 650.000 ₫ ... Vé · CTicket Sự kiện trên Facebook ... Tuỳ hạng vé, chuyến đi kéo dài 60–150 phút.
+--------------------------------------------------------------------------------
+Các loại vé Sun World Sam Son và cách chọn tiết kiệm (https://sunworld.vn/vi/sam-son/tin-tuc-sunworld/cac-loai-ve-sun-world-sam-son-va-cach-chon-tiet-kiem-19455)
+citeturn25search6 [wordlim: 200] Published: 3 months ago; Crawled: 2 months ago; Hiện tại, giá vé thường đang được áp dụng là 150.000 VNĐ cho cả người lớn và trẻ em có chiều cao từ 100 cm đến 140 cm, trong khi trẻ em dưới 100 cm được miễn phí. ... Với vé năm, du khách có thể thoải mái vui chơi, không giới hạn số lần trong khoảng thời gian cho phép.
+--------------------------------------------------------------------------------
+Metashow (https://metashow.vn/product/ve-tre-em-standard-s.html?g=436&id=7326)
+citeturn25search7 [wordlim: 200] Crawled: 3 months ago; Giá:   150,000 VND ... ### 🌙Giá vé : Ngày thường: 150.000 VNĐ |  Cuối tuần/Lễ: 250.000 VNĐ ...   * Không giới hạn thời gian tham quan (thời gian gợi ý: 60 – 90 phút)
+--------------------------------------------------------------------------------
+Thời gian mở cửa & Hoạt động tại Khoang Xanh Suối Tiên (https://khoangxanhsuoitien.com.vn/thoi-gian-hoat-dong/)
+citeturn25search8 [wordlim: 200] Crawled: today; Trẻ em (0.9m – < 1,3m)  | 150.000 VNĐ/vé  | Giảm 10% (không áp dụng dịp lễ, Tết) ... Với thời gian mở cửa linh hoạt, thiên nhiên trong lành và hệ thống trò chơi từ nhẹ nhàng đến mạo hiểm, Khoang Xanh – Suối Tiên là lựa chọn lý tưởng cho các kỳ nghỉ ngắn ngày, dã ngoại cuối tuần cùng gia đình, nhóm bạn hoặc công ty.
+--------------------------------------------------------------------------------
+tintuconline.com.vn (https://tintuconline.com.vn/nhung-quy-dinh-danh-cho-khan-gia-tham-du-concert-anh-trai-vuot-ngan-chong-gai-619514.html)
+citeturn25search9 [wordlim: 200] Crawled: last month; Concert Anh trai vượt ngàn chông gai tại Hà Nội, số lượng xếp hàng chờ khi mở bán vượt quá 150.000 người và sau 40 phút, vé đã bán hết. ... Lượng khán giả chờ mua vé trên hệ thống lên đến con số 150.000 người và tốc độ hết vé nhanh đến chóng mặt, trong vòng chưa tới một giờ đồng hồ (tính cả thời gian chờ đợi website khắc phục sự cố) là điều hết sức ấn tượng với một concert nội địa.
+--------------------------------------------------------------------------------
+Vé TTC World - Thung Lũng Tình Yêu - Đà Lạt — giá vé và đặt online - Viet Nam Express Tour (https://vnexpresstour.com/ve-vui-choi/ttc-world-thung-lung-tinh-yeu-da-lat)
+citeturn25search10 [wordlim: 200] Crawled: 3 days ago; Vui lòng kiểm tra kỹ ngày sử dụng và số lượng vé trước khi thanh toán. ... Thời gian show diễn hàng ngày: ... Giá từ 150.000₫ / vé
+--------------------------------------------------------------------------------
+Metashow (https://metashow.vn/product/ve-nguoi-lon-standard-l.html?g=436&id=7326)
+citeturn25search11 [wordlim: 200] Crawled: 3 months ago; Giá:   150,000 VND ... ### 🌙Giá vé : Ngày thường: 150.000 VNĐ |  Cuối tuần/Lễ: 250.000 VNĐ ...   * Không giới hạn thời gian tham quan (thời gian gợi ý: 60 – 90 phút)
+--------------------------------------------------------------------------------
+LL
+PICKLEBA
+SALE UP TO 50%
+SALE UP TO 50% 
+NAY CHỈ (https://www.aseanresort.vn/UploadFile/B%E1%BA%A2NG%20GI%C3%81%20PICKLEBALL.pdf#page=1)
+citeturn25search14 [wordlim: 200] Published: 7 months ago; THỜI GIAN T2 - T6 | KHUNG GIỜ 05:00 - 17:00 | GIÁ 70.000 vnđ/ h --- | --- | --- THỜI GIAN None | KHUNG GIỜ 17:00 - 21:00 | GIÁ 140.000 vnđ/ h THỜI GIAN None | KHUNG GIỜ 21:00 - 24:00 | GIÁ 100.000 đ/ h THỜI GIAN THỜI GIAN | KHUNG GIỜ KHUNG GIỜ | GIÁ GIÁ THỜI GIAN T7 - CN | KHUNG GIỜ 05:00 - 17:00 | GIÁ 100.000 vnđ/ h THỜI GIAN None | KHUNG GIỜ 17:00 - 21:00 | GIÁ 150.000 vnđ/ h THỜI GIAN None | KHUNG GIỜ 21:00 - 24:00 | GIÁ 100.000 vnđ/ h THỜI GIAN VÉ THÁNG | KHUNG GIỜ None | GIÁ None THỜI GIAN 700.000 vnđ/ khách/ Tháng | KHUNG GIỜ None | GIÁ None*Ưu đãi chỉ áp dụng trong 3 tháng 10-11-12
+--------------------------------------------------------------------------------
+Ký bởi Trung tâm Tin học - (https://congbao.vinhphuc.gov.vn/congbao/congbao.nsf/4F700968B9538E2347258BCC000C93B0/%24file/Bieu%20kem%20QD%201578_signed.pdf#page=8)
+citeturn25search15 [wordlim: 200] Published: 1.1 years ago; 16  |  | Thời gian hành trình/ngày của lái, phụ xe  | Giờ  | 7  | 7  | ...  |  | - Giá vé tháng không ưu tiên  | Đồng  | 150.000  | 150.000  |
+--------------------------------------------------------------------------------
+VĂN HÓA - VĂN NGHỆ (https://media.baovanhoa.vn/Uploaded/Editions/141_DQOX.pdf#page=10)
+citeturn25search16 [wordlim: 200] Published: 2.0 years ago; Dù mỗi tài khoản chỉ được mua tối đa 4 vé hạng thường hoặc 10 vé VIP, số người chờ mua vẫn đạt con số ấn tượng 150.000. ... Việc các chương trình nhạc Việt trên liên tiếp cháy vé trong thời gian ngắn là một cột mốc quan trọng, cho thấy tiềm năng phát triển mạnh mẽ của ngành giải trí nước nhà. ... Sự kiện BlackPink diễn tại Hà Nội với 70.000 khán giả từng được nhìn nhận là khó có thể thực hiện với làng nhạc Việt, thế nhưng, chỉ sau một thời gian ngắn, các “anh trai” đã nhanh chóng vượt qua con số này, kéo khán giả trở lại với âm nhạc nước nhà thay vì hâm mộ nhạc Âu - Mỹ và Kpop.
+--------------------------------------------------------------------------------
+Evaluation Only. Created with Aspose.Cells for .NET.Copyright 2003 - 2020 Aspose Pty Ltd. (https://sontaythuong.quangngai.gov.vn/upload/2007044/20250915/CVPL_UBND_120925_KP%20to%20chuc%20DH%20MT%20TQVN.pdf#page=8)
+citeturn25search17 [wordlim: 200] Published: 1.2 years ago; TT 2 | NỘI DUNG: Tiền ăn cho người không hưởng lương từ ngân sách nhà nước | ĐVT Người | Số lượng 120 | Thời gian 1,5 | Đơn giá 150.000 | Thành tiền 27.000.000 | Ghi chú Khoản 7, Điều 1, Thông tư 12/2025/TT-BTC --- | --- | --- | --- | --- | --- | --- | --- TT 3 | NỘI DUNG: Tiền phô tô tài liệu | ĐVT Người | Số lượng 150 | Thời gian 1,5 | Đơn giá 30.000 | Thành tiền 6.750.000 | Ghi chú Điểm 2, Điều 6, Nghị quyết 46/2017/NQ- HĐND TT VI | NỘI DUNG: Kinh phí quà lưu niệm các đồng chí ban chấp hành không tái cử | ĐVT Người | Số lượng 12 | Thời gian | Đơn giá 500.000 | Thành tiền 6.000.000 | Ghi chú
+

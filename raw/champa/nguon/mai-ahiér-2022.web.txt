@@ -1,0 +1,22 @@
+Nguồn: mai-ahiér-2022
+Ngày đối chiếu: 2026-12-09 (Asia/Saigon)
+Phương pháp: web_reader_text; lưu nguyên đầu ra công cụ đọc/tìm kiếm, không phải HTML gốc hoặc toàn văn đầy đủ.
+Giới hạn: thời điểm máy chủ và HTTP status không do công cụ cung cấp; kết quả tìm kiếm có thể chứa các trang liên quan ngoài nguồn chính.
+
+journals.openedition.org (https://journals.openedition.org/extremeorient/pdf/2723)
+citeturn22view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://journals.openedition.org/extremeorient/pdf/2723","lineno":28}); Total lines: 14
+L0: 【0†Image: OpenEdition】
+L1: 
+L2: Loading...
+L3: 
+L4: Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+L5: 
+L6: Ce site utilise Anubis, un outil qui filtre les robots nuisibles.
+L7: Nous vérifions actuellement que vous n’êtes pas un robot.
+L8: 
+L9: En cas de problème, contactez-nous à contact(at)openedition.org
+L10: 
+L11: This site uses Anubis, a tool which filters out harmful bots.
+L12: We’re currently verifying that you’re not a robot.
+L13: If you encounter a problem, please contact us at contact(at)openedition.org
+

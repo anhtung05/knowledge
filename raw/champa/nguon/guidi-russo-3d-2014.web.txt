@@ -1,0 +1,245 @@
+Nguồn [60]: guidi-russo-3d-2014
+Ngày đọc: 2026-12-09 (Asia/Saigon)
+Phương pháp: đầu ra công cụ web đọc nguồn hoặc trích đoạn lập chỉ mục; không phải HTML/PDF gốc.
+Giới hạn: chỉ nội dung trả về, có thể kèm trang liên quan; không khẳng định đã thu được toàn văn.
+
+3D survey and virtual reconstruction of archeological sites (https://re.public.polimi.it/bitstream/11311/864950/3/3D%20survey%20and%20virtual%20reconstruction%20of%20archeological%20sites_11311-864950_Russo.pdf#page=1)
+citeturn46view0 [wordlim: 200] Crawled: 2 weeks ago; Content type: application/pdf; Source: open({"ref_id":"turn40search12","lineno":null}); Total lines: 437
+L0: # 3D survey and virtual reconstruction of archeological sites
+L1: 
+L2: **Gabriele Guidi**<sup>a,*,</sup>, **Michele Russo**<sup>b</sup>, **Davide Angheleddu**<sup>a</sup>
+L3: 
+L4: <sup>a</sup> Politecnico di Milano – Department of Mechanics, Via La Masa, 1, 20156 Milan, Italy
+L5: <sup>b</sup> Politecnico di Milano – Department of Design, Via Durando 38/A, 20158 Milan, Italy
+L6: 
+L7: Received 17 September 2013
+L8: Accepted 17 January 2014
+L9: Available online 14 February 2014
+L10: ## 1. Introduction
+L11: 
+L12: In the last decade, the use of 3D acquisition techniques in the archeological field has allowed to widen the scope of the geometric survey process, providing high resolution *reality-based digital models* capable to be linked with different historical documentations, greatly improving the conventional bi-dimensional hand-made survey with a consequent gain of knowledge for the archeologists.
+L13: Another possible output, supported both by reality-based models and historical data, can lead to the generation of suggestive *3D digital reconstructions* of architectures not anymore existing, made lively through Computer Graphics. These can be useful for a careful interpretation of the existing ruins but sometimes they might also be capable to suggest new archeological discoveries.
+L14: A weak part of the latter process is represented by the possible lack of scientific reliability on the reconstructed model, due to the actual disjunction between the modelers producing the final computer graphics output, and the archeologist owning the knowledge for creating the appropriate reconstructive hypotheses.
+L15: The methodology here proposed is based on a first extensive 3D documentation of the site in its current state, followed by an iterative interaction between archeologists and digital modelers, leading to a progressive refinement of the reconstructive hypotheses. The starting point of the method is the reality based model, that, together with ancient drawings and documents, is used for generating the first reconstructive step.
+L16: Such rough approximation of a possible architectural structure can be annotated through archeological considerations that have to be confronted with geometrical constraints, producing a reduction of the reconstructive hypotheses to a limited set, each one to be archeologically evaluated. This refinement loop on the reconstructive choices is iterated until the result becomes convincing by both points of view, integrating all the available starting data in the best way.
+L17: The aforementioned approach to the digital reconstruction problem has been verified on the ruins of five temples in the Mỹ Son site, a wide archeological area located in central Vietnam. Created by the ancient Cham civilization active in Vietnam from 7th to 18th century, it has been listed as a UNESCO World Heritage in 1999. Mỹ Son area contains a reasonably well preserved system of 78 Cham Temples, some of them destroyed by the nature in the last centuries (Ky Phuong et al., 1990).
+L18: The integration of 3D surveyed data and historical documentation has allowed supporting a digital reconstruction of not existing architectures, developing their three-dimensional digital models step by step, from rough shapes to highly sophisticated virtual prototypes. The 3D acquisition and modeling of a specific set of five temples, indicated by the archeologists as “G group”, is presented here and methodologically discussed.
+L19: **Corresponding author.** Tel.: +39 02 2399 7183.
+L20: *E-mail address:* g.guidi@ieee.org (G. Guidi).
+L21: ## 2. Methodology
+L22: 
+L23: Although the process supporting the transformation from a set of 3D point clouds to a polygonal model is well known since more
+L24: 
+L25: **Table 1. 3D laser scanner configurations.**
+L26: 
+L27: <table id="e1">
+L28: 
+L29: | Scan scale | Operating distance (m) | Resolution: Qualitative | Resolution: Quantitative (mm) |
+L30: |---|---:|---|---:|
+L31: | Framework | 8–16 | Coarse | 7–60 |
+L32: | Architecture | 4–8 | Medium | 4–15 |
+L33: | Details | 1 | High | 2 |
+L34: 
+L35: </table>
+L36: **Table 2.** Number of point clouds acquired at different resolution levels (first three columns), and total number of 3D points acquired (last column).
+L37: 
+L38: <table id="e2">
+L39: |  | Resolution: Coarse | Resolution: Medium | Resolution: High | Size (points × 10⁶) |
+L40: |---|---:|---:|---:|---:|
+L41: | G1 (Kalan) | 7 | 43 | 22 | 126 |
+L42: | G2 (portal) | / | 9 | / | 21 |
+L43: | G3 (assembly hall) | / | 8 | / | 15 |
+L44: | G4 (south building) | / | 13 | / | 31 |
+L45: | G5 (pavilion for the foundation stone) | / | 6 | 4 | 4 |
+L46: | DTM | 49 | / | / | 27 |
+L47: | 21 Finds | / | / | 60 | 2 |
+L48: | **Total** | **56** | **79** | **86** | **226** |
+L49: 
+L50: </table>
+L51: than a decade (Levoy et al., 2000; Bernardini and Rushmeier, 2002; Beraldin et al., 2002), it has been progressively improving to better suit the Cultural Heritage field (Guidi et al., 2010). For this reason many advances have been suggested in the last years in order to optimize this process for the archaeological field (El-Hakim et al., 2008; Guidi et al., 2009; Remondino, 2011).
+L52: The reality-based digital model, generated through laser scanning of the ruins, had a double purpose in this project. On the one hand it allowed an accurate documentation of the current site status, a valuable source of information for interpreting Cham architectural structures and the possibility to analyze it with a great level of detail on a PC, possibly far from the site or in a different time.
+L53: On the other hand it was a starting point for a digital reconstruction of the group G structure as it was at its foundation, that can be a useful support for explaining the roles of each temple in the G group not only to specialized scholars, but possibly also to non-expert people like students or common visitors.
+L54: Differently from the reality-based models, the archetypal reconstructive digital models present very different purposes (Frischer et al., 2002; Beyond Illustration, 2008; Rua and Alvito, 2011). Thanks to the virtual representations of the current and reconstructed temples, an effective diachronic analysis becomes possible, stacking on the possibility to “see” what in the last few years was possible to be figured out only through written descriptions or rough drawings (El-Hakim et al., 2008).
+L55: The path from reality-based to interpretative models is not so widely developed as the conventional modeling from real data (Russo and Guidi, 2011). In this case, besides the particular attention given to the integration between 3D surveyed data and historical sources, a precise iterative feedback strategy was defined in order to check each important interpretative step during the virtual reconstruction.
+L56: This procedure was based on a sequence of archaeologist's controls on the modeling evolution, starting from a volumetric simplified version to the best detailed one. The application of this approach should allow to reach a better shared solution between 3D starting data, historical sources and archeological knowledge, exploiting a strong interaction between historical and technological experts.
+L57: For the whole process different software were used (Cyclone, Geomagic, Polyworks, Rapidform, Modo) in order to get the best functionalities from each of the mentioned systems.
+L58: ## 3. Survey
+L59: ### 3.1. Planning
+L60: 
+L61: As known several factors may affect the quality of 3D data acquired by a range device (Fig. 1). Equipment choices, logistics and environmental conditions have to be considered in a survey planning, especially when operating in the middle of a forest, like
+L62: 
+L63: <visual_element id="e3">
+L64: 
+L65: **Fig. 1. Different 2D and 3D image acquisition steps.**
+L66: 
+L67: Two vertically arranged photographic panels:
+L68: - **(a) Upper photograph:** 3D survey acquisition of the decorated basement. An archaeologist/survey operator is crouching in the foreground, operating a 3D laser scanning instrument mounted on a tripod. The scanner is directed toward an ancient decorated stone architectural element in front of a reddish-brown brick temple structure. The stone element has carved sculptural decoration. The setting is an archaeological site with exposed earth, brick masonry, and surrounding trees.
+L69: The operator is viewed from behind, wearing a grey jacket and light-colored trousers. The scanner is positioned between the operator and the decorated structure.
+L70: - **(b) Lower photograph:** Fisheye image taken from the structure covering the main temple (Kalan). Circular panoramic/fisheye view looking downward over an archaeological excavation site surrounded by dense green vegetation. The photographer's legs and feet are visible at the bottom foreground, indicating an elevated viewpoint. Several archaeological structures and excavation areas are visible and labeled:
+L71:   - **G3:** Upper central rectangular archaeological structure.
+L72:   - **G2:** Central archaeological structure, below G3.
+L73:   - **G5:** Structure to the right of G2.
+L74:   - Additional exposed brick and stone remains are visible to the left and around the central structures.
+L75: 
+L76:   The panoramic image shows the spatial arrangement of G2, G3, and G5 within the archaeological site.
+L77: **Caption:** Fig. 1. Different 2D and 3D image acquisition steps: (a) 3D survey acquisition of the decorated basement; (b) fisheye image of G2, G3 and G5, taken from the structure covering the main temple (Kalan).
+L78: 
+L79: </visual_element>
+L80: 
+L81: **Fig. 2. Handmade structures arranged on the field by local workers for locating the laser scanner in the appropriate positions:**
+L82: 
+L83: <visual_element id="e1">
+L84: Four photographic panels showing handmade structures and equipment used to position a laser scanner in the field.
+L85: - **(a) Upper left:** Workers mounting a platform on top of the structure surrounding the Kalan. A tall wooden ladder leans against the metal-framed structure. Several workers are positioned on the ladder and on the ground. A reddish-brown platform is being installed near the roof level.
+L86: - **(b) Lower left:** Laser scanner located on the platform at 7 m above the ruins. The scanner is mounted on a tripod positioned on a reddish-brown wooden platform beneath the roof.
+L87: - **(c) Upper right:** Multi-section ladder for reaching the platform. A long wooden ladder extends upward toward the platform at the roof edge, with a worker positioned at its top.
+L88: - **(d) Lower right:** Structure for elevating the scanner at 3 m from ground. A worker is seated on an elevated wooden platform supported by a framework of wooden poles, with trees and vegetation in the background.
+L89: During 3D acquisition the operator lies in the blind cone below the scanner in order to avoid the laser beam trajectory.
+L90: </visual_element>
+L91: 
+L92: **Fig. 3. High resolution capture of the foundation stone through SFM:**
+L93: 
+L94: <visual_element id="e2">
+L95: Three panels illustrating the high-resolution Structure from Motion (SFM) capture and analysis of a foundation stone.
+L97: - **(b) Center:** Mesh model of the central part of the stone with a small area highlighted in red. The image shows a gray, textured surface with horizontal surface irregularities. A rectangular red region is located in the lower central portion of the mesh.
+L98: - **(c) Right:** Color-coded deviations of the SFM acquired points from a best-fitting plane calculated on the red area of (b), clearly showing the nearly 2 mm carving on the stone.
+L148: The archeological plan was examined in order to suggest a first optimized network of scan positions, trying both to minimize the acquisition time and to consider all the morphological characteristics of the architectural examples.
+L149: 
+L150: The 3D survey of the area was planned following three different steps. In the first one all the architectures were acquired, adapting the number of scans and working distance set-up to the different
+L153: In addition a sequence of DTM point clouds, aligned in the same reference system of the Kalan, was acquired, generating a first DTM reference area. Afterwards the remaining part of the DTM was scanned and aligned to the Kalan range maps. In the same time the 3D acquisition campaign of the other different monuments was carried out, aligning and creating self-consistent point clouds models. Finally those data were aligned in a common reference system using the DTM raw representations of the buildings.
+L157: In this phase a dedicated 3D acquisition of the upper part of the Kalan was carried out, in order to scan all the hidden area of this complex geometry. The scanner was positioned at 7 m from ground in the four corners of the iron structure covering the Temple, acquiring 4 high resolution scans of the whole architecture and the surrounding DTM area. Then a long sequence of architectonic acquisitions was realized around the building and integrated with a detailed one devoted to survey the decorated basement.
+L159: Such activity was made possible thanks to the small size and low weight of the chosen instrument, together with the prompt and proactive collaboration of the local personnel involved in the site maintenance, that provided to cobble together structures apparently unsafe but actually very solid and functional to the purpose, like those shown in Fig. 2. In this way nearly any needed capturing position in the 3D space around the building was properly reached.
+L160: The second step consisted of the DTM acquisition for creating a geometrical framework in order to locate the whole architectures in a common reference system. For this reason a wider surface respect to the archeological area was considered, in order to acquire part of the morphological terrain context. During Kalan and DTM acquisition a raw alignment phase was also pursued, in order to verify the presence of lacks in the 3D survey.
+L162: The last phase focused on the 3D acquisition of some archeological artifacts that were found during the excavation of the G Area and were then classified inside the store-room of the local museum. This step was planned both to store digitally these important sources and to create 3D models of decorations that could be re-positioned afterwards on the virtual architectures.
+L163: For this task a precise survey set was defined, in order to optimize the geometrical resolution coherently with the formal complexity of the sculpted finds. A summary of the laser scanner settings used in the different phases is reported in Table 2.
+L164: The photographic campaign was devoted to the acquisition of
+L165: 
+L166: (i) architectonic images for texturing projection purposes;
+L167: 
+L168: (ii) detailed images for the creation of seamless texturing patterns;
+L169: 
+L170: (iii) panoramic images to gather a believable representation of the surrounding environment through the stitching of multiple fish-eye photographies; and
+L171: 
+L172: (iv) few image sets taken around four monuments for experimenting Structure From Motion (SFM) techniques.
+L173: The main difficulty with these latter images was related to the presence of architectural elements inside dense vegetation, slightly moving due to wind, that involved the presence of images difficult to match each other, with SFM results not always good.
+L174: However, in a few cases the results of the SFM tests gave very good results, as for example for the 3D capture of the G5 temple. The example was chosen for the presence of a Sanskrit inscription on the foundation stone whose carving depth is in the order of a few millimeters.
+L175: While the laser scanner measurement uncertainty in the order of 2–4 mm (depending on the scanned material) made it impossible for the readability of such tiny geometric detail, an appropriate SFM processing produced a very accurate detection on the carved inscription, as shown in Fig. 3.
+L223: All these holes were closed with a manual identification process, choosing for every single hole the best closing algorithm. This long process was considered for the different characteristics of the holes related to the dimensions, the position with respect to the model (flat plane, edge, corner, etc.) and the complexity of the polygons in the border. An automatic or semi-automatic approach would have risked neglecting these differences, generating non-reliable portions in the reality-based model.
+L226: 7c and e respectively), most of the texturing was done with the actual images of the ruins projected on the model, with the integration of seamless shading patterns for the less characterized components. In the latter case such integration was particularly extended, texturing with projected images the stela and the lateral walls, with uniform seamless patterns the central stone basement and the sand surrounding it, and with a non-uniform pattern the upper faces of the joints between the tiles.
+L272: - **(a) Preliminary sketch of the whole area:** A perspective hand-drawn architectural sketch showing the proposed temple complex and its surrounding buildings within an outlined rectangular enclosure. A large central temple structure with a tall, tiered tower occupies the middle/rear of the complex. Smaller structures include a long, pitched-roof building in the foreground, a small shrine to the left, and additional structures along the enclosure.
+L274: - **(c) Refined hypothesis of the whole group:** A more developed perspective reconstruction of the complete architectural group on a raised rectangular platform. The composition includes a large central multi-tiered temple tower, a smaller adjacent tower, a long building with a curved pitched roof on the left, smaller shrine-like structures, and perimeter walls with additional architectural elements.
+L275: Caption: **Fig. 10.** Envisioning of G group by Pierre Pichard: (a) preliminary sketch of the whole area; (b) detailed hypothesis of the Kalan structure; and (c) refined hypothesis of the whole group.
+L276: 
+L277: </visual_element>
+L278: 
+L279: <visual_element id="e1">
+L280: **Fig. 12. Examples of reference for finding possible structural and decorative elements not attainable from the geometrical survey and the historical documents referred to the in G Group of MySon:**
+L287: - **(a)** 3D laser scanning in the “store room” of the museum. A laser scanner mounted on a tripod is positioned beside the sculpted tympanum placed on a wooden board.
+L288: - **(b)** Reality-based model from the 3D data. A dark-background 3D representation of the sculpted tympanum, showing the fragmented and damaged sculpture.
+L289: - **(c)** Digital reconstruction of the lacking parts. A completed, beige-colored digital reconstruction of the tympanum, depicting Krishna centrally positioned with multiple arms and legs, surrounded by intertwined snakes and other sculptural figures.
+L290: </visual_element>
+L291: As the main source the extensive documentation work done by Henri Parmentier at the beginning of ‘900 on the whole area was analyzed. Parmentier produced some nice shots of the Kalan after its first discovery (i.e. in a better conservation state than the current one) as shown in Fig. 9a. As any French Archeologist of the period he was also very much used to drawing each ruin, trying to highlight both the lost parts of the buildings and some interpretative reconstructive hypotheses (Fig. 9b and c).
+L298: The central position of the Kalan Temple in the Cham's culture has allowed to find a big amount of iconographical and historical data related to Kalan Temples, while fewer information was collected for the secondary buildings like the gateway (G2), the assembly hall (G3) and the south building.
+L299: For this lack the shape of the decorative elements in the corners of the Kalan roof was inspired by the Kalan temple in Po Klaung Garai (Fig. 12a), the roof decoration in G4 from the building in Fig. 12b.
+L300: Finally the reconstruction of the pavilion for the foundation stone has been quite complex; the research was extended to other religious areas (not only archeological one) in order to find some dimensional information that could support the digital reconstruction, finding an interesting similarity in a kiosk containing a stone turtle (shown in Fig. 12c) in the area of the “Quoc Tu Giam” or Temple of Literature, close to Hanoi.
+L301: As for the architecture the decorative elements for the reconstructed buildings have also been created starting from the 3D laser scans of some decorative elements found during the archeological excavations in the G Group now conserved in the “store room” of the MySon museum. For some pieces it was necessary for a redrawing due to the presence of broken elements, like for example the Krishna in Fig. 13.
+L302: 
+L303: <visual_element id="e1">
+L304: **Fig. 14. Reconstruction of decorating items originally on the Kalan roof.**
+L305: Two pairs of archaeological 3D models showing the original damaged forms (left) and their reconstructed forms (right), with blue arrows indicating the transformation.
+L306: - **(a) Hamsa:** A kind of holy goose.
+L307:   - Left: Original damaged sculpture, with an incomplete wing and a damaged upper neck/head area.
+L308:   - Right: Reconstructed Hamsa, with the wing restored and represented by regular, parallel curved feather-like ridges. The neck and body are also reconstructed into a recognizable form.
+L309: - **(b) Gajashimha:** The crossbreed between a lion and an elephant.
+L310:   - Left: Original sculpture, showing the lion-like body and head, with the elephant element (proboscis/trunk) missing.
+L311:   - Right: Reconstructed sculpture, with a curved elephant trunk added above the head, making the elephant element recognizable.
+L312: The reconstruction was especially crucial in the case of the Gajashimha for making recognizable the Elephant element otherwise disappeared in the archeological find.
+L313: </visual_element>
+L314: **Fig. 14.** Reconstruction of decorating items originally on the Kalan roof: (a) Hamsa, a kind of holy goose; (b) Gajashimha, the crossbreed between a lion and an elephant. Especially in this latter case the reconstruction was a crucial step for making recognizable the Elephant element otherwise disappeared in the archeological find.
+L315: 
+L316: <visual_element id="e2">
+L317: **Fig. 15. Example of remodeling of one of the kalas.**
+L318: Two frontal 3D models of a kala, a decorative item originally located in niches carved in the bricks all around the lower part of the Kalan. A blue arrow points from the left model to the right model.
+L319: - **Left:** Original digital model of the kala. The shape is recognizable, but the surface contains a relatively high number of irregular polygons and less regularized details.
+L320: - **Right:** Remodeled and regularized digital model of the same kala. The facial features and decorative details are more clearly defined, with a smoother, more regular surface and substantially fewer polygons.
+L321: - **Comparison:** The number of polygons of the right regularized model is approximately ten times lower than that of the left model.
+L322: </visual_element>
+L323: **Fig. 15.** Example of remodeling of one of the kalas, decorating items originally located in niches carved in the bricks all around the lower part of the Kalan. Although the shape was recognizable also in the left model, the number of polygons of the right regularized model is approximately ten times lower.
+L324: ### Text
+L325: 
+L326: In this step the archeologist's feedback was necessary to suggest the virtual reconstruction of some lacking parts, which was hypothesized coherently with the iconographical sources.
+L327: The same reconstruction stage was made also on several other decorations as for example those found on the roof of Cham. As shown in Fig. 14, recovering the shape of the Hamsa wing (a kind of holy goose), broken before its finding, or the proboscis of a Gajashimha, the crossbreed between a lion and an elephant, was a way for making recognizable the digital models of such iconic objects.
+L328: In addition, even when the original piece, and therefore the related mesh, was not so altered respect to its supposed original shape (see for example Fig. 15) we decided to remodel the mesh. The main reason in these cases was the optimization in the number of polygons necessary for avoiding decorated models made by an extraordinarily high number of polygons, with
+L329: <visual_element id="e1">
+L330: Flowchart captioned “Fig. 16. Four stages iterative feedback process used for reaching a reasonable reconstruction of the temples in the G Group.”
+L331: Main sequence, top to bottom: **Start** → **Historical and 3D data collection** → **Volumetric Model** → **Archaeology check** → **Architectural Structure** → **Archaeology check** → **Architecture with decorations** → **Archaeology check** → **Final Texturized Model** → **Archaeology check** → **Stop**.
+L332: At each archaeology check, **Yes** proceeds to the next stage; **No** loops back to the stage being checked (Volumetric Model, Architectural Structure, Architecture with decorations, or Final Texturized Model, respectively).
+L333: Additional revision loops on the right:
+L334: - **Resized niche fits in the building?** **No** loops back to **Volumetric Model** with the label **Rearranging Volumes**; **Ok** proceeds left to **Architectural Structure**.
+L335: - **Decoration position**: **No** loops back to **Architecture with decorations** with the label **Repositioning**; **Ok** proceeds to **Decoration size coherent with niches**.
+L336: - **Decoration size coherent with niches**: **No** leads upward to **Resized niche fits in the building?** with the label **Resize niches**; **Ok** loops back to **Architectural Structure** with the label **Rearranging niche shape**.
+L337: - The **Architectural Structure** revision loop is labeled **Rearranging Architectural structure**.
+L338: Four small rendered building images appear down the left side, aligned respectively with **Volumetric Model**, **Architectural Structure**, **Architecture with decorations**, and **Final Texturized Model**. They show a building reconstruction progressing from simple block-like volumes, to an ornate architectural form, to a decorated form, and finally to a dark, textured version.
+L339: </visual_element>
+L340: Fig. 16. Four stages iterative feedback process used for reaching a reasonable reconstruction of the temples in the G Group.
+L341: 
+L342: consequent waste of time for rendering and manipulating the final reconstructed model.
+L343: The final step of this work was the reconstruction of the architectural structures starting from the existing geometry. The approach used was to interleave a phase of technical construction of the shapes with a strong critical revision by the experts of Cham archeology (primarily Patrizia Zolese from Lerici Foundation) for generating feedback and corrections before moving forward to the following step, possibly iterating the construction/correction loop as much as needed.
+L344: In Fig. 16 such approach is shown with reference to the Kalan, but the same work was carried out for each of the buildings belonging to the G Group. Following the flow diagram from top it is shown that the volumetric model of each building was initially built integrating the sections extracted from the acquired 3D models with other information coming from the sources.
+L345: Such proportions, mentioned above with the considerations made in Fig. 11, allowed to start analyzing a more detailed stage leading to the second “revision loop” shown in Fig. 16, where every architecture was refined, carving the virtual walls with hypothetical pilasters and niches. The introduction of these elements was quite complex for the very little information coming from the ruins. The comparison with similar stylistic elements in other Cham buildings all over the country was
+L346: Figure 17. Reconstructed models of temples in the G group:
+L347: 
+L348: <visual_element id="e1">
+L349: **Figure 17 – Reconstructed architectural models, labeled (a)–(e).**
+L350: 
+L351: Five 3D-rendered views of reconstructed temple buildings in the G group, showing brown stone or brick architecture against light backgrounds.
+L352: - **(a) G1, the main temple:** Large, tall, multi-tiered tower-like temple with an elaborate vertical arrangement of architectural levels, projecting pilasters, decorative pointed arches, niches, domed or rounded finials, and a stepped entrance platform with stairs. Shown in a three-quarter perspective view.
+L353: - **(b) G2, the entrance portal to the holy area:** Narrow, tall, tower-like entrance structure with multiple vertically stacked architectural levels, decorative niches and pointed arches, ornamental finials, and a broad stepped base. Shown from an angled front view.
+L357: **Label-to-building correspondence:** (a) G1; (b) G2; (c) G3; (d) G4; (e) G5.
+L358: </visual_element>
+L359: 
+L360: **Figure caption:** Fig. 17. Reconstructed models of temples in the G group: (a) G1, the main temple; (b) G2, the entrance portal to the holy area; (c) G3, the assembly hall; (d) G4, the south building; and (e) G5; the kiosk of the foundation stone.
+L361: 
+L362: **Body text (continuation):**
+L363: essential at this stage in order to identify common structural patterns, which have been afterwards adapted to other G buildings (Fig. 17).
+L364: 
+L365: In the following modeling step, illustrated in the third “revision loop” in Fig. 16, the latest architectonic refinements were applied and all the sculpted decorations digitized in the store-room were
+L370: **Panel (a): Reality-based model (current days).**
+L371: - Elevated, oblique aerial perspective of an archaeological site surrounded by dense green vegetation, forested hills and distant mountain ridges.
+L372: - A large, relatively flat, rectangular open courtyard or platform is enclosed by low dark stone boundary walls.
+L373: - At the center stands a partially ruined brown stone architectural structure, with surviving walls, architectural fragments and a small staircase leading to the central structure.
+L377: **Panel (b): Reconstruction as it was supposed to be 500 years ago.**
+L378: - Elevated, oblique perspective of the reconstructed G Group complex in the same wooded mountainous setting.
+L379: - The central architectural feature is a tall, elaborate brown stone temple tower with multiple vertically stacked levels, ornate niches, sculptural decorations, projecting architectural elements and a pointed, tiered summit.
+L380: - Smaller subsidiary towers and decorated architectural structures surround the main tower.
+L381: - A large sloping, tiled-looking roof occupies the lower-left foreground, connected to the temple complex.
+L382: - A separate tall, rounded-top stone monument or shrine stands to the right of the main tower.
+L383: - The complex is enclosed by substantial perimeter walls around an open courtyard.
+L384: - Green trees, dense vegetation and distant forested mountain ridges form the background.
+L387: located in the supposed right places. The introduction of these decorations constrained the architecture structure, trying to fit them in their hypothesized positions. In this last passage the modeling level led to such an advanced level of detail that even the experts demonstrated doubts and decided not to introduce unknown elements inside the architecture, leaving intentionally some informative lacks on the reconstructive models.
+L388: In the final step (fourth “revision loop” in Fig. 16) the different texture mapped architectural models, including all their decorations, were merged in a single three-dimensional virtual reproduction of the G group.
+L389: 
+L390: The environment was finally added as in the reality-based case mapping a panoramic view of the true surroundings on a sphere containing the whole model and adding 3D models of vegetation
+L391: 
+L392: <visual_element id="e1">
+L393: **Video S1 – 3D Model 1: Final reconstructed “Kalan” temple (G1).**
+L394: A panoramic 3D reconstruction of the “Kalan” temple (G1), viewed from an elevated oblique angle. The central structure is a tall, brown stone temple tower with multiple vertically stacked architectural levels, elaborate sculpted decorations, arched niches, ornamental columns, and a pointed spire. A large entrance is visible at the lower level, with stairs leading up to it. Smaller reconstructed stone buildings and structures (G2, G3, G4, G5) surround the main temple within an enclosed courtyard.
+L395: Trees and dense vegetation surround the complex, with forested hills and mountains visible in the background. The courtyard has stone paving and perimeter walls.
+L396: The reconstruction is immersed in a virtual environment generated using a fish-eye panoramic view of the real Group G, captured during the survey.
+L397: </visual_element>
+L398: **Video S1.** Video of 3D Model 1: The final “Kalan” temple (G1), digitally reconstructed according to the methodology described in the paper, is shown here in a panoramic view, surrounded by the other reconstructed accessory buildings (G2, G3, G4, G5). All are immersed in a virtual environment generated by a fish-eye panoramic view of the real Group G, shot during the survey. The model shows a 3D model of the “Kalan” temple (G1), showing the articulated sculpted decorations on the building.
+L399: Such decorations are in part still present on the ruins, but a large part of them has been 3D acquired in the local museum deposit and virtually re-positioned in the original place. The model inside as well as the exterior part, up to the inner cell, the most sacred zone of the whole area, whose access was reserved to the Brahmin, has been modeled. Supplementary material related to this article can be found online.
+L400: to the true DTM, leading to the final reconstructive view as shown in Fig. 18b. See Video S1 for a sequence of such panoramic view, with the camera turning around the reconstructed temple.
+L401: ## 6. Conclusions
+L402: This paper describes a process of acquisition and modeling applied to create a virtual reconstruction of lost architectures located in a striking context, the Mỹ Son archeological area in Vietnam. A commonly used 3D acquisition and modeling approach along with some different topics are discussed, suggesting both optimized procedures for data processing and communication. In particular, as synthesized in Fig.
+L403: 16, an iterative methodology is suggested to support the interpretative modeling step, simplifying the feedback on virtual models by the archeologists. This solution gives a significant improvement on the complex procedure for reconstructing in 3D an ancient building whose remains are often very few with respect to its original shape.
+L404: In this way both an instrument of communication and valorization of the cultural heritage site is provided, helping the interpretation of the archeological and architectural ruins. As future development it would be interesting to explore an enhanced communication level between the different historical and technological experts, based on social networking instruments, and annotations on renderings or directly on 3D models.
+L405: ## Appendix A. Supplementary Information
+L406: 
+L407: Supplementary data associated with this article can be found in the online version.
+L408: ## References
+L409: 
+L410: Bernardini, F., Rushmeier, H., 2002. The 3D model acquisition pipeline. Comput. Graph. Forum 21 (2), 149–172.
+L411: 
+L412: Beraldin, J.A., Picard, M., El-Hakim, S.F., Godin, G., Valzano, V., Bandiera, A., et al., 2002. Virtualizing a byzantine crypt by combining high-resolution textures with laser scanner 3D data. In: Proceedings of VSMM2002, Gyeongju, Korea, pp. 3–14.
+

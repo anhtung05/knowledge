@@ -1,0 +1,291 @@
+Nguồn [63]: griffiths-old-cham-xiii
+Ngày đọc: 2026-12-09 (Asia/Saigon)
+Phương pháp: đầu ra công cụ web đọc nguồn hoặc trích đoạn lập chỉ mục; không phải HTML/PDF gốc.
+Giới hạn: chỉ nội dung trả về, có thể kèm trang liên quan; không khẳng định đã thu được toàn văn.
+
+Études du Corpus des inscriptions du Campā, XIII (https://doi.org/10.4000/138ml)
+citeturn47search0 [wordlim: 200] Published: 1.9 years ago; Crawled: 4 days ago; C. 40, the oldest inscription of Campā, and of Southeast Asia as a whole, was composed entirely in Sanskrit and found in Khánh Hòa province (fig. ... 21 The passages quoted from Aymonier’s account also make clear how crucial was, in his methodology, the documentation of the engraved texts by estampage, a French term which designates both a process and resulting paper artefact — it is also used in English though perhaps more commonly recognized English equivalents are rubbing or squeeze.14 The history of estampage-making in Southeast Asian epigraphy still needs to be written. ... 27 While both authors were back in France and occupied with other projects, after the publication of the Dictionnaire, the exploration of Campā sites in the field and the documentation of new inscriptions through estampages, with double copies sent to Paris, that had been continued in the 1890s by a cohort of explorers that I only mention in passing,18 was now taken up on a systematic scale by archaeologists and epigraphists working under the auspices of the EFEO. ... Inscription C. 174 — 4^{th} or 5^{th} Century ce, Quảng Nam province. ... Études du corpus des inscriptions du Campā, VIII: Les inscriptions des piédroits des temples de Po Klaong Girai (C. 8-11), de Linh Thái (C. 109-110) et de Yang Prong (C. ... Études du Corpus des inscriptions du Campā, XIII.
+They are very often internally dated with precision, or datable on paleographic grounds, and their geographical provenance is in most cases known with precision too — potentially important facts for historically sensitive linguistic analysis. By way of illustration, let us look at a map showing the territories and some of the major archaeological sites of Campā (fig. 4).
+
+Fig. 4. The Territories and Major Archaeological Sites of Campā.
+
+Image
+
+Map by Federico Barocco, reproduced from Griffiths, Hardy & Wade 2019 (map 1).
+
+AgrandirTélécharger l’image (.jpg)
+
+8 I will cite inscriptions by their “C.” inventory number.2 My first example is C. 1, a 15^{th}-century inscription, entirely composed in Cham, engraved on the back-slab of a sculpture found in the 19^{th} century near a Pagoda at Biên Hòa, just north of Saigon (fig. 5). This is the southernmost location at which a Campā inscription has been found. One of the northernmost locations is Hà Trung, in Quảng Trị province, where the inscription C. 113 was engraved in the 10^{th}-century on a large pillar, still in situ today (fig. 6). This text, running over four faces of the pillar, contains parts in Sanskrit and parts in Cham, alas all severely weather-beaten. C. 40, the oldest inscription of Campā, and of Southeast Asia as a whole, was composed entirely in Sanskrit and found in Khánh Hòa province (fig. 7). It does not contain an internal date but on the ground of paleographic comparison with Indian inscriptions is thought to date to the 3^{rd} century ce. Recourse to distant comparison with Indian epigraphic material is necessary because no other Southeast Asian inscription shows script as archaic as this one.3 C. 41, part of a small group of inscriptions that show only slightly less archaic script and are thought to date to the 4^{th} or 5^{th} century, was found in Phú Yên (fig. 8). And it is to this group of 4^{th}/5^{th}-century texts that the oldest Cham inscription belongs. It bears number C. 174, and we shall return to it in §11.4.
+
+9 The “C.” inventory of inscriptions was begun over a century ago by French scholars, but new inscriptions are still discovered quite regularly in Vietnam, so that the corpus of Campā inscriptions today covers nearly 300 inventory items, ranging in length from single words to multiple pages in romanized transcription, though by far the majority fits on a single printed page.
+It also illustrates the absence — unsurprising for a Southeast Asian language — of any marking for number (yāṅ po ku di yāṅ).
+
+Fig. 17. Inscription C. 174 as reproduced in EFEO estampage n. 1072.
+
+Image
+
+AgrandirTélécharger l’image (.jpg)
+
+## 11.4. Inscription C. 174 — 4^{th} or 5^{th} Century ce, Quảng Nam province.
+
+53 This is the oldest Cham text, first published by Cœdès (1939). A slightly revised interpretation was published by Marrison (1975). The original stone being lost, the inscription can fortunately still be read from an estampage (fig. 17). I represent it here in epigraphic edition, normalized spelling, word-for-word gloss, and translate it as follows:
+
+> 54(1) siddhaM [spiral] nī yāṄ nāga puÑ putauV ya UrāṄ spūY di ko
+> (2) kuruN ko jmāY labuḥ nari svarggaḥ ya UrāṄ paribhū d(i) ko
+> (3) kuruN saribū thūN ko davaM di naraka dṅaN tijūḥ kulo ko
+> siddham. nī yāṅ nāga puñ pu-tauv. ya urāṅ spūy di ko, kurun ko jmāy labuh nari svargah. ya urāṅ paribhū di ko, kurun sa-ribū thūn ko davam di naraka dṅan tijūḥ kulo ko.
+> success this god serpent puñ king. rel person gentle to 3p kurun 3p neg.imp fall from heaven which person insult to 3p kurun one-thousand year 3p fever in hell with seven generations 3p.
+> Success! This is the divine serpent puñ the king. People who are gentle to Him (ko), kurun they (ko) shall not fall from heaven. People who insult Him, kurun a thousand years they suffer from fever in hell with their seven generations of descendants.
+
+55 The first sentence illustrates substantive use of deictic nī as well as the formation of equational sentences without any copula (nī yāṅ nāga puñ putauv). The word puñ, found in no other inscription than C. 174, is with kalañ in §11.5 below one of the very few words with word-final ñ, i.e. /ɲ/, in Old Cam.37 No really convincing interpretation has so far been found.38 Another word never figuring in other inscriptions is ko. Cœdès deemed the context to prove that it must be 3^{rd} person pronominal element, comparable to iko in Minangkabau; Marrison added comparison with iku in Javanese. --------------------------------------------------------------------------------
+Documenter et décrire les langues d'Asie : histoire et épistémologie
+(éd. Émilie Aussant, Fabien Simon) (https://www.academia.edu/127608941/Documenter_et_d%C3%A9crire_les_langues_dAsie_histoire_et_%C3%A9pist%C3%A9mologie_%C3%A9d_%C3%89milie_Aussant_Fabien_Simon_)
+citeturn47search1 [wordlim: 200] Published: 1.8 years ago; Crawled: today; C. 40, the oldest inscription of Campā, and of Southeast Asia as a whole, was composed entirely in 2. ... ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 31 or 5th century, was found in Phú Yên (ﬁg. ... It bears number C. 174, and we shall return to it in §11.4. (a) The stele viewed from the side. (b) Close-up of the inscription on the back-slab.
+C. 40, the oldest inscription of Campā, and of Southeast Asia as a whole, was composed entirely in 2. See Cœdès 1923 and Griﬃths et al. 2008–2009. 30 ARLO GRIFFITHS Fig. 4. The Territories and Major Archaeological Sites of Campā. Map by Federico Barocco, reproduced from Griﬃths, Hardy & Wade 2019 (map 1). Sanskrit and found in Khánh Hòa province (ﬁg. 7). It does not contain an internal date but on the ground of paleographic comparison with Indian inscriptions is thought to date to the 3rd century ce. Recourse to distant comparison with Indian epigraphic material is necessary because no other Southeast Asian inscription shows script as archaic as this one. 3 C. 41, part of a small group of inscriptions that show only slightly less archaic script and are thought to date to the 4th 3. Bhattacharya 1961; see also Griﬃths et al. 2017: 72 and 86 n. 95. ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 31 or 5th century, was found in Phú Yên (ﬁg. 8). And it is to this group of 4th/5th-century texts that the oldest Cham inscription belongs. It bears number C. 174, and we shall return to it in §11.4. (a) The stele viewed from the side. (b) Close-up of the inscription on the back-slab. Fig. 5. Inscription C. 1, engraved on a stele at Bửu Sơn pagoda in Biên Hòa province. Photographs Arlo Griﬃths, 2013. (a) General view of the site: the pillar bearing C. 113 is the one on the right. (b) Close-up of one of the four faces of C. 113. Fig. 6. Inscription C. 113, on a pillar at Hà Trung in Quảng Trị province. Photographs Arlo Griﬃths, 2015. 32 ARLO GRIFFITHS Fig. 7. Inscription C. 40 at the National Museum of Vietnamese History, in Hanoi. Photograph Adeline Levivier, 2023. ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 33 Fig. 8. Rockwall with inscription C. 41, below Tháp Nhạn temple in Tuy Hòa, Phú Yên province. Photograph Federico Barocco, 2011. The “C.” inventory of inscriptions was begun over a century ago by French scholars, but new inscriptions are still discovered quite regularly in Vietnam, so that the corpus of Campā inscriptions today covers nearly 300 inventory items, ranging in length from single words to multiple pages in romanized transcription, though by far the majority ﬁts on a single printed page. From this very rapid overview, let us retain, ﬁrst, that the oldest and the latest inscriptions that I have shown are separated by a millennium in time and that the northernmost and southernmost sites are about a thousand kilometers removed from each other as the crow ﬂies. This means that we’re dealing with a textual corpus that covers a very substantial amount of time and space. Let us also retain, second, that a signiﬁcant percentage of the epigraphic corpus is made up by Sanskrit text. For comparison, the Cambodian epigraphic corpus, which is in many ways closely comparable to the one of Campā, covers over 1500 items, with Sanskrit and Old Khmer being the main languages of expression, while inscriptions from the Indonesian archipelago, in Sanskrit or vernacular languages, number 34 ARLO GRIFFITHS well over 3000 items.--------------------------------------------------------------------------------
+De Calcutta à Londres, Paris  ou Riga : imprimer et traduire les Asiatick Researches en Europe fin XVIIIe -début XIXe  siècle (https://www.academia.edu/127481141/De_Calcutta_%C3%A0_Londres_Paris_ou_Riga_imprimer_et_traduire_les_Asiatick_Researches_en_Europe_fin_XVIIIe_d%C3%A9but_XIXe_si%C3%A8cle)
+citeturn47search2 [wordlim: 200] Published: 1.8 years ago; Crawled: last month; Its oldest attestation takes the form of an inscription on stone — one of the items (number C. 174, see below) in the corpus of inscriptions of the kingdom of Campā that formerly occupied much of what is today Vietnam. ... ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 31 or 5th century, was found in Phú Yên (fig. ... Inscription C. 40 at the National Museum of Vietnamese History, in Hanoi.
+ Bhattacharya 1961; see also Griffiths et al. 2017: 72 and 86 n. 95. ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 31 or 5th century, was found in Phú Yên (fig. 8). And it is to this group of 4th/5th-century texts that the oldest Cham inscription belongs. It bears number C. 174, and we shall return to it in §11.4. (a) The stele viewed from the side. (b) Close-up of the inscription on the back-slab. Fig. 5. Inscription C. 1, engraved on a stele at Bửu Sơn pagoda in Biên Hòa province. Photographs Arlo Griffiths, 2013. (a) General view of the site: the pillar bearing C. 113 is the one on the right. (b) Close-up of one of the four faces of C. 113. Fig. 6. Inscription C. 113, on a pillar at Hà Trung in Quảng Trị province. Photographs Arlo Griffiths, 2015. 32 ARLO GRIFFITHS Fig. 7. Inscription C. 40 at the National Museum of Vietnamese History, in Hanoi. Photograph Adeline Levivier, 2023. ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 33 Fig. 8. Rockwall with inscription C. 41, below Tháp Nhạn temple in Tuy Hòa, Phú Yên province. --------------------------------------------------------------------------------
+Études du Corpus des inscriptions du Campā, XIII: Documenting and Describing a Language on the Basis of an Epigraphic Corpus: The Case of Old Cham (Present Vietnam, 500–1500 ce) (https://www.researchgate.net/publication/388745791_Etudes_du_Corpus_des_inscriptions_du_Campa_XIII_Documenting_and_Describing_a_Language_on_the_Basis_of_an_Epigraphic_Corpus_The_Case_of_Old_Cham_Present_Vietnam_500-1500_ce)
+citeturn47search3 [wordlim: 200] Published: 1.8 years ago; Crawled: 3 months ago; 29 ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII ... C.40, the oldest inscription ... 31 ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII ... Inscription C.174—4 th or 5 thCentury , ng
+
+historical phenomenon and need not detain us much here (Pollock
+
+1996, 2006). What is important is that adoption of this language, and
+
+the Indian syllabic writing system serving to transcribe it, became
+
+the vehicle for a vernacular language of Campā, namely Cham, to
+
+gain a wrien life of its own, and over time to become the exclusive
+
+language of wrien expression in Campā. Being thus composed in
+
+Sanskrit or in Cham, the inscriptions of Campā are mostly engraved
+
+on stone supports, such as stelae and doorjambs, and more rarely on
+
+metal artefacts. ey are very oen internally dated with precision,
+
+or datable on paleographic grounds, and their geographical
+
+provenance is in most cases known with precision too—potentially
+
+important facts for historically sensitive linguistic analysis. By way
+
+of illustration, let us look at a map showing the territories and some
+
+of the major archaeological sites of Campā(g.4).
+
+I will cite inscriptions by their “C.” inventory number.2 My
+
+rst example is C.1, a 15 th-century inscription, entirely composed
+
+in Cham, engraved on the back-slab of a sculpture found in the
+
+19 thcentury near a Pagoda at Biên Hòa, just north of Saigon(g.5).
+
+is is the southernmost location at which a Campā inscription has
+
+been found. One of the northernmost locations is Hà Trung, in ng
+
+Tr province, where the inscription C.113 was engraved in the 10 th-
+
+century on a large pillar, still in situ today(g.6). is text, running
+
+over four faces of the pillar, contains parts in Sanskrit and parts in
+
+Cham, alas all severely weather-beaten. C.40, the oldest inscription
+
+of Campā, and of Southeast Asia as a whole, was composed entirely in
+
+2.See Cœdès 1923 and Griths et al. 2008–2009.
+
+30 ARLO GRIFFITHS
+
+Fig.4.e Territories and Major
+
+Archaeological Sites of Campā.
+
+Map by Federico Barocco, reproduced from
+
+Griths, Hardy & Wade 2019 (map1).
+
+Sanskrit and found in Khánh Hòa province(g.7). It does not contain
+
+an internal date but on the ground of paleographic comparison with
+
+Indian inscriptions is thought to date to the 3 rdcentury . Recourse
+
+to distant comparison with Indian epigraphic material is necessary
+
+because no other Southeast Asian inscription shows script as archaic
+
+as this one.3 C.41, part of a small group of inscriptions that show
+
+only slightly less archaic script and are thought to date to the 4 th
+
+3.Bhaacharya 1961; see also Griths et al. 2017: 72 and 86 n. 95.
+
+31 ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII
+
+or 5 thcentury, was found in Phú Yên(g.8). And it is to this group
+
+of 4 th/5 th-century texts that the oldest Cham inscription belongs. It
+
+bears number C.174, and we shall return to it in §11.4.
+
+(a)e stele viewed from the side. (b)Close-up of the inscription on the back-slab.
+
+Fig.5. InscriptionC.1, engraved on a stele at Bu Sơn pagoda
+
+in Biên Hòa province. Photographs Arlo Griths, 2013.
+
+(a)General view of the site: the pillar bearing C.113 is the one on the right. (b)Close-up of one
+
+of the four faces of C.113.
+
+Fig.6.InscriptionC.113, on a pillar at Hà Trung
+
+in ng Tr province. Photographs Arlo Griths, 2015.
+
+32 ARLO GRIFFITHS
+
+Fig.7. InscriptionC.40 at the National Museum
+
+of Vietnamese History, in Hanoi.
+
+Photograph Adeline Levivier, 2023.
+
+33 ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII
+
+Fig.8. Rockwall with inscriptionC.41, below áp Nhn temple in Tuy
+
+Hòa, Phú Yên province.
+
+Photograph Federico Barocco, 2011.
+
+e “C.” inventory of inscriptions was begun over acentury ago
+
+by French scholars, but new inscriptions are still discovered quite
+
+regularly in Vietnam, so that the corpus of Campā inscriptions today
+of the honorable minister Śrī Devarāja, oered this (incense) bearer to
+
+this statue of the chief-queen deity. e time was [the year of the] Śaka
+
+king1052.
+
+is example of an inscription engraved on a metal artefact which
+
+must have been a ritual incense bearer illustrates that pak can be
+
+used instead of di to mark the indirect object, and that deictics are
+
+postposed in aributive position (here asaṅ nī and parama-īśvarī-rūpa
+
+nī). It also illustrates the absence—unsurprising for a Southeast Asian
+
+language—of any marking for number (yāṅ po ku di yāṅ).
+
+Fig.17.Inscription C.174 as reproduced in EFEO estampage n. 1072.
+
+11.4.Inscription C.174—4 th or 5 thCentury , ng
+
+Nam province.
+
+is is the oldest Cham text, rst published by Cœdès (1939). A
+
+slightly revised interpretation was published by Marrison (1975). e
+
+original stone being lost, the inscription can fortunately still be read
+
+from an estampage(g.17). 
+12.3.Relative-correlative clauses
+
+e examples quoted so far have shown varying versions of a
+
+relative-correlative construction:
+
+siy vrəliy urāṅ yəṅ … urāṅ nan …
+
+siy ya … si …
+
+ya siy urāṅ … urāṅ nan …
+
+ya urāṅ… or ya urāṅ … kurun… (depending on the interpretation of
+
+kurun in C.174)
+
+As noted above (§12.2), vrəliy seems to be an interrogative pronoun
+
+used to generate indenite expressions. All the other elements (si,
+
+ya/yəṅ, nan and urāṅ) are familiar from related languages, but their
+
+precise functional space in Old Cham still needs to be determined.
+
+e element si, confusingly, does not match with the Modern Cham
+
+word si, but rather with sĕi.54 Although in Modern Cham, its syntactic
+
+To make the issue even more complex, several inscriptions spell vriy (which
+
+normally means ‘to give’) in contexts analogous to those where others use vrəliy.
+
+53.is word is a half-Cham calque on the fully Sanskrit sadā-kāla found in the
+
+text in §11.5. e word avis is more oen spelled avih.
+
+54.See Aymonier & Cabaton 1906: 482–483. And then p.484: “Voir thĕi. Pronom
+
+interrogatif et indéterminé: qui, lequel, quiconque, quelqu’un; personne, aucun,
+
+ensemble. sauṅ sĕi, avec quelqu’un; avec qui ? kā sĕi, à qui ? sĕi nau, qui va ? halā
+
+sĕi čiḥ yău nī, le bétel, qui l’a préparé ainsi ? oḥ sĕi khin glaṅ, personne ne veut
+
+70 ARLO GRIFFITHS
+
+function appears to be slightly dierent, it clearly serves to form
+
+relative clauses in Old Cham.
+
+C.8, C40–42 (Griths & Lepoutre 2016)
+
+nī limān si yā pov ku śrī jayasihavarmadeva pu-ciy śrī harijit vuh dī
+
+yā pu-pov ku
+
+this elephant  god lord 1s ś. j. prince ś. h. oer to god lord 1s
+
+this is the elephant that My God Lord Śrī Jayasihavarmadeva, prince Śri
+
+Harijit, oered to My God Lord (the deity of the temple)
+
+12.4.Derivational axes
+
+--------------------------------------------------------------------------------
+Griffiths & al. 2008-09 Épigraphie du Campā 2009-2010 (https://www.academia.edu/5125663/Griffiths_and_al_2008_09_%C3%89pigraphie_du_Camp%C4%81_2009_2010)
+citeturn47search4 [wordlim: 200] Published: 14.9 years ago; Crawled: 4 weeks ago; CHRONIQUE-CIC-12.indd 446 20/08/12 15:03 Épigraphie du Campā 2009-2010 447 C. 40 — B 2, 1 ; LSb 32864. ... L’inventaire de Cœdès ignore que le fragment de piédroit portant cette inscription (inédite) n’est pas seulement gravé sur sa face antérieure, mais porte également les restes de trois lignes sur sa face latérale droite (pour l’observateur).
+--------------------------------------------------------------------------------
+Étude de l'Old Cham et son épigraphie | PDF | Linguistique | la communication (https://fr.scribd.com/document/894712889/Griffiths-2025-Documenting-and-Describing-Old-Cham)
+citeturn47search5 [wordlim: 200] Published: 1.8 years ago; Crawled: 2 months ago; étude sur les inscriptions tchames [First study regarding the Cham ... ÉTUDES DU CORPUS DES INSCRIPTIONS DU CAMPĀ, XIII 45
+--------------------------------------------------------------------------------
+Văn khắc Chămpa tại Bảo tàng Điêu khắc Chăm – Đà Nẵng / The inscriptions of Campā at the museum of Cham sculpture in Đà Nẵng (https://www.academia.edu/5137385/V%C4%83n_kh%E1%BA%AFc_Ch%C4%83mpa_t%E1%BA%A1i_B%E1%BA%A3o_t%C3%A0ng_%C4%90i%C3%AAu_kh%E1%BA%AFc_Ch%C4%83m_%C4%90%C3%A0_N%E1%BA%B5ng_The_inscriptions_of_Camp%C4%81_at_the_museum_of_Cham_sculpture_in_%C4%90%C3%A0_N%E1%BA%B5ng)
+citeturn47search6 [wordlim: 200] Published: 14.9 years ago; Crawled: today; The oldest example of Southern Brāhmī writing in Southeast Asia is the famous Võ Cạnh inscription (C. 40), held at the National Museum of History in Hanoi. ... 188 Inscriptions of Campā at Đà Nẵng Scholars at the beginning of the 20th century indeed attributed a very important role to this Pallava dynasty in the spread of cultural features — chiefly the use of Sanskrit and a particular form of writing — from India to Southeast Asia.
+--------------------------------------------------------------------------------
+Epigraphy and State Formation in Early Southeast Asia: The Case of Funan and Zhenla. — Становление государственности в Юго-Восточной Азии: Фунань и Ченла (https://www.academia.edu/42357459/Epigraphy_and_State_Formation_in_Early_Southeast_Asia_The_Case_of_Funan_and_Zhenla_%D0%A1%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%B2_%D0%AE%D0%B3%D0%BE_%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B9_%D0%90%D0%B7%D0%B8%D0%B8_%D0%A4%D1%83%D0%BD%D0%B0%D0%BD%D1%8C_%D0%B8_%D0%A7%D0%B5%D0%BD%D0%BB%D0%B0)
+citeturn47search7 [wordlim: 200] Published: 7.9 years ago; Crawled: today; 4 These sources include Sanskrit Mỹ Sơn inscriptions C. ... 99; Hòn Cục inscription C. ... 174. ... [Prosaic part] (5) ity evāyaṃ śrīśaṅkaranārāyaṇapitāmahādisarvvadeva- (6)prasādābhiṣiktaḥ pūrvvenārjjita śubha kuśala nimitta saṃbhā(7)vita sarvvakarmmātimānuṣa karmmā yudhiṣṭhira iva saddharmmasthitau (8) [vivu]dhanarapatir iva prajāpālane dhanañjaya iva ripugaṇa(9)vijaye indradyumna iva bhuriya- jñavidhāne śibir iva dāne mahā(10)dāne bhagavan mahāpuruṣabrahmaṇyatānucāriva brāhmaṇyabhāve (11) kanakapāṇḍya iva nyāyarakṣaṇe mahodadhir iva gāmb- hīryye merur iva (12) sthairyye pūrvamatena bhagavatā śrīliṅgaparvvatenāsmin dūradeśād ā(13)nītādhiṣṭhito ma- hādhirājyaiśvaryye viśiṣtavispaṣṭāṣṭārddhākṣara (14) maṅgala- nāmadheyo dviṣadanekānīkāvāptavijayo vijaya iva (15) mahā- rājādhirājaś śrīmāñ chrī devānīkaḥ apārasaṃsārasāgarā(16)t 5 Cœdès noticed that “the reading is unsatisfactory and uncertain” (« n'est ni satisfaisante, ni même certaine ») (Cœdès 1956: 217, n.
+--------------------------------------------------------------------------------
+State Formation in First Millennium Southeast Asia: A Reappraisal (https://www.academia.edu/81672701/State_Formation_in_First_Millennium_Southeast_Asia_A_Reappraisal)
+citeturn47search8 [wordlim: 200] Published: 7.8 years ago; Crawled: today; NOTES 1 The undated Old Cam inscription of Đông Yên Châu C. 174 may be dated from the fifth as well as sixth century, but shows no sign of royal name; it also seems to have a pure religious content (Cœdès 1939). ... Kenneth Hall recently interpreted this sentence literally, ‘in one year they sow and harvest for three (i.e., they leave it in and it will grow back three years before they have to replant)’ (Hall 2011: 48). ... 4 The catalogue numbers of the inscriptions of Cambodia are denoted by the letter K (Sanskrit Kamboja); that of Campā/Champa by the letter C (Cœdès 1908; 1937; 1942; 1966; Cœdès and Parmentier 1923; Griffiths et al.
+--------------------------------------------------------------------------------
+Epigraphy and State Formation in Early Southeast Asia: The Case of Funan and Zhenla. — Становление государственности в Юго-Восточной Азии: Фунань и Ченла - DOKUMEN.PUB (https://dokumen.pub/epigraphy-and-state-formation-in-early-southeast-asia-the-case-of-funan-and-zhenla.html)
+citeturn47search9 [wordlim: 200] Crawled: 4 months ago; All these differences argue that Devānīka’s inscription K. 365 and early Campā inscriptions form two different epigraphic traditions and the former does not belong to the latter. ... These sources include Sanskrit Mỹ Sơn inscriptions C. ... 174. Their texts can be found in (Majumdar 1927; Golzio 2004; Griffiths et al., 2012) and various publications of Louis Finot, Edouard Huber, Paul Mus, and George Cœdès, primarily in the Bulletin de l’École Française d’Extreme Orient (BEFEO).
+--------------------------------------------------------------------------------
+Văn Khắc Champa Tại Bảo Tàng Điêu Khắc Chăm Đà Nẵng | PDF (https://www.scribd.com/document/1067055304/V%C4%83n-Kh%E1%BA%AFc-Champa-T%E1%BA%A1i-B%E1%BA%A3o-Tang-%C4%90ieu-Kh%E1%BA%AFc-Ch%C4%83m-%C4%90a-N%E1%BA%B5ng)
+citeturn47search10 [wordlim: 200] Published: 14.9 years ago; Crawled: 2 days ago; significant progress in the study of the Cam language inscriptions — but this was ... of Campā, where each inscription received a unique “C.” number (C = Campā),
+--------------------------------------------------------------------------------
+Griffiths 2014 Early Indic Inscriptions of Southeast Asia (https://www.academia.edu/6301451/Griffiths_2014_Early_Indic_Inscriptions_of_Southeast_Asia)
+citeturn47search11 [wordlim: 200] Crawled: today;   40. ... BEFEO. griffiths, arlo, and William a. southworth 2007 "La Stèle d'installation de Śrī Satyadeveśvara: Une Nouvelle Inscription sanskrite du Campā trouvée à Phúóc Thiên." ... 2011 "Études du corpus des inscriptions du Campā.
+

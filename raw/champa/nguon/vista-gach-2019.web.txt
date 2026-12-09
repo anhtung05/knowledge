@@ -1,0 +1,771 @@
+Nguồn: vista-gach-2019
+Ngày đối chiếu: 2026-12-09 (Asia/Saigon)
+Phương pháp: indexed_search_excerpt; lưu nguyên đầu ra công cụ đọc/tìm kiếm, không phải HTML gốc hoặc toàn văn đầy đủ.
+Giới hạn: thời điểm máy chủ và HTTP status không do công cụ cung cấp; kết quả tìm kiếm có thể chứa các trang liên quan ngoài nguồn chính.
+
+- Cổng thông tin điện tử Cục Thông tin, Thống kê (https://www.vista.gov.vn/index.php?com=news&fun=search&language=vi&mod=all&page=120&q=qu%E1%BA%A3ng+nam)
+citeturn23search0 [wordlim: 200] Crawled: 3 months ago; ### Nghiên cứu thực nghiệm về vật liệu và kỹ thuật xây dựng của kiến trúc Chăm tại khu di tích Mỹ Sơn ... Đại học quốc gia TP.HCM (ĐHQG-HCM) đang xây dựng tập thể khoa học và công nghệ mạnh, phát triển nghiên cứu đỉnh cao, PGS.TS Huỳnh Thành Đạt - giám đốc ĐHQG-HCM cho biết tại Hội nghị thường niên 2019.... ... [Input] Tìm trên toàn mạng Internet [Input]Tìm trong site https://www.vista.gov.vn:443
+BỘ KHOA HỌC VÀ CÔNG NGHỆ
+
+CỤC THÔNG TIN, THỐNG KÊ
+
+National Agency for Science and Technology Information and Statistics
+
+
+### Kết quả tìm kiếm trên Tin tức
+
+### Nghiên cứu tác động địa chấn kiến tạo đến sự ổn định công trình thủy điện Sông Tranh 2, khu vực Bắc Trà My, tỉnh Quảng Nam
+
+16-09-2019 03:57:00 AM
+
+Động đất là dạng thiên tai đã gây nên những hậu quả nghiêm trọng ở nhiều quốc gia trên thế giới: trận động đất năm 1976 ở Đường Sơn, Trung Quốc với độ lớn M=7,8 đã làm hơn 240.000 người thiệt mạng; động đất Sumatra M=9,2 ngày 24/12/2004 gây sóng thần ở Ấn Độ dương làm hơn 230.000 người thuộc 11 quốc......
+
+### Chính thức hợp tác với Startup World Cup đưa Việt Nam vào bản đồ khởi nghiệp thế giới
+
+16-09-2019 03:46:00 AM
+
+Ngày 12/09/2019, tại Hoa Kỳ (giờ địa phương), Cục Phát triển thị trường và doanh nghiệp Khoa học và Công nghệ (KH&CN) thuộc Bộ KH&CN đã chính thức ký biên bản ghi nhớ hợp tác với Pegasus Tech Venture (đơn vị tổ chức cuộc thi Startup World Cup) và Ai20X (Trung tâm Ươm tạo khởi nghiệp tại Silicon......
+
+### Khai mạc Ngày hội khởi nghiệp Hải Phòng lần thứ ba (Techfest Hải Phòng 2019)
+
+16-09-2019 03:36:00 AM
+
+Diễn ra từ 13-14/9/2019, Ngày hội khởi nghiệp Hải Phòng lần thứ ba (Techfest Hải Phòng 2019) đã chính thức khai mạc sáng ngày 13/9/2019 tại Trường Đại học Hải Phòng. Đây là sự kiện thường niên do Sở KH&CN Hải Phòng phối hợp với Trường Đại học Hải Phòng tổ chức, nhằm hỗ trợ các doanh nghiệp khởi......
+
+### Giám sát biến động môi trường và chỉ đạo phòng trừ dịch bệnh vùng nuôi tôm nước lợ, tôm hùm tập trung tại các tỉnh Nam Trung bộ
+
+26-11-2019 11:01:00 PM
+
+Tôm nuôi nước lợ và tôm hùm nuôi lồng là hai trong số các đối tượng nuôi chính/chủ lực/đặc hữu của nghề nuôi trồng thủy sản tại các tỉnh ven biển Nam Trung Bộ đã và đang mang lại hiệu quả cao, góp phần xóa đói giảm nghèo, cải thiện đời sống vật chất cho......
+
+### Nghiên cứu thực nghiệm về vật liệu và kỹ thuật xây dựng của kiến trúc Chăm tại khu di tích Mỹ Sơn
+
+06-09-2019 03:51:00 AM
+
+Trong di sản văn hóa Chăm, tháp Chăm là loại hình kiến trúc tôn giáo duy nhất còn lại cho đến ngày nay. Gần 900 năm từ cuối thế kỷ 7 đến nửa đầu thế kỷ 17, bằng tài năng sáng tạo tuyệt vời, người Chăm đã xây dựng nên một nền kiến trúc điêu khắc độc đáo với hàng trăm đền tháp, hiện diện ở khắp nơi......
+
+### Đại học quốc gia TP.HCM: phát triển nghiên cứu đỉnh cao
+
+10-01-2020 05:24:00 AM
+
+Đại học quốc gia TP.HCM (ĐHQG-HCM) đang xây dựng tập thể khoa học và công nghệ mạnh, phát triển nghiên cứu đỉnh cao, PGS.TS Huỳnh Thành Đạt - giám đốc ĐHQG-HCM cho biết tại Hội nghị thường niên 2019....
+
+### Nghiên cứu phát triển điện hải lưu tại Việt Nam
+
+08-10-2019 05:16:00 AM
+
+Mới đây, tại Hà Nội, Viện nghiên cứu biển và hải đảo đã tổ chức tọa đàm về thực trạng, chính sách về năng lượng tái tạo và năng lượng dòng chảy. Mở đầu tọa đàm, Tiến sĩ Dư Văn Toán trình bày báo cáo tổng quan Chính sách năng lượng tái tạo biển. Ông cho biết, năng lượng gió ngoài khơi có nhiều tiềm......
+
+### Nghiên cứu nhân giống rong sụn Kappaphycus alvarezii bằng phương pháp nuôi cấy mô
+
+07-10-2019 04:51:00 AM
+
+Rong Sụn, Kappaphycus alvarezii (Doty) Doty ex. Silva là loài kinh tế có hàm lượng kappa-carageenan cao hơn so với các loài rong biển khác. Sản phẩm từ rong Sụn sử dụng vào nhiều mục đích khác nhau nên nhu cầu thị trường không ngừng tăng lên. Nghề trồng rong Sụn đem lại lợi nhuận kinh tế khá lớn cho......
+
+### Xây dựng mô hình sản xuất giống bằng phương pháp nuôi cấy in vitro và trồng cây Ba kích tím (Morinda officinalis How) ở Trà Lĩnh, Cao Bằng
+
+06-12-2019 04:41:00 AM
+
+Hướng tới nguồn “dược liệu xanh” là xu thế của thế giới, Việt Nam là quốc gia có nguồn tài nguyên cây thuốc phong phú và đa dạng với khoảng hơn 4000 loài....
+
+### Hội thảo "Thúc đẩy sáng kiến đổi mới vì một tương lai không rác thải nhựa và tiêu dùng bền vững hướng đến các mục tiêu phát triển vền vững"
+
+01-11-2019 02:09:00 AM
+
+...
+
+  Trang trước  1 2 3 4 5 6 7
+
+Tìm thấy tổng cộng 135 kết quả
+Nếu kết quả này không như mong đợi, bạn hãy thử sử dụng công cụ tìm kiếm của Google dưới đây!
+
+Mở rộng trên Internet :
+
+[Input]
+Image: Google  | [Input]  | [Input]
+[Input] Tìm trên toàn mạng Internet [Input]Tìm trong site https://www.vista.gov.vn:443
+
+
+--------------------------------------------------------------------------------
+SÁCH KH-CN VÀ ĐỔI MỚI SÁNG TẠO NĂM 2023 - Do Diep | PDF lật trang trực tuyến | FlipHTML5 (https://fliphtml5.com/hngsa/sach-trang/S%C3%81CH_KH-CN_V%C3%80_%C4%90%E1%BB%94I_M%E1%BB%9AI_S%C3%81NG_T%E1%BA%A0O_N%C4%82M_2023/)
+citeturn23search1 [wordlim: 200] Published: 2.5 years ago; Crawled: today; tin Khoa học và công nghệ Việt Nam (vista.gov.vn); Cổng thông tin
+
+Công nghệ và thiết bị (Techmartvietnam.vn.). ... cứu lý thuyết với nghiên cứu thực nghiệm và nghiên cứu ứng dụng. ... triển vật liệu xây dựng cho vùng ven biển, hải đảo, nghiên cứu sử ... quốc gia về sản phẩm, hàng hóa vật liệu xây dựng. ... định thi hành một phần/toàn bộ của một số quy chuẩn kỹ thuật tại Thông tư
+
+SÁCH KH-CN VÀ ĐỔI MỚI SÁNG TẠO NĂM 2023
+
+Published on Jan 13,2026
+
+Like
+
+Download
+
+Create a Flipbook Now
+
+Read more
+
+Do Diep
+
+Follow
+
+Image: SÁCH KH-CN VÀ ĐỔI MỚI SÁNG TẠO NĂM 2023
+
+SÁCH KH-CN VÀ ĐỔI MỚI SÁNG TẠO NĂM 2023
+
+Published on Jan 13,2026
+
+Description:
+
+No description
+
+P:01
+
+KHOA HỌC, CÔNG NGHỆ
+
+VÀ ĐỔI MỚI SÁNG TẠO
+
+VIỆT NAM 2023
+
+P:02
+
+KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VIỆT NAM 2023
+
+2
+
+P:03
+
+KHCN và ĐMST VN 2023
+
+3
+
+P:04
+
+KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VIỆT NAM 2023
+
+4
+
+BAN BIÊN SOẠN
+
+TS. Trần Đắc Hiến (Chủ biên)
+
+ThS. Đào Mạnh Thắng
+
+ThS. Vũ Anh Tuấn
+
+ThS. Nguyễn Phương Anh
+
+ThS. Phùng Công Định
+
+ThS. Võ Thị Thu Hà
+
+ThS. Nguyễn Lê Hằng
+
+KS. Tào Hương Lan
+
+ThS. Phùng Anh Tiến
+
+TS. Nguyễn Đức Thọ
+
+ThS. Trần Thị Hải Yến
+
+CỤC THÔNG TIN KHOA HỌC
+
+VÀ CÔNG NGHỆ QUỐC GIA
+
+học và phát triển công nghệ đến năm 2025, tầm nhìn đến năm 2030”
+
+tiếp tục được triển khai hiệu quả nhằm xây dựng, phát triển các nguồn
+
+tin KH&CN trong nước thành hệ tri thức cốt lõi của nền KH&CN Việt
+
+Nam. Các Cổng thông tin KH&CN được duy trì và phát triển: Cổng
+
+thông tin Khởi nghiệp sáng tạo quốc gia (startup.gov.vn)18; Cổng thông
+
+tin Khoa học và công nghệ Việt Nam (vista.gov.vn); Cổng thông tin
+
+Công nghệ và thiết bị (Techmartvietnam.vn.).
+
+Số liệu từ các cuộc điều tra thống kê KHCN&ĐMST năm 2023
+
+và chế độ báo cáo thống kê ngành KH&CN năm 2023 đã phục vụ
+
+yêu cầu báo cáo số liệu của các chỉ tiêu thống kê quốc gia, chỉ tiêu
+
+thống kê ngành và chế độ báo cáo thống kê cấp quốc gia.
+
+__________
+
+16 Gồm CSDL Nhiệm vụ KH&CN có 52.324 nhiệm vụ; CSDL Công bố KH&CN Việt
+
+Nam có 352.900 bản ghi toàn văn về các công bố khoa học trong nước; CSDL Tổ
+
+5 Nghiên cứu đổi mới quản lý khoa học, công nghệ và
+
+đổi mới sáng tạo ở Việt Nam. Mã số: KX.07
+
+2454/QĐ-BKHCN
+
+ngày 5/12/2022
+
+6 Nghiên cứu phát triển và ứng dụng công nghệ thông
+
+tin phục vụ phát triển Chính phủ số và đô thị thông
+
+minh. Mã số: KC.01/21-30
+
+1002/QĐ-BKHCN
+
+ngày 15/6/2022
+
+7 Nghiên cứu ứng dụng và phát triển công nghệ vật liệu.
+
+Mã số: KC.02/21-30
+
+1216/QĐ-BKHCN
+
+ngày 01/7/2022
+
+8 Nghiên cứu ứng dụng và phát triển công nghệ cơ khí
+
+tự động hóa. Mã số: KC.03/21-30
+
+829/QĐ-BKHCN ngày
+
+24/5/2022
+
+9 Hỗ trợ nghiên cứu, phát triển và ứng dụng công nghệ
+
+của công nghiệp 4.0. Mã số: KC-4.0/19-30
+
+370/QĐ-BKHCN ngày
+
+13/3/2024
+
+10 Nghiên cứu ứng dụng và phát triển công nghệ năng
+
+lượng. Mã số: KC.05/21-30
+
+1217/QĐ-BKHCN
+
+ngày 01/7/2022
+
+11 Nghiên cứu, ứng dụng công nghệ phát triển ngành
+
+công nghiệp môi trường. Mã số: KC.06/21-30
+
+1217/QĐ-BKHCN
+
+ngày 01/7/2022
+
+12 Nghiên cứu ứng dụng và phát triển công nghệ chế
+
+biến, bảo quản nông lâm thủy sản và cơ giới hóa nông
+
+4 Quỹ Nghiên cứu quốc gia Hàn Quốc 513
+
+5 Viện Hàn lâm KH&CN Việt Nam 493
+
+6 Trường Đại học Kinh tế TP. Hồ Chí Minh 343
+
+7 Bộ Khoa học, CNTT và Quy hoạch tương lai (Hàn Quốc) 337
+
+8 Quỹ Khoa học quốc gia Trung Quốc 285
+
+9 Hội Phát triển khoa học Nhật Bản (JSPS) 252
+
+10 Đại học Bách khoa Hà Nội 222
+
+Nguồn: CSDL Scopus của Nhà xuất bản Elsevier (truy cập ngày 06/3/2024).
+
+2.4.2. Đăng ký sở hữu trí tuệ
+
+Trong những năm qua, hoạt động sáng chế của người Việt Nam
+
+đã có những tiến bộ nhất định nhưng vẫn còn khá khiêm tốn. Bảng
+
+2.19 và 2.20 cho thấy, trong năm 2023, tổng số đơn đăng ký sáng
+
+chế nộp tại Việt Nam đạt 9.460 đơn, tăng 8,52% so với năm 2022.
+
+Trong đó, số đăng ký sáng chế của người Việt Nam đạt 991 đơn, tăng
+
+96 đơn (tương đương 10,7%) so với năm trước.
+
+Bảng 2.19. Đơn đăng ký sáng chế và bằng độc quyền sáng chế
+
+Năm
+
+Số đơn đăng ký sáng chế
+
+đã nộp
+
+Số bằng độc quyền sáng chế
+
+đã cấp
+
+Người
+
+Việt
+
+Nam
+
+Người
+
+nước
+
+ngoài
+
+Tổng số Người
+
+Việt Nam
+
+Người
+
+nước
+
+ngoài
+
+Tổng số
+
+2016 560 4.668 5.228 76 1.347 1.423
+
+2017 592 4.790 5.382 109 1.636 1.745
+
+2018 646 5.425 6.071 205 2.014 2.219
+
+2019 720 6.800 7.520 169 2.451 2.620
+
+2020 1.020 6.674 7.694 139 4.180 4.319
+
+2021 1.066 7.469 8.535 153 3.538 3.691
+
+2022 895 7.812 8.707 153 3.715 3.868
+
+2023 991 8.469 9.460 315 3.353 3.668
+
+Nguồn: Cục Sở hữu trí tuệ, Bộ Khoa học và Công nghệ.
+
+Năm 2023, số lượng đăng ký sáng chế ở Việt Nam chủ yếu vẫn
+
+là của người nước ngoài, chiếm 89,52% trong tổng số 9.460 đơn
+
+đăng ký. Trong khi đó, số đơn đăng ký của người Việt Nam chỉ
+
+chiếm 10,48%.
+
+Trong năm 2023, số lượng bằng độc quyền sáng chế cấp cho
+
+người Việt Nam tăng hơn gấp đôi so với năm trước, đạt 315 bằng.
+Bằng
+
+được
+
+cấp
+
+Đơn
+
+đăng
+
+ký
+
+Bằng
+
+được
+
+cấp
+
+2016 2017 2018 2019 2020 2021 2022 2023
+
+Người Việt Nam Người Nước ngoài
+
+P:88
+
+KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VIỆT NAM 2023
+
+88
+
+Năm
+
+Đơn đăng ký sáng chế Bằng độc quyền sáng chế
+
+Số lượng Tăng (%) Số lượng Tăng (%)
+
+2019 720 11,46 169 -17,56
+
+2020 1.020 41,67 139 -17,75
+
+2021 1.066 4,51 153 10,07
+
+2022 895 - 16,04 153 0
+
+2023 991 9,94 315 105,22
+
+Nguồn: Cục Sở hữu trí tuệ, Bộ Khoa học và Công nghệ.
+
+Năm 2023, số đơn đăng ký giải pháp hữu ích của người nước
+
+ngoài đạt 241 đơn, tăng 95 đơn (65,07%) so với năm trước. Trong
+
+khi đó, số đơn của người Việt Nam đạt 594 đơn, tăng 139 đơn
+
+(30,6%) so với năm trước.
+
+Tương tự như bằng độc quyền sáng chế, số bằng độc quyền giải
+
+pháp hữu ích của người Việt Nam được cấp trong năm 2023 đạt mức
+
+cao nhất từ trước đến nay với 391 bằng, tăng 122% so với năm trước.
+
+ Nghị định số 65/2023/NĐ-CP ngày 23/08/2023 quy định chi
+
+tiết một số điều và biện pháp thực thi Luật Sở hữu trí tuệ, trong đó
+
+giải quyết vấn đề quyền đăng ký, nghĩa vụ đăng ký sáng chế, chia sẻ
+
+lợi ích giữa tác giả, tổ chức chủ trì, Nhà nước, chủ thể trung gian,…
+
+Điều này góp phần làm tăng số lượng đơn đăng ký sáng chế của
+
+người Việt.
+
+ Thông tư số 14/2023/TT-BKHCN ngày 30/06/2023 ban hành
+
+biểu mẫu hồ sơ thủ tục hành chính quy định tại một số điều của Nghị
+
+P:152
+
+KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VIỆT NAM 2023
+
+152
+
+định số 76/2018/NĐ-CP ngày 15/05/2018 quy định chi tiết và hướng
+
+dẫn thi hành một số điều của Luật Chuyển giao công nghệ quy định
+
+thủ tục liên quan đến công nhận, công bố và mua từ NSNN đối với
+
+kết quả nghiên cứu KH&CN do tổ chức, cá nhân tự thực hiện.
+cứu lý thuyết với nghiên cứu thực nghiệm và nghiên cứu ứng dụng.
+
+Kết quả của các đề tài nghiên cứu thuộc Chương trình đều hướng tới
+
+tạo ra các sản phẩm khoa học công nghệ chất lượng cao, tỷ lệ tăng
+
+trưởng công bố quốc tế dần được cải thiện, giữ vững vị trí xếp hạng
+
+công bố cao trong khối các nước ASEAN.
+
+Chương trình phát triển các khoa học cơ bản về Hóa học, Khoa
+
+học sự sống, Khoa học trái đất và Khoa học biển (Chương trình 562):
+
+Chương trình dành nguồn lực đáng kể để thực hiện các nhiệm
+
+vụ cấp quốc gia. Việc thực hiện Chương trình 562 đã có tác dụng lan
+
+tỏa đến các viện nghiên cứu, trường đại học nghiên cứu trong khắp
+
+cả nước.
+
+P:176
+
+KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VIỆT NAM 2023
+
+176
+
+Thông qua các nhiệm vụ KH&CN các cấp, các Bộ, ngành đã
+
+hình thành các nhóm nghiên cứu và nhóm nghiên cứu mạnh và phát
+
+rộng rãi, công nghệ thi công đổ bê tông đồng thời cột vách dầm,...
+
+Tiếp nhận và làm chủ công nghệ bê tông cốt thép ứng suất từ
+
+khâu thiết kế đến thi công trong xây dựng nhà cao tầng, đạt trình độ
+
+tiên tiến trong khu vực. Việc sản xuất và áp dụng kết cấu bê tông cốt
+
+thép dạng lắp ghép giúp tiến độ thi công được rút ngắn khoảng 30 %
+
+và chi phí xây dựng phần kết cấu giảm khoảng 15÷20 %. Đối với
+
+một số dạng kết cấu khác như: sàn nhẹ để giảm chi phí vật liệu và
+
+giảm chi phí đầu tư, nhiều giải pháp chế tạo sàn nhẹ đã được thiết kế
+
+và đưa vào ứng dụng.
+
+Triển khai thực hiện có hiệu quả một số chương trình, dự án,
+
+nhiệm vụ nghiên cứu KH&CN, dự án thử nghiệm trong lĩnh vực phát
+
+triển vật liệu xây dựng cho vùng ven biển, hải đảo, nghiên cứu sử
+
+dụng các phụ gia, chất thải công nghiệp để đưa vào sản xuất vật liệu
+
+xây dựng, thay thế nguyên liệu, khoáng sản truyền thống (đá, cát,
+
+sỏi,…); thúc đẩy sản xuất và sử dụng vật liệu không nung, tái sử
+
+
+thuật quốc gia về chất lượng môi trường xung quanh.
+
+45 Thông tư số 03/2023/TT-BTNMT ngày 27/6/2023 Ban hành Quy chuẩn kỹ
+
+thuật quốc gia về bản đồ địa hình quốc gia tỷ lệ 1:2.000, 1:5.000.
+
+Bộ Văn hóa, Thể thao và Du lịch
+
+46 Thông tư số 09/2023/TT-BVHTTDL ngày 09/8/2023 Ban hành Danh mục hàng
+
+hóa xuất khẩu, nhập khẩu thuộc phạm vi quản lý chuyên ngành văn hóa của
+
+Bộ Văn hóa, Thể thao và Du lịch xác định mã số hàng hóa theo Danh mục
+
+hàng hóa xuất khẩu, nhập khẩu Việt Nam.
+
+Bộ Giáo dục và Đào tạo
+
+47 Thông tư số 14/2023/TT-BGDĐT ngày 17/7/2023 Quy định tiêu chuẩn thư
+
+viện cơ sở giáo dục đại học.
+
+Bộ Công an
+
+48 Thông tư số 13/2023/TT-BCA ngày 03/4/2023 về việc sửa đổi, bổ sung một
+
+số điều của Thông tư số 42/2021/TT-BCA ngày 19/4/2021 quy định hoạt động
+
+xây dựng tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn cơ sở
+
+trong công an nhân dân.
+
+Phụ lục 2. Kết quả điều tra nhận thức công chúng về
+
+khoa học và công nghệ năm 2023
+
+1. Giới thiệu
+
+Điều tra Nhận thức công chúng về KH&CN năm 2023 là cuộc
+
+điều tra lần thứ ba do Bộ Khoa học và Công nghệ thực hiện sau hai
+
+cuộc điều tra vào năm 2013 và năm 2018. Mục đích của cuộc điều
+
+tra là đánh giá nhận thức, sự hiểu biết, sự quan tâm và thái độ của
+
+--------------------------------------------------------------------------------
+Tài liệu điều tra nghiên cứu khoa học và phát triển công nghệ năm 2020 (https://tailieu.vn/doc/tai-lieu-dieu-tra-nghien-cuu-khoa-hoc-cong-nghe-2264185.html)
+citeturn23search2 [wordlim: 200] Published: 6.6 years ago; Crawled: last month; #### (Thực hiện Quyết định số 1154/QĐ-BKHCN ngày 04 tháng 5 năm 2020 của Bộ trưởng Bộ Khoa học và Công nghệ về việc Điều tra Nghiên cứu khoa học và Phát triển công nghệ năm 2020, những điều ghi trên phiếu được bảo mật theo Luật Thống kê) ... (024) 38256143; Fax: (024) 39349127; Email: thongke@vista.gov.vn Cảm ơn sự hợp tác của Quý đơn vị ... 20306 20307 20308 20309 20310 20311 20312 20313 20314 Kỹ thuật cơ khí nói chung Chế tạo máy nói chung (Chế tạo máy từng ngành xếp vào các ngành cụ thể) Chế tạo máy công cụ Chế tạo máy động lực Kỹ thuật cơ khí và chế tạo máy nông nghiệp (bao gồm cả cơ khí bảo quản chế biến, cơ khí lâm nghiệp, thuỷ sản) Kỹ thuật cơ khí và chế tạo máy thuỷ lợi Kỹ thuật cơ khí và chế tạo ôtô và giao thông Kỹ thuật và công nghệ hàng không, vũ trụ Kỹ thuật và công nghệ âm thanh Kỹ thuật cơ khí và chế tạo máy xây dựng Kỹ thuật cơ khí tàu thuỷ Kỹ thuật cơ khí và chế tạo thiết bị khai khoáng Kỹ thuật cơ khí và chế tạo thiết bị năng lượng Kỹ thuật và công nghệ liên quan đến hạt nhân (Vật lý hạt nhân xếp vào mục 10304)
+
+# Tài liệu điều tra nghiên cứu khoa học và phát triển công nghệ năm 2020
+
+### Tài liệu trình bày quyết định số 1154/QĐ-BKHCN của Bộ trưởng Bộ Khoa học và Công nghệ về việc điều tra nghiên cứu khoa học và phát triển công nghệ năm 2020; phương án điều tra nghiên cứu khoa học và phát triển công nghệ năm 2020; phiếu thu thập thông tin điều tra nghiên cứu khoa học và phát triển công nghệ năm 2020.
+
+#### BỘ KHOA HỌC VÀ CÔNG NGHỆ
+
+### CỤC THÔNG TIN KHOA HỌC VÀ CÔNG NGHỆ QUỐC GIA
+
+## TÀI LIỆU
+
+## ĐIỀU TRA NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ NĂM 2020
+
+#### Hà Nội, 2020
+
+### MỤC LỤC PHẦN I. QUYẾT ĐỊNH SỐ 1154/QĐ-BKHCN CỦA BỘ TRƯỞNG BỘ KHOA HỌC
+
+VÀ CÔNG NGHỆ VỀ VIỆC ĐIỀU TRA NGHIÊN CỨU KHOA HỌC VÀ PHÁT
+
+TRIỂN CÔNG NGHỆ NĂM 2020…………………………………………………………………………..3
+
+PHẦN II. 
+#### 1. MỤC ĐÍCH, YÊU CẦU ĐIỀU TRA
+
+Điều tra nghiên cứu khoa học và phát triển công nghệ (NC&PT) của các tổ
+
+chức nghiên cứu và phát triển; cơ sở giáo dục đại học; các tổ chức dịch vụ
+
+KH&CN; các cơ quan hành chính, đơn vị sự nghiệp; các doanh nghiệp; các tổ chức
+
+khác có hoạt động nghiên cứu và phát triển nhằm mục đích thu thập thông tin về
+
+nghiên cứu khoa học và phát triển công nghệ của quốc gia phục vụ đánh giá, xây
+
+dựng chính sách, chiến lược, kế hoạch khoa học và công nghệ.
+
+Điều tra NC&PT đáp ứng yêu cầu cung cấp số liệu để:
+
+1. Đánh giá thực trạng, phân tích xu hướng thay đổi, xây dựng kế hoạch, chiến lược về NC&PT trên phạm vi cả nước, theo các Bộ, ngành cũng như các địa
+
+phương.
+
+2. Đánh giá kết quả thực hiện các chính sách về phát triển KH&CN, Luật
+
+Khoa học và Công nghệ, các kế hoạch, chương trình về NC&PT. Phục vụ so sánh
+
+quốc tế về các chỉ tiêu thống kê NC&PT.
+
+3. Xây dựng cơ sở dữ liệu về NC&PT của Việt Nam phục vụ các phân tích
+
+chuyên sâu và làm tiền đề cho các cuộc điều tra của các năm tiếp theo.
+
+#### 2. ĐỐI TƯỢNG, ĐƠN VỊ VÀ PHẠM VI ĐIỀU TRA
+
+#### 2.1. Đối tượng và đơn vị điều tra
+
+Đối tượng điều tra, đồng thời là đơn vị điều tra của Điều tra NC&PT là: 1. Các tổ chức khoa học và công nghệ:
+
+- Tổ chức nghiên cứu khoa học và phát triển công nghệ (viện hàn lâm, viện/trung tâm nghiên cứu và phát triển, phòng thí nghiệm, trạm nghiên cứu, trạm
+
+quan trắc, trạm thử nghiệm và cơ sở nghiên cứu và phát triển khác);
+
+- Cơ sở giáo dục đại học (đại học, trường đại học, học viện (các viện, trung tâm
+
+nghiên cứu thuộc trường được coi như đơn vị trường đại học), trường cao đẳng;
+
+7
+
+- Tổ chức dịch vụ khoa học và công nghệ (các trung tâm, văn phòng, phòng
+
+thử nghiệm,... về: Thông tin, thư viện; bảo tàng KH&CN; dịch thuật, biên tập, xuất
+
+bản cho KH&CN; điều tra cơ bản định kỳ, thường xuyên; thống kê, điều tra xã hội;
+
+tiêu chuẩn đo lường chất lượng; tư vấn về KH&CN; sở hữu trí tuệ; chuyển giao
+
+công nghệ;…).
+
+2. Các cơ quan hành chính và đơn vị sự nghiệp khác có hoạt động NC&PT;
+
+3. Các Hội có hoạt động NC&PT;
+
+4. Các doanh nghiệp có hoạt động NC&PT;
+
+5. Các tổ chức hoạt động trong lĩnh vực an ninh, quốc phòng không thuộc
+
+đối tượng của cuộc điều tra này.
+
+Địa chỉ liên lạc:
+
+Cục Thông tin khoa học và công nhệ quốc gia
+
+24 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội
+
+Tel: 024-38256143, Fax: 024-39349127
+
+Email: dqkhai@vista.gov.vn
+
+9.2. Công tác giám sát, kiểm tra, thanh tra
+
+Nhằm bảo đảm chất lượng của cuộc điều tra, Tổ công tác có trách nhiệm xây
+
+dựng kế hoạch và tổ chức thực hiện việc giám sát, kiểm tra kết hợp thanh tra
+
+thường xuyên hoặc đột xuất trong suốt thời gian từ khâu lập bảng kê, tập huấn đến
+
+thu thập, tổng hợp nhanh số liệu điều tra tại các địa bàn.
+
+Nội dung giám sát, kiểm tra, thanh tra gồm: Giám sát, kiểm tra, thanh tra
+
+việc lập bảng kê các đơn vị điều tra, tham gia các lớp tập huấn, số lượng và chất
+
+lượng phiếu, cách hỏi và ghi phiếu của từng điều tra viên, tính logic giữa các cột,
+
+dòng, các chỉ tiêu, quan hệ giữa các biểu, kiểm tra số học, đơn vị tính, đánh mã,
+#### Thông tin liên hệ: Cục Thông tin KH&CN quốc gia 24 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội, Tel. (024) 38256143; Fax: (024) 39349127; Email: thongke@vista.gov.vn Cảm ơn sự hợp tác của Quý đơn vị
+
+### PHẦN IV. HƯỚNG DẪN ĐIỀN PHIẾU ĐIỀU TRA NGHIÊN CỨU
+
+### KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ NĂM 2020
+
+21
+
+#### BỘ KHOA HỌC VÀ CÔNG NGHỆ
+
+#### CỤC THÔNG TIN KHOA HỌC VÀ CÔNG NGHỆ QUỐC GIA
+
+-------------------------------------
+
+#### HƯỚNG DẪN ĐIỀN PHIẾU THU THẬP THÔNG TIN
+
+#### VỀ NGHIÊN CỨU KHOA HỌC VÀ PHÁT TRIỂN CÔNG NGHỆ NĂM 2020
+
+Thời kỳ thu thập số liệu: Số liệu tính từ 01/01/2019 đến 31/12/2019
+
+I. ĐỊNH NGHĨA NGHIÊN CỨU VÀ PHÁT TRIỂN
+
+Hoạt động khoa học và công nghệ là hoạt động nghiên cứu khoa học, nghiên cứu và
+
+triển khai thực nghiệm, phát triển công nghệ, ứng dụng công nghệ, dịch vụ khoa học và
+
+công nghệ, phát huy sáng kiến và hoạt động sáng tạo khác nhằm phát triển khoa học và
+
+Địa chỉ: 24 Lý Thường Kiệt, Hoàn Kiếm Tỉnh/Tp: Hà Nội
+
+Đối với tỉnh, thành phố trực thuộc Trung ương, không ghi thêm chữ tỉnh hoặc tp.
+
+(hoặc thành phố) trừ trường hợp thành phố Hồ Chí Minh, ví dụ:
+
+Hà Nội; Thái Bình Đà Nẵng Tp. Hồ Chí Minh
+
+Ví dụ: Trung tâm Thông tin KH&CN Tp. Hồ Chí Minh
+
+Địa chỉ: 79 Trương Định, Quận 1 Tỉnh/Tp: Tp. Hồ Chí Minh (Không ghi: Hồ Chí Minh)
+
+1.4. Phương tiện liên lạc
+
+Điện thoại và fax: ghi cả mã vùng và số điện thoại/fax riêng.
+
+Phân cách mã vùng và số điện thoại/fax bằng dấu cách. Không cần phân cách các số
+
+thành các nhóm số.
+
+024 39349923 không ghi 024 3934 9923 hoặc 024-3934-9923
+
+Email: Ghi địa chỉ Email của cơ quan nếu có. Trường hợp không có email chung của cơ
+
+quan, ghi địa chỉ email của Thủ trưởng đơn vị.
+
+nguyenvana@vista.gov.vn
+
+Website: Ghi địa chỉ trang thông tin điện tử của đơn vị báo cáo nếu có. Ví dụ:
+
+http://www.vista.gov.vn
+
+2. Thông tin về thủ trưởng đơn vị
+
+Ghi rõ họ và tên của thủ trưởng cơ quan/người đứng đầu đơn vị. Đánh dấu vào
+
+TÊN GỌI
+
+20399
+
+MÃ CẤP 1 MÃ CẤP 2 MÃ CẤP 3 204 Kỹ thuật cơ khí, chế tạo máy khác KỸ THUẬT HÓA HỌC
+
+20401
+
+20402 20403 20404 20405 20406 20499
+
+205 Sản xuất hóa học công nghiệp nói chung (nhà máy, sản phẩm) Kỹ thuật quá trình hóa học nói chung Kỹ thuật hoá dược Kỹ thuật hoá vô cơ Kỹ thuật hoá hữu cơ Kỹ thuật hoá dầu Kỹ thuật hóa học khác KỸ THUẬT VẬT LIỆU VÀ LUYỆN KIM
+
+20501 20502
+
+20503
+
+20504 20505
+
+20506 20507 20508 20509 20510 20511 20512
+
+20513 20514 20515 20599
+
+20601 20602 20603 20604 206
+
+20699
+
+43
+
+207 Kỹ thuật nhiệt trong luyện kim Kỹ thuật và công nghệ sản xuất kim loại và hợp kim đen Kỹ thuật và công nghệ sản xuất kim loại và hợp kim màu Luyện kim bột Cán kim loại; kéo kim loại; sản xuất sản phẩm kim loại; sản xuất ống kim loại, v.v.. Luyện các chất bán dẫn Vật liệu xây dựng Vật liệu điện tử Vật liệu kim loại Gốm Màng mỏng, vật liệu sơn, vật liệu phủ Vật liệu composite (bao gồm cả plastic gia cường, gốm kim loại (cermet), các vật liệu sợi tổng hợp và tự nhiên phối hợp;...) --------------------------------------------------------------------------------
+LUAN VAN ĐH (https://www.academia.edu/27995139/LUAN_VAN_%C4%90H)
+citeturn23search3 [wordlim: 200] Crawled: 2 weeks ago; Journal of Development Economics http://db1.vista.gov.vn:2061/science/article/pii/030438789290044A# [Truy cập ngày 07 tháng 10 năm 2014].
+

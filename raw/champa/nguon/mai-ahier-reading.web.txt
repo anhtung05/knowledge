@@ -1,0 +1,13 @@
+Nguồn: Mai Bui Dieu Linh, Religious Identity and Contemporary Ritual Practices of the Cham Ahiér in Vietnam.
+URL: https://journals.openedition.org/extremeorient/pdf/2723
+Đọc ngày 2026-12-09, Asia/Saigon. Đầu ra nguyên văn công cụ đọc web theo từ khóa; trích đoạn, không là toàn văn PDF hoặc HTML gốc.
+
+journals.openedition.org (https://journals.openedition.org/extremeorient/pdf/2723)
+citeturn30view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: find({"ref_id":"https://journals.openedition.org/extremeorient/pdf/2723","pattern":"network"}); Total lines: 14
+No matching text found for "network"--------------------------------------------------------------------------------
+journals.openedition.org (https://journals.openedition.org/extremeorient/pdf/2723)
+citeturn30view1 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: find({"ref_id":"https://journals.openedition.org/extremeorient/pdf/2723","pattern":"Bani"}); Total lines: 14
+No matching text found for "Bani"--------------------------------------------------------------------------------
+journals.openedition.org (https://journals.openedition.org/extremeorient/pdf/2723)
+citeturn30view2 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: find({"ref_id":"https://journals.openedition.org/extremeorient/pdf/2723","pattern":"self-identification"}); Total lines: 14
+No matching text found for "self-identification"

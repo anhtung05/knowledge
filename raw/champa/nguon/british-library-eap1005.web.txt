@@ -1,0 +1,160 @@
+Nguồn [75]. British Library, EAP1005. Đọc ngày 2026-12-09 (Asia/Saigon).
+Phương pháp: lưu nguyên đầu ra công cụ đọc trang mô tả dự án; không tải ảnh bản thảo, không phải HTML phản hồi gốc.
+
+Continuing the Digitisation of the Endangered Cham Manuscripts in Vietnam | Endangered Archives Programme (https://eap.bl.uk/project/EAP1005)
+citeturn51view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://eap.bl.uk/project/EAP1005","lineno":null}); Total lines: 154
+L0: Endangered Archives Programme
+L1: 
+L2: Search [Input: Search all archives]
+L3: 
+L4: Search
+L5: 
+L6: # Continuing the Digitisation of the Endangered Cham Manuscripts in Vietnam (EAP1005)
+L7: 
+L8: 【0†Image: Private collection of Cham manuscripts】
+L9: 
+L10: Private collection of Cham manuscripts
+L11: 
+L12: 【1†View archives from this project (497)】
+L13: ## Aims and objectives
+L14: From both of the historical and cultural perspectives, Cham are an important group of minority in Vietnam. Cham once had their own kingdom called Champa, which lasted approximately from the 7th century to 1832, when the kingdom was eliminated by the Vietnamese. There are only 162,000 Cham living in Vietnam today.  Cham people possess a rich history and unique culture, which can still be appreciated through their ancient temples, ritual practices, and daily customs.
+L15: The most notable evidence of Cham civilization is their writing system, which has been used for centuries. It is estimated by local Cham scholars, and also through my field trips to Cham villages, that there are up to 3,000 Cham manuscripts, including palm-leaf and paper manuscripts, still available in Central Vietnam. These manuscripts are currently in poor physical conditions and will continue to deteriorate in the tropical climate of Vietnam. This project is a continutation of 【2†EAP698】.
+L16: This project will help preserve Cham manuscripts in Vietnam by achieving two main objectives:
+L17:   1. To digitise about 500 manuscripts currently kept in Cham villages in Ninh Thuan province and Binh Thuan province. The selected manuscripts for digitisation are those that are unique in their content (some Cham manuscripts are copies of the same religious texts).
+L18:   2. To assist Cham manuscripts holders in preserving their manuscripts by providing them with acid-free archival boxes and basic preservation knowledge.
+L19: The digitisation of the manuscripts will be carried out in Vietnam by a team associated with the Center for Vietnamese and Southeast Asian Studies, University of Social Sciences and Humanities, Ho Chi Minh City, Vietnam. The project is directed by Dr. Thanh Phan (also known as Dharbhan Po Dam or Gru Hajan), a prominent Cham scholar highly respected by his people. Dr. Thanh Phan and his team have the equipment, training, and experiences from digitising 504 Cham manuscripts for the previous project EAP698.
+L20: Dr. Thanh Phan and the leader of the digitisation team, who is also a scholar of Cham manuscripts, will ensure that the manuscripts selected for digitisation are unique in their content and not duplicated copies, as it might be the case with some Cham religious manuscripts. The project team will also confirm with manuscripts holders that the material have not been previously digitised by any party.
+L21: Given the facts that there are every few Cham manuscripts having been digitised elsewhere, and the manuscripts are held in private collections, it is unlikely that the project will duplicate the work of others, not to mention of its own previous work in project 【2†EAP698】.
+L22: Dr. Thanh Phan is based in Ho Chi Minh City while a team of three members, led by another local Cham scholar, will travel from village to village in Ninh Thuan and Binh Thuan to digitise the manuscripts. Dr. Thanh Phan will come from Ho Chi Minh City to Central Vietnam every three months to work with the team and to bring the files to Ho Chi Minh City, where he will read the digitised manuscripts to learn about their contents.
+L23: The photographing of the manuscripts in Cham villages is expected to last for nine months, from August 2017 to  August 2018. For four months, from April to July 2018, Dr. Thanh Phan will hire two graduate students to assist him in compiling the metadata for the digitised manuscripts.
+L24: 
+L25: While digitising manuscripts in Cham villages, the project team will provide 100 acid-free archival boxes to manuscripts holders and instruct them how to preserve the manuscripts properly.
+L26: ## Outcomes
+L27: 
+L28: 【3†Digitisation of the Endangered Cham Manuscripts in Vietnam (EAP1005)】
+L29: The project successfully completed the two main goals of project EAP1005; they digitised 464 Cham manuscripts consisting of 28,375 pages/images. All of the manuscripts were held in private family collections. The project also distributed almost 100 acid-free archival boxes, used for manuscripts storage, to manuscripts holders in Cham villages. The project team also gave advice on preservation to the manuscripts holders.
+L30: 
+L31: The records copied by this project have been catalogued as:
+L32:   * EAP1005/1 Cham manuscripts collected by Mr. Thanh Phan, from Phuoc Nhon Village Văn bản của ông Thành Phần, sưu tầm từ làng Phước Nhơn
+L33:   * EAP1005/2 Cham manuscripts inherited or acquired by Mr. Dang Doi, Binh Thang Village Văn bản Chăm của ông Đặng Đòi, kế thừa từ tổ tiên hoặc sưu tầm được
+L34:   * EAP1005/3 Cham manuscripts inherited or collected by Mr. Ta Van Phu, from Binh Minh Village Văn bản Chăm của ông Tạ Văn Phú, kế thừa từ tổ tiên hoặc sưu tầm được
+L35:   * EAP1005/4 Cham manuscripts inherited or collected by Mr. Lu Thanh, from Binh Minh Village Văn bản Chăm của ông Lư Thanh, kế thừa từ tổ tiên hoặc sưu tầm được
+L36:   * EAP1005/5 Cham manuscripts inherited by Mr. Ba Van Cach, from Binh Thang Village Văn bản Chăm của ông Bá Văn Cách, kế thừa từ tổ tiên
+L37:   * EAP1005/6 Cham manuscripts inherited by Mr. Dong Tanh, from Pacam Village Văn bản Chăm của ông Đổng Tánh, kế thừa từ tổ tiên
+L38:   * EAP1005/7 Cham manuscripts inherited by Mr. Thong Thuong, from Pacam Village Văn bản Chăm của ông Thông Thương, kế thừa từ tổ tiên
+L39:   * EAP1005/8 Cham manuscripts inherited by Mr. Dong Tuyen, from Pacam Village Văn bản Chăm của ông Đổng Tuyên, kế thừa từ tổ tiên
+L40:   * EAP1005/9 Cham manuscripts inherited by Mr. Thong Hoa, from Pacam Village Văn bản Chăm của ông Thông Hòa, kế thừa từ tổ tiên
+L41:   * EAP1005/10 Cham manuscripts inherited by Mr. Dong Tin, from Pacam Village Văn bản Chăm của ông Đổng Tín, kế thừa từ tổ tiên
+L42:   * EAP1005/11 Cham manuscripts inherited by Mr. Thong Dat, from Pacam Village Văn bản Chăm của ông Thông Dặt, kế thừa từ các sư cả đời trước
+L43:   * EAP1005/12 Cham manuscripts written by Mr. Ba Van Cuong, from Binh Thang Village Văn bản Chăm của ông Bá Văn Cường viết
+L44:   * EAP1005/13 Cham manuscripts inherited by Mr. Truong Thanh Huan, from Van Lam Village Văn bản Chăm của ông Trương Thanh Huấn, kế thừa từ tổ tiên
+L45:   * EAP1005/14 Cham manuscripts inherited by Mr. Nguyen Ngoc Vi, from Van Lam Village Văn bản Chăm của ông Nguyễn Ngọc Vĩ, kế thừa từ tổ tiên
+L46:   * EAP1005/15 Cham manuscripts inherited by Mr. Dao Van Thi, from Luong Tri Village Văn bản Chăm của ông Đạo Văn Thị, kế thừa từ tổ tiên
+L47:   * EAP1005/16 Cham manuscripts inherited or collected by Mr. Thanh Tam, from Luong Tri Village Văn bản Chăm của ông Thành Tầm, kế thừa từ tổ tiên bên vợ
+L48:   * EAP1005/17 Cham manuscripts inherited by Mr. Cau Van Chat, from Luong Tri Village Văn bản Chăm của ông Câu Văn Chát, kế thừa từ tổ tiên
+L49:   * EAP1005/18 Cham manuscripts inherited by Mr. Tôn Diên Chính, from Binh Tien Village Văn bản Chăm của ông Tôn Diên Chính, kế thừa từ tổ tiên
+L50:   * EAP1005/19 Cham manuscripts inherited by Mr. Dương Quoc Khanhh, from Tinh My Village Văn bản Chăm của ông Dương Đình, kế thừa từ tổ tiên
+L51:   * EAP1005/20 Cham manuscripts inherited or collected by Mr. Dinh Anh Hung, from Binh Hieu Village Văn bản Chăm của ông Đinh Anh Hùng, kế thừa từ tổ tiên
+L52:   * EAP1005/21 Cham manuscripts inherited by Mr. Cuu Lac from his teacher, from Binh Hieu Village Văn bản Chăm của ông Cừu Lạc, kế thừa từ thầy
+L53:   * EAP1005/22 Cham manuscripts inherited or collected by Mr. Ham Bap, from Lac Tri Village Văn bản Chăm của ông Hàm Bắp, kế thừa từ tổ tiên
+L54:   * EAP1005/23 Cham manuscript inherited or collected by Mr. Thong Tao, from Ham Tri Village Văn bản Chăm của ông Thông Tạo, kế thừa từ tổ tiên
+L55:   * EAP1005/24 Cham manuscripts inherited by Mr. Bich Van Luong, from Binh Tien Village Văn bản Chăm của ông Bích Văn Luông, kế thừa từ tổ tiên
+L56:   * EAP1005/25 Cham manuscripts inherited by Mr. Qua Dinh Lang, from Lac Tri Village Văn bản Chăm của ông Qua Đình Lang, kế thừa từ tổ tiên
+L57:   * EAP1005/26 Cham manuscripts inherited by Mr. Hai Thanh, from Phuoc Lap Village Văn bản Chăm của ông Hải Thạnh, kế thừa từ tổ tiên
+L58:   * EAP1005/27 Cham manuscripts inherited by Mr. Phu Tru, from Phuoc Lap Village Văn bản Chăm của ông Phú Trừ, kế thừa từ tổ tiên
+L59:   * EAP1005/28 Cham manuscripts inherited by Mr. Hua Van Lap, from Luong Tri Village Văn bản Chăm của ông Hứa Văn Lập, kế thừa từ tổ tiên
+L60:   * EAP1005/29 Cham manuscripts inherited or collected by Mr. Dao Si Kheo, from Van Lam Village Văn bản Chăm của ông Đạo Sĩ Khéo, kế thừa từ tổ tiên hoặc sưu tầm được
+L61:   * EAP1005/30 Cham manuscripts written or collected by Mr. Ba Dai Long, from Van Lam Village Văn bản Chăm của ông Bá Đại Long, viết hoặc sưu tầm được
+L62:   * EAP1005/31 Cham manuscripts inherited by Mr. Thông Đình Phụng, from Lam Thuan Village Văn bản Chăm của ông Thông Đình Phụng, kế thừa từ tổ tiên
+L63:   * EAP1005/32 Cham manuscripts inherited by Mr. Ma Ngoc Thanh, from Lam Thuan Village Văn bản Chăm của ông Mã Ngọc Thanh, kế thừa từ tổ tiên
+L64:   * EAP1005/33 Cham manuscripts inherited by Mr. Nai Cao Liem, from Vu Bon Village Văn bản Chăm của ông Nại Cao Liêm, kế thừa từ tổ tiên
+L65: You can search the 【4†Archives and Manuscripts Catalogue†searcharchives.bl.uk】 for these collections.
+L66: 
+L67: 
+L68: 【1†View archives from this project (497)】
+L69: ## Project details
+L70: 
+L71: DOI:
+L72: 
+L73: 【5†https://doi.org/10.15130/EAP1005†doi.org】
+L74: 
+L75: Grant holder(s):
+L76: 
+L77: Mr Hao Phan
+L78: 
+L79: Host Institution:
+L80: 
+L81: Northern Illinois University
+L82: 
+L83: Archival partners:
+L84: 
+L85: University of Social Sciences and Humanities, Ho Chi Minh City
+L86: 
+L87: Award year:
+L88: 
+L89: 【6†2017】
+L90: 
+L91: Project duration:
+L92: 
+L93: 12 months
+L94: 
+L95: Location(s) of archival material:
+L96: 
+L97: 【7†Vietnam】
+L98: 
+L99: Award:
+L100: 
+L101: £47,846
+L102: 
+L103: Type:
+L104: 
+L105: 【8†Major】
+L106: 
+L107: Legal:
+L108: 
+L109: Access for research purposes only.
+L110: 
+L111: [Button: Locate]
+L112: 
+L113: ## 10.782746, 106.695401
+L114: ## For more information
+L115: 
+L116: 【9†Join us on Facebook†www.facebook.com】
+L117: 
+L118: 【10†Tweet us†twitter.com】
+L119: 
+L120: Email us (endangeredarchives@bl.uk)
+L121: 
+L122: ## Related projects
+L123: ### 【11†Assessment and preservation of the old Vietnamese École Française d'Extrême Orient archive in ancient ideographic Nôm script】
+L124: 
+L125: This major research project is an effort to save the endangered Nôm archive at the Institute of Social Science Information (ISSI) in Hanoi, Vietnam. Nôm is the ideographic national script used in Vietnam for over 1,000 years since the country's independence from China in 939. The archive, left…
+L126: 
+L127: 【12†Image】
+L128: ### 【13†Preserving the endangered manuscripts of the Cham people in Vietnam】
+L129: 
+L130: Historically and culturally, the Cham are probably the most important minority group in Vietnam. Descendants of the Champa kingdom that lasted from the 2nd to the 17th century AD, the Cham are the largest group of Hindu and Muslim people living in Vietnam. These people possess a rich culture that…
+L131: 
+L132: 【14†Image】
+L133: ### 【15†Digitisation of the endangered Cham manuscripts in Vietnam】
+L134: 
+L135: An important cultural group within Vietnam, the Cham once had their own kingdom called Champa, which lasted from the 7th century to 1832. There are about 162,000 Cham people living in Vietnam today, concentrated in Central Vietnam and the Mekong Delta region. The Cham people possess a fascinating…
+L136: 
+L137: 【16†Image】
+L138: ### 【17†Documenting, stamping and photographing outdoor Champa inscriptions in central Vietnam】
+L139: 
+L140: This project is an effort to digitise and preserve outdoor inscriptions of the Champa civilisation in Central Vietnam. In the second century, the Cham people adopted Sanskrit script from India and engraved it on stone steles. By the fourth century, they created their own script, which from then on…
+L141: 
+L142: 【18†Image】
+L143: 
+L144: Supported by
+L145:   * 【19†About us†www.bl.uk】
+L146:   * 【20†Support†support.bl.uk】
+L147:   * 【21†Jobs†www.bl.uk】
+L148:   * 【22†Press and media†www.bl.uk】
+L149:   * 【23†Privacy policy†www.bl.uk】
+L150:   * 【24†Terms and conditions†www.bl.uk】
+L151:   * 【25†Freedom of information†www.bl.uk】
+L152: 
+L153: © 2026 British Library, 96 Euston Road, London, NW1 2DB
+

@@ -1,0 +1,8 @@
+Nguồn [59]: southworth-oxford-champa
+Ngày đọc: 2026-12-09 (Asia/Saigon)
+Phương pháp: đầu ra công cụ web đọc nguồn hoặc trích đoạn lập chỉ mục; không phải HTML/PDF gốc.
+Giới hạn: chỉ nội dung trả về, có thể kèm trang liên quan; không khẳng định đã thu được toàn văn.
+
+Internal Error ()
+citeturn45view0 [wordlim: 200] Source: open({"ref_id":"turn34search0","lineno":null}); 
+URL https://academic.oup.com/edited-volume/42054/chapter-abstract/355848026?login=false is not accessible via this tool.

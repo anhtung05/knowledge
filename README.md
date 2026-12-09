@@ -4,6 +4,7 @@
 
 - `curated/vi/hue/dia-diem/` và `curated/vi/DaNang/dia-diem/`: hồ sơ các địa điểm được chọn tại Huế và Đà Nẵng, gồm Hội An và Ngũ Hành Sơn. Các điểm thành phần của Ngũ Hành Sơn vẫn có hồ sơ riêng.
 - `curated/vi/DaNang/lich-su-su-kien/champa-tai-vung-quang-nam-da-nang/`: tư liệu về Champa trong vùng.
+- [Chuyên đề Champa](curated/vi/DaNang/dia-diem/champa/tong-quan.md): lịch sử, kiến trúc, biểu tượng, văn hóa và tham quan; [nguồn thô](raw/champa/README.md) ánh xạ trích dẫn `[N]` cho từng bài.
 - `raw/`: tài liệu nguồn cho các địa điểm còn lại. Không sửa bản nguồn; giữ URL, tiêu đề, tác giả/cơ quan và ngày thu thập trong hồ sơ nguồn.
 
 Các file mẫu chưa có tri thức thực, không được ingestion hoặc publish khi còn placeholder. Chỉ giữ chủ đề có tài liệu; không cần điền mọi chủ đề nếu chưa có nguồn.
@@ -45,6 +46,8 @@ Luồng dự kiến: lấy kịch bản theo ID cảnh → hiểu câu hỏi →
 trong phạm vi địa điểm → trả lời. Việc thêm file không tự tích hợp hệ thống;
 bộ đọc và luồng chat phải được nối riêng. Chỉ nhập cảnh khi đã có kịch bản
 thực tế để kiểm chứng.
+
+Riêng [tuyến Champa](tour-context/vi/champa/overview.md) có kịch bản mới biên soạn theo yêu cầu, được đánh dấu `draft`, `scene_id: null` và `requires_scene_mapping: true`. Đây là bản thảo để duyệt nội dung, chưa phải các cảnh vận hành đã được xác nhận; cần gắn ID thực tế trước khi tích hợp. Bộ Champa dùng tiêu đề `#`, trích dẫn `[N]`, mục `## Nguồn` trong curated; YAML frontmatter chỉ nằm ở `tour-context/vi/`.
 
 Tên file dễ đọc trên máy, ví dụ `lich-su.txt`, là bản làm việc. Khi upload theo contract trong `docs/chatbot.md`, công cụ cần tính hash nội dung và tạo object key bất biến, ví dụ:
 

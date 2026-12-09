@@ -1,0 +1,913 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+
+
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="_csrf_parameter" content="CSRFToken" /><meta name="_csrf_header" content="X-XSRF-TOKEN" /><meta name="_csrf" content="7c447c80-697a-4bdc-9c13-4a9791a8d279" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,user-scalable=yes" />
+
+<meta name="title" content="Art of Pottery-making of  the Cham People and the Urgent Safeguarding List | Movies &amp; Books | ICH Stories : ICH Courier" />
+<meta name="description" content="ICH Courier,Art of Pottery-making of  the Cham People and the Urgent Safeguarding List | Movies &amp; Books | ICH Stories" />
+<meta name="keyword" content="ICH Courier" />
+<meta name="author" content="ICH 꾸리에" />
+
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ICH Courier" />
+<meta property="og:title" content="Art of Pottery-making of  the Cham People and the Urgent Safeguarding List | Movies &amp; Books | ICH Stories : ICH Courier" />
+<meta property="og:url" content="https://ichcourier.unesco-ichcap.org/board.es?act=view&b_list=12&bid=A102&list_no=645&mid=a10104000000" />
+<meta property="og:description" content="ICH Courier" />
+<meta property="og:image" content="/opengraph.png">
+
+
+<link rel="shortcut icon" href="/favicon.png" type="image/x-icon" />
+
+
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="apple-touch-icon" href="/apple-touch-icon@2x.png" sizes="360x360">
+
+
+<title>Art of Pottery-making of  the Cham People and the Urgent Safeguarding List | Movies &amp; Books | ICH Stories : ICH Courier</title>
+
+
+<link rel="stylesheet" href="/css/default.css" />
+<link rel="stylesheet" href="/css/common.css" />
+<link rel="stylesheet" href="/css/print_area.css" media="print" />
+
+
+<script>const contextPath = "";</script>
+<link rel="stylesheet" href="/jquery/css/slick.css" />
+<link rel="stylesheet" href="/jquery/css/swiper-11.1.4.min.css" />
+
+
+<link rel="stylesheet" href="/eng/css/layout.css?20260901" />
+
+
+
+
+
+
+	<link rel="stylesheet" href="/upload/skin/board/story.css" />
+	<link rel="stylesheet" href="/eng/css/sub.css?20260901" />
+	<link rel="stylesheet" href="/eng/css/contents.css?20260901" />
+	<link rel="stylesheet" href="/eng/css/sub01.css" />
+	
+	<link rel="stylesheet" href="/template/template.css?20260901" />
+
+
+
+<script>
+    const contextPath = "";
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="/js/global.js"></script>
+<script src="/jquery/js/slick.min.js"></script>
+<script src="/jquery/js/swiper-11.1.4.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+
+
+
+
+
+
+	
+		<script src="/ease_src/sEditor/js/HuskyEZCreator.js" charset="UTF-8"></script>
+		<script src="/ease_src/js/captchaboard.js"></script>
+	
+	<script src="/ease_src/js/board.js"></script>
+
+<!--[if lt IE 9]><script src="/js/html5.js"></script><![endif]-->
+<script>
+$(function(){
+	if(navigator.maxTouchPoints > 0){ // 모바일
+		document.querySelector("body").className = "this_mobile";
+	}
+});
+</script>
+</head>
+<body>
+
+
+
+
+<link rel="stylesheet" href="/ease_src/main/modalpopup/modal_popup.css" />
+
+<!-- 모달팝업 S -->
+<section id="modal">
+	<article class="open_btn dis_n">
+		<button type="button" class="btn_modal control open">
+			<em>Popup</em>
+			
+		</button>
+	</article>
+
+	<article class="group">
+		<div class="modal">
+			<h2 class="title">Popup</h2>
+
+			<div class="control_box">
+				<div class="paging"> 현재 <span class="this">1</span>Page, All <span class="total">1</span>Page </div>
+				<button type="button" class="play" style="display:none;"><em class="ir">재생</em></button>
+				<button type="button" class="stop"><em class="ir">정지</em></button>
+			</div>
+
+			
+			
+			
+				<p class="blank">등록된 알림이 없습니다.</p>
+			
+			
+
+			<button type="button" class="btn_cont prev"><em class="ir">Previous</em></button>
+			<button type="button" class="btn_cont next"><em class="ir">Next</em></button>
+
+			<div class="close_box">
+				<span class="today">
+					<input type="checkbox" id="today" name="today" />
+					<label for="today" class="btn">오늘하루 열지않기</label>
+				</span>
+				<button type="button" class="btn close">Close</button>
+			</div>
+        </div>
+    </article>
+</section><!-- 모달팝업 E -->
+
+<script>
+
+
+	var close_check = false;
+
+	//모달판업
+	var $modal = $("#modal");
+	var $modal_slide = $modal.find(".list");
+	$modal_slide.on("init", function(event, slick) {
+		$modal.find(".paging").find(".this").text(slick.currentSlide + 1);
+		$modal.find(".paging").find(".total").text(slick.slideCount);
+	});
+	$modal_slide.on("beforeChange", function(event, slick, currentSlide, nextSlide) {
+		$modal.find(".this").text(nextSlide + 1);
+	});
+	$modal_slide.slick({
+		slidesToShow: 3,
+		slidesToScroll: 1,
+		draggable: true,
+		arrows: true,
+		fade: false,
+		dots: false,
+		infinite: true,
+		speed: 700,
+		autoplay: true,
+		autoplaySpeed: 3000,
+		mobileFirst: false,
+		prevArrow : $modal.find(".prev"),
+		nextArrow : $modal.find(".next"),
+		pauseOnDotsHover: true,
+		responsive: [
+			{
+				breakpoint: 1024,
+				settings: {
+					slidesToShow: 2,
+				}
+			},
+			{
+				breakpoint: 480,
+				settings: {
+					slidesToShow: 1,
+					centerMode: true,
+				}
+			}
+		],
+	});
+	$(".modalpopup a").focusin(function () {
+		$modal_slide.slick("slickPause");
+	});
+	$modal_slide_pause = $modal.find(".stop");
+	$modal_slide_play = $modal.find(".play");
+	$modal_slide_play.hide();
+	$modal_slide_pause.on("click", function() {
+		$modal_slide_pause.hide();
+		$modal_slide_play.show().focus();
+		$modal_slide
+			.slick("slickPause")
+			.slick("slickSetOption", true);
+	});
+	$modal_slide_play.on("click", function() {
+		$modal_slide_pause.show().focus();
+		$modal_slide_play.hide();
+		$modal_slide
+			.slick("slickPlay")
+			.slick("slickSetOption", true);
+	});
+
+    $(function(){
+    	// 로컬 스토리지에서 팝업 닫힌 시간 정보를 가져옴
+		let popupCloseTime = localStorage.getItem("modalPopupCloseTime_a1");
+		let mid = "a10104000000";
+		
+
+	  //  오늘하루열지않기
+	    $("#today").on("change",function(){
+			let name = "modalPopupCloseTime_a1";
+	    	if($(this).prop('checked')){
+				let now = new Date();
+				now.setDate(now.getDate() + 1); // 현재 날짜에서 하루를 더함
+				// 다음 팝업이 열리는 시간을 로컬 스토리지에 저장
+				localStorage.setItem(name, now);
+
+				$("#modal .img img").each(function(){
+					$(this).removeAttr("tabindex");
+				});
+				$("#modal .total").removeAttr("tabindex");
+				$("#modal .close").each(function(){
+					$(this).removeAttr("tabindex");
+				});
+	    	}else{
+	    		localStorage.removeItem(name);
+	    	}
+	    })
+	    $("#modal .close_box button.close").on("click",function(){
+	    	$("#modal").removeClass("active");
+	    });
+	    $("#modal .close_box button.close").keydown(function (e) {
+			if(!event.shiftKey && e.keyCode === 9){
+				$("#modal").removeClass("active");
+			}
+			else if(close_check && e.keyCode === 13){
+
+			}
+	    });
+	});
+</script>
+
+
+
+
+
+
+	
+	
+	
+	
+
+<div id="skip_nav">
+	<a href="#contents_body">Skip to content</a>
+	<a href="#head_menu">Skip to main menu</a>
+</div>
+
+<div id="hiddenLayer" style="display:none"></div>
+<div class="mw" id="mw_temp" style="display:none;"></div>
+
+<!-- Wrap S -->
+<div id="wrap">
+	
+
+
+	<!-- Header S -->
+	<header id="header">
+		
+
+<div class="top_area">
+	<div class="layout_fix_w">
+		<a href="/board.es?mid=a10501000000&bid=A101&act=view&list_no=1469" class="recent">Volume 66 &middot; Spring 2026</a>
+		<ul class="top_menu">
+			<li><a href="/menu.es?mid=a10503010100">SUBSCRIBE</a></li>
+		</ul>
+	</div>
+</div>
+
+		<div class="bottom_area layout_fix_w">
+			<h1 id="logo"><a href="/eng/"><span class="ir">ICH Courier</span></a></h1>
+			<nav id="gnb1">
+				
+
+<ul id="head_menu" class="topmenu">
+	<li class="depth1 lnb1 mnfirst">
+		<a href="/menu.es?mid=a10101000000">ICH Stories</a>
+		<div class="submenu">
+			
+
+			<ul class="depth2 sub01">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10101000000"><em>Cover Story</em></a></li>
+				<li class="sub02"><a href="/menu.es?mid=a10102000000"><em>Trends</em></a></li>
+				<li class="sub04 sublast"><a href="/menu.es?mid=a10104000000"><em>Movies &amp; Books</em></a></li>
+			</ul>
+			
+
+		</div>
+	</li>
+	<li class="depth1 lnb2">
+		<a href="/menu.es?mid=a10801000000">Safeguarding</a>
+		<div class="submenu">
+			
+
+			<ul class="depth2 sub08">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10801000000"><em>Safeguarding Activities</em></a></li>
+				<li class="sub04"><a href="/menu.es?mid=a10804000000"><em>Now</em></a></li>
+				<li class="sub02"><a href="/menu.es?mid=a10802000000"><em>Inventory&ndash;Making Efforts</em></a></li>
+				<li class="sub03 sublast"><a href="/menu.es?mid=a10803000000"><em>ICHCAP Inside</em></a></li>
+			</ul>
+			
+
+		</div>
+	</li>
+	<li class="depth1 lnb3">
+		<a href="/menu.es?mid=a10201000000">UNESCO</a>
+		<div class="submenu">
+			
+
+			<ul class="depth2 sub02">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10201000000"><em>UNESCO List</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10202000000"><em>Understanding ICH</em></a></li>
+			</ul>
+			
+
+		</div>
+	</li>
+	<li class="depth1 lnb4">
+		<a href="/menu.es?mid=a10301000000">People</a>
+		<div class="submenu">
+			
+
+			<ul class="depth2 sub03">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10301000000"><em>People</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10302000000"><em>Pioneers</em></a></li>
+			</ul>
+			
+
+		</div>
+	</li>
+	<li class="depth1 lnb5">
+		<a href="/menu.es?mid=a10501000000">Archive</a>
+		<div class="submenu">
+			
+
+			<ul class="depth2 sub05">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10501000000"><em>Archive</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10502000000"><em>Submissions</em></a></li>
+			</ul>
+			
+
+		</div>
+	</li>
+	<li class="depth1 lnb6 mnlast">
+		<a href="/menu.es?mid=a10400000000">Audio Articles</a>
+	</li>
+</ul>
+
+
+			</nav>
+
+			
+
+<div class="top_border mg_left">
+	<button type="button" class="btn_search_open" onclick="search_box_open();" title="Open Search"><em class="ir">Open Search</em></button>
+	
+<div id="menuSearchWrap" class="search_box">
+	<button type="button" class="btn_search_close" onclick="search_box_close();" title="Close"><em class="ir">Close</em></button>
+	<div class="center">
+		<div id="searchFormWrap">
+			<form id="searchForm2" name="searchForm3" action="/findeepSearch.es?mid=a10700000000" method="post">
+				<input type="hidden" name="limit" value="5" />
+				<input type="hidden" name="limit2" value="4" />
+				<label for="search2" class="ir">Search</label>
+				<div class="input_box">
+					<input type="text" placeholder="Search" class="search_keyword" id="search2" name="allKeyWord" value="" title="Search" onkeypress="if(event.keyCode == 13){findeepSearch3('menu');}">
+					<button type="button" name="button" onclick="findeepSearch2('menu'); return false;" class="btn_search"><em class="ir">Search</em></button>
+				</div>
+			<div>
+<input type="hidden" name="CSRFToken" value="7c447c80-697a-4bdc-9c13-4a9791a8d279" />
+</div></form>
+		</div>
+		<strong class="sub_tit">Recommended keywords</strong>
+		<div class="recommend">
+			
+
+	<a href="#" onclick="keyWordSearch('ASEAN'); return false;">ASEAN</a>
+
+	<a href="#" onclick="keyWordSearch('UNESCO'); return false;">UNESCO</a>
+
+
+		</div>
+	</div>
+</div>
+</div>
+<div class="top_border">
+	<button type="button" class="btn_lang_open" onclick="lang_box_open();" title="Select Language"><em class="ir">Select Language</em></button>
+	<div class="lang_box">
+		<a href="/kor/">KOR</a>
+		<a href="/eng/">ENG</a>
+	</div>
+</div>
+<div class="top_border">
+	<button type="button" class="gnb2_open"><em class="ir">전체메뉴 열기</em></button>
+</div>
+
+			<nav id="gnb2">
+				<div class="layout_fix">
+					<a href="#none" class="control open"><em class="ir">Open</em></a>
+					
+<div class="top_area">
+    <a href="/eng/" class="logo"><img src="/eng/img/logo.svg" alt="ICH Courier" /></a>
+    <p>A Global Magazine Documenting Living Cultural Heritage</p>
+    
+</div>
+
+
+
+<ul id="head_menu_all" class="topmenu_all">
+	<li class="lnb1 mnfirst">
+		<a href="/menu.es?mid=a10101000000">ICH Stories</a>
+		<div class="submenu">
+			<ul class="sub01">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10101000000"><em>Cover Story</em></a></li>
+				<li class="sub02"><a href="/menu.es?mid=a10102000000"><em>Trends</em></a></li>
+				<li class="sub04 sublast"><a href="/menu.es?mid=a10104000000"><em>Movies &amp; Books</em></a></li>
+			</ul>
+		</div>
+	</li>
+	<li class="lnb2">
+		<a href="/menu.es?mid=a10801000000">Safeguarding</a>
+		<div class="submenu">
+			<ul class="sub08">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10801000000"><em>Safeguarding Activities</em></a></li>
+				<li class="sub04"><a href="/menu.es?mid=a10804000000"><em>Now</em></a></li>
+				<li class="sub02"><a href="/menu.es?mid=a10802000000"><em>Inventory&ndash;Making Efforts</em></a></li>
+				<li class="sub03 sublast"><a href="/menu.es?mid=a10803000000"><em>ICHCAP Inside</em></a></li>
+			</ul>
+		</div>
+	</li>
+	<li class="lnb3">
+		<a href="/menu.es?mid=a10201000000">UNESCO</a>
+		<div class="submenu">
+			<ul class="sub02">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10201000000"><em>UNESCO List</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10202000000"><em>Understanding ICH</em></a></li>
+			</ul>
+		</div>
+	</li>
+	<li class="lnb4">
+		<a href="/menu.es?mid=a10301000000">People</a>
+		<div class="submenu">
+			<ul class="sub03">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10301000000"><em>People</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10302000000"><em>Pioneers</em></a></li>
+			</ul>
+		</div>
+	</li>
+	<li class="lnb5">
+		<a href="/menu.es?mid=a10501000000">Archive</a>
+		<div class="submenu">
+			<ul class="sub05">
+				<li class="sub01 subfirst"><a href="/menu.es?mid=a10501000000"><em>Archive</em></a></li>
+				<li class="sub02 sublast"><a href="/menu.es?mid=a10502000000"><em>Submissions</em></a></li>
+			</ul>
+		</div>
+	</li>
+	<li class="lnb6 mnlast">
+		<a href="/menu.es?mid=a10400000000">Audio Articles</a>
+	</li>
+</ul>
+
+
+					<a href="#none" class="control close"><em class="ir">Close</em></a>
+				</div>
+			</nav>
+		</div>
+	</header><!-- Header E -->
+
+
+
+
+
+
+
+
+	<!-- Sub_wrap S -->
+	<div id="sub_wrap">
+		
+		
+
+		<div class="layout_fix">
+
+			<!-- Contents S -->
+			<section id="contents">
+				<!-- Contents_util S -->
+				<div id="contents_util">
+					<div class="location">
+						<ul class="path">
+							<li><a href="/eng" class="go_home"><span class="ir">홈으로</span></a></li>
+							
+							
+								
+							<li><a href="/menu.es?mid=a10100000000">ICH Stories</a></li>
+								
+							<li><a href="/menu.es?mid=a10104000000" class="active">Movies &amp; Books</a></li>
+								
+							
+							
+						</ul>
+					</div>
+
+					<div class="util">
+						<span class="zoom">
+							<a href="#contents_body" onclick="zoomInOut('plus'); return false;" class="btn up"><em class="ir">글자 크게</em></a>
+							<a href="#contents_body" onclick="zoomInOut('minus'); return false;" class="btn down"><em class="ir">글자 작게</em></a>
+						</span>
+
+						
+
+						<a class="btn print" href="#contents_detail" onclick="printAreaAction(); return false;"><em class="ir">인쇄</em></a>
+					</div>
+				</div>
+
+				<nav class="contents_nav">
+					
+					
+					
+						<h1 id="contents_title">Movies & Books</h1>
+					
+					
+				</nav>
+				
+
+				<!-- Contents_body S -->
+				<div id="contents_body">
+					
+					
+
+
+<script type="text/javascript">
+//<![CDATA[
+	// 태그 검색
+	function fncTagSearch(tag){
+		var fm = document.vewForm;
+		fm.action = "/board.es?mid=a10104000000&bid=A102&act=list&keyField=TAG&keyWord="+tag;
+		fm.target = "_self";
+		fm.submit();
+	}
+
+	$(document).ready(function(){
+		var authorJson = $('#author_json').val();
+		if(authorJson){
+		    var authors = JSON.parse(authorJson);
+		    var html = "";
+		    var url = "/board.es?mid=a10104000000&bid=A102&act=author_view&author_seq=";
+		    $.each(authors, function(idx, author){
+		        html += '<li><a href=\"'+ url + author.authorId +'\"><strong>' + author.authorName + '</strong><span>' + (author.affiliation || '') + '<i class=\"ri-arrow-right-up-line\"></i></span></a></li>';
+		    });
+	        $('#author_ul').append(html);
+		}
+	});
+	function fncVolumeInfo() {
+		Cont_Modal_Open('1');
+		$.ajax({
+			type:'GET',
+			url:'/boardVolSummary.es',
+			data:{
+				mid : "a10104000000",
+				list_no : 103
+			},
+			success:function(result){
+				if(!result.trim() == ""){
+					$("#cont_modal_1 .story_summary").html(result);
+				}
+			},
+			error:function(data,status,err){
+			}
+		});
+	}
+//]]>
+</script>
+<script>
+	$(window).on('scroll', function(){
+		let scrollTop = $(window).scrollTop();
+		let docHeight = $(document).height();
+		let winHeight = $(window).height();
+		let triggerTop = $('.article_nav').offset().top;
+		let scrollPercent = (scrollTop / (docHeight - winHeight)) * 100;
+
+		$('.scroll').css('width', scrollPercent + '%');
+		if(scrollTop >= triggerTop){
+			$('.article_header').addClass('active');
+			$('.article_util').addClass('scroll_active');
+		} else {
+			$('.article_header').removeClass('active');
+			$('.article_util').removeClass('scroll_active');
+		}
+	});
+
+	$(document).on("click", ".ai_summary .tit", function () {
+		$(".ai_summary").toggleClass("open");
+	});
+
+	$(document).on("click", ".btn.all_open", function () {
+		$(".article_util .util_box, .btn.all_open").toggleClass("open");
+	});
+
+</script>
+
+
+
+<form id="vewForm" name="vewForm" action="/board.es?mid=a10104000000&amp;bid=A102" method="post">
+<input type="hidden" name="mid" value="a10104000000" />
+<input type="hidden" name="bid" value="A102" />
+<input type="hidden" name="list_no" value="645" />
+<input type="hidden" name="ref_no" value="0" />
+<input type="hidden" name="gubunInsUpt" value="" />
+<input type="hidden" name="filename" value="" />
+<input type="hidden" name="nPage" value="1" />
+<input type="hidden" name="keyField" value="" />
+<input type="hidden" name="keyWord" value="" />
+<input type="hidden" name="dept_code" value="" />
+<input type="hidden" name="cg_code" value="" />
+<input type="hidden" name="act" value="" />
+<input type="hidden" name="tag" value="" />
+<input type="hidden" name="tagArr" value="" />
+<input type="hidden" id="author_json" name="author_json" value="[{&quot;authorId&quot;:&quot;216&quot;,&quot;authorName&quot;:&quot;Duong Thi Anh&quot;,&quot;affiliation&quot;:&quot;Official, Department of Cultural Heritage, Ministry of Culture, Sports and Tourism, Vietnam&quot;}]" />
+<input type="hidden" name="srh07" value="" />
+<input type="hidden" name="srh_data01" value="" />
+<input type="hidden" name="srh_data04" value="" />
+<input type="hidden" name="srh_data04_region" value="" />
+<input type="hidden" name="srh_data07" value="" />
+<input type="hidden" name="search_type" value="" />
+<div>
+<input type="hidden" name="CSRFToken" value="7c447c80-697a-4bdc-9c13-4a9791a8d279" />
+</div></form>
+
+<article class="board_view article_view eng_view">
+	<div class="top_title bg_img" style="background-image:url(/upload/board/A102/thumb_head/2023_06_4-1.webp); background-position:center ;">
+		<div class="layout_fix_n">
+			<p class="cate">
+				<span>UNESCO List</span>
+			</p>
+			<h2 class="tit">Art of Pottery-making of  the Cham People and the Urgent Safeguarding List</h2>
+			<ul class="name" id="author_ul">
+			</ul>
+		</div>
+	</div>
+
+	<div class="article_header">
+		<div class="inner">
+			<p class="title">Art of Pottery-making of  the Cham People and the Urgent Safeguarding List</p>
+			<p class="date">Volume 55 · June 2023</p>
+		</div>
+		<div class="scrollbar">
+			<div class="scroll"></div>
+		</div>
+	</div>
+
+	<div class="article_nav">
+		<a href="#" class="go_list" onclick="goList(); return false;"><i class="ri-arrow-left-line"></i> List</a>
+		<p class="date">Volume 55 · June 2023</p>
+	</div>
+
+	<div class="article_util">
+
+		<div class="util_box">
+			<button type="button" class="btn share_open" title="Share"><em class="ir">Share</em></button>
+			
+			<button type="button" class="btn audio" onclick="openPlayer('A102','645')"><em class="ir">AI Listen</em></button>
+			
+			<a href="#contents_detail" class="btn print" onclick="printAreaAction(); return false;"><em class="ir">인쇄</em></a>
+			<button type="button" class="btn cont_modal_open" onclick="fncVolumeInfo();">Inside This Volume</button>
+		</div>
+		<button type="button" class="btn all_open"><i class="ri-more-fill"></i></button>
+		<article class="share_modal" id="shareWrap">
+			<form id="snsForm" name="snsForm" action="/api/sns.es" method="post">
+			<input type="hidden" name="title" value="Art of Pottery-making of  the Cham People and the Urgent Safeguarding List | Movies &amp; Books | ICH Stories : ICH Courier" />
+			<input type="hidden" name="mid" value="a10104000000" />
+			<input type="hidden" name="url" value="" />
+			<input type="submit" value="전송" style="display:none;height:0;width:0;" />
+			<div>
+<input type="hidden" name="CSRFToken" value="7c447c80-697a-4bdc-9c13-4a9791a8d279" />
+</div></form>
+			<div class="inner">
+				<div class="top">
+					<span class="title">Share</span>
+					<a href="#none" class="close" title="Close"><em class="ir">Close</em></a>
+				</div>
+
+				<div class="list_box">
+					<p class="info_tx">Share via your preferred channel!</p>
+					<ul id="share" class="list">
+						<li><a href="#share" class="btn facebook" title="Share on Facebook" onclick="snsApi('facebook'); return false;" rel="noopener noreferrer"><em class="ir">Facebook</em></a></li>
+						<li><a href="#share" class="btn twitter" title="Share on X" onclick="snsApi('twitter'); return false;" rel="noopener noreferrer"><em class="ir">Twitter</em></a></li>
+						
+						<li><a href="#share" onclick="copyURI(document.location.href); return false;" class="btn url" title="Copy URL"><em class="ir">Copy URL</em></a></li>
+					</ul>
+				</div>
+			</div>
+		</article>
+	</div>
+
+	<div class="article_contents">
+		
+
+		
+
+		<p></p>
+<p>The Chăm people are one of the fifty-four ethnic groups of Vietnam, with a population of 178,948 as at April 2019. They have a rich variety of cultural heritage elements such as sanctuaries, festivals, and craft villages, including Bàu Trúc village (Phước Dân townlet, Ninh Phước District, Ninh Thuận Province) and Bình Đức Village (Phan Hiệp commune, Bắc Bình District, Bình Thuận Province), which are known for the art of pottery-making. According to a 2018 inventory, Bàu Trúc Village has 731 Chăm households with 3,665 people; in Bình Đức Village there are 355 households with 1,507 people.¹</p><p>
+       Bàu Trúc Village is considered the center, having a temple dedicated to the the craft ancestor, the god Po Klong Can,² and being home to skilled bearers and potters. The Chăm people in Bàu Trúc believe that they are descendants of Po Klaong Can, a courtier of King Po Klaong Garai (1151–1205). It can be said that the craft is really a long-standing tradition that still exists in Southeast Asia.³<br/><br/></p>
+<figure class="img_figure" style="width: 100%; margin:0 auto;"><img alt="The wedging process by hand © Nguyễn Thị Thu Trang" src="/upload/uploads/2023/06/1-3.jpg" style="width: 100%; height: auto;"><figcaption class="img_caption">The wedging process by hand © Nguyễn Thị Thu Trang</figcaption></figure>
+<p><br/></p>
+<p>The products are entirely handmade by Chăm women. They are made with the skill, flexibility, and softness of the hands and bodies of the women, showing individual creativity based on the knowledge transmitted by the communities. The artisans create preforms with coils of clay (<em>anâk halan</em>), which move backward to revolve around the fixed product to create the shape, and do not use turntables. Bàu Trúc people coined the phrase “made by hand, rotated by butt.”⁴ The pottery is not glazed and is fired outdoors.<br/><br/></p>
+<figure class="img_figure" style="width: 40%; float: left;"><img alt="Making a Champa statue © Nguyễn Thị Thu Trang" src="/upload/uploads/2023/06/3-2-400x600.jpg" style="width: 100%; height: auto;"><figcaption class="img_caption">Making a Champa statue © Nguyễn Thị Thu Trang</figcaption></figure>
+<p>Raw materials (clay, sand, water, firewood, and straw) are sourced locally. The clay is collected along the banks of the Quao River in Bàu Trúc Village, and in Xuân Quang Village (3&nbsp;kilometers from Bình Đức). It is dried, pounded, and mixed with water. The potters then wedge it using their hands and feet (called <em>juak halan, jaik halan</em>), clean, and add an appropriate amount of sand. The clay is massaged and wedged into the coils and made into the desired product through the following steps: creating a preform (<em>padang paduk</em>); developing the body (<em>mathik gaok</em>); smoothing the seam (<em>kagoh gaok</em>); using a paddle (<em>agai paoh</em>) or palm to press the clay into the form; smoothing (<em>tanaik uak gaok</em>) using a scrap of wet cloth to smooth the body and form the rim; decorating with patterns (<em>ngap bingu hala</em>); repairing the preform (<em>kuah gaok</em>) with special tools; and then drying the product in the shade and outdoor firing.</p>
+<p>The tools for making pottery are simple and made from local materials; they include bamboo hoop scraper-polishers, bamboo hoop scrapers (<em>tanuh</em>) to thin the products and clamshells and wetted cloth for smoothing the pottery. The finished products are fired outdoors with firewood and straw at a temperature of about 800°C for around seven or eight hours. The products are mainly household utensils, items used in worship, and fine artworks including jars (<em>jek</em>), pots (<em>gok</em>), trays (c<em>ambak</em>), vases (<em>bilaok</em>), and rice jars (<em>khan brah</em>).</p>
+<figure class="img_figure" style="width: 25%; float: right;"><img alt="Pottery-making in Bàu Trúc Village © Nguyễn Thị Thu Trang" src="/upload/uploads/2023/06/5-200x427.jpg" style="width: 100%; height: auto;"><figcaption class="img_caption">Pottery-making in Bàu Trúc Village © Nguyễn Thị Thu Trang</figcaption></figure>
+<p><br/></p>
+<p>The skilled potters combine technical manipulations to create a complete product. They safeguard and practice ancient techniques from thousands of years ago, transmitted down the generations from mother to daughter.<br/>
+       In 2012, at the request of UNESCO, Vietnam developed a tentative list of ICH elements to be considered for nomination for inscription on the ICH Lists initiated by the 2003 Convention. The art of pottery-making of Chăm people was one such element, and was approved by the Prime Minister. The pottery-making crafts in Bình Thuận and Ninh Thuận provinces were inscribed on the National List by the Ministry of Culture, Sports and Tourism (MCST).<br/>
+       In 2018 the People’s Committee of Ninh Thuận Province sent a written document to MCST on putting together a nomination file on the art of pottery-making of the Chăm people to submit to UNESCO for inscription on the List of ICH in Need of Urgent Safeguarding. The Ministry issued a written agreement with the proposal of the People’s Committee of Ninh Thuận province. Based on that, Ninh Thuận Province invited Bình Thuận province to participate in building files together.⁵ The Departments of Culture, Sports, and Tourism (DCST) of Ninh Thuận and Bình Thuận provinces coordinated to develop the file through the following main activities: implementing surveys, studies and community-based inventory of the element; organizing national and international conferences; developing the form ICH-01 and annexes; closely coordinating between bearers, communities, the Department of Cultural Heritage (DCH), and the two provincial DCSTs; sending the file to the DCH to examine and amend before submitting to the National Council of Cultural Heritage; completing the final file; submission by MCST in March 2019 of a written notice to the Prime Minister for permission to send the nomination file to UNESCO.In 2021 the file was amended and updated by the form ICH-01-2022 at the request of the Secretariat. In 2022, “Art of pottery-making of the Chăm people” was officially inscribed on the UNESCO Urgent Safeguarding List, making it the fifteenth element from Vietnam to be inscribed on the ICH Lists.<br/>
+       The inscription of the element will help to raise awareness and provoke action by the government, local authorities, and communities in safeguarding and promoting the values of the element in Vietnam; encourage bearers, practitioners, groups, communities, and organizations to practice, safeguard, and promote the values of the element, in accordance with the objectives of the Law on Cultural Heritage and the 2003 Convention.<br/><br/></p>
+<p><strong>NOTES</strong><br/>
+       1. Sakaya, “Sự đồng dạng giữa gốm Chăm Bàu Trúc (Ninh Thuận)—gốm Chăm Bình Đức (Bình Thuận) và gốm Kranggọ (Lâm Đồng)” [Similarities between Chăm pottery in Bàu Trúc (Ninh Thuận)—Bình Đức (Bình Thuận) and Krangọ pottery (Lâm Đồng)], Proceedings of the International Conference on Preserving and Promoting the Values of Chăm people’s Art of Traditional Pottery Making, Ninh Thuận province 8 and 9 December 2018 (Hanoi: MCST, 2018).<br/>
+       2. Văn Món, “Đặc trưng cơ bản của gốm Chăm Bàu Trúc—Ninh Thuận” [Basic characteristics of Chăm pottery in Bàu Trúc—Ninh Thuận], Proceedings of the International Conference on Preserving and Promoting the Values of Chăm people’s Art of Traditional Pottery Making, Ninh Thuận province 8 and 9 December 2018 (Hanoi: MCST, 2018).<br/>
+       3. Trịnh Sinh, “Từ gốm Sa Huỳnh đến gốm Chăm” [From Sa Huỳnh pottery to Chăm people’s pottery], Proceedings of the International Conference on Preserving and Promoting the Values of Chăm people’s Art of Traditional Pottery Making, Ninh Thuận province 8 and 9 December 2018 (Hanoi: MCST, 2018).<br/>
+       4. Phạm Quốc Quân, “Gốm Bàu Trúc trong dòng chảy truyền thống gốm Champa” [Bàu Trúc pottery in the tradition of Chăm pottery], Proceedings of the International Conference on Preserving and Promoting the Values of Chăm people’s Art of Traditional Pottery Making, Ninh Thuận province 8 and 9 December 2018 (Hanoi: MCST, 2018).<br/>
+       5. “Pottery-making of Chăm people in Bình Thuận province,” nomination file (Bình Thuận DCH, 2012); “Art of traditional pottery-making of Chăm people in Bàu Trúc village, Ninh Thuận province,” nomination file (Ninh Thuận DCH, 2017).</p>
+<p></p>
+		
+		
+	</div>
+
+	<div class="ir"></div>
+
+	
+	
+	
+
+	
+	
+</article>
+
+
+
+
+
+
+
+
+
+
+
+<div class="btn_box center mt40">
+	
+
+
+	
+
+	
+
+
+
+	<button type="button" class="btn navy" onclick="goList(); return false;">List</button>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="this_volume_btn">
+	<button type="button" class="cont_modal_open" onclick="fncVolumeInfo();"><i class="ri-add-large-line"></i><em>Inside This Volume</em></button>
+</div>
+
+<div class="cont_modal cont_modal_1">
+	<div class="inner" id="cont_modal_1">
+		<button type="button" class="btn_close"><em class="ir">닫기</em></button>
+		<div class="inner_scroll">
+			<div class="story_summary">
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+			</div><!-- Contents_body E -->
+
+			
+			
+		</section><!-- Contents E -->
+
+	</div><!-- Layout_fix E -->
+</div><!-- Sub_wrap E -->
+
+	<!-- Footer S -->
+	<footer id="footer" class="footer">
+		
+		
+	
+		
+		
+<div class="lay_top">
+	<div class="layout_fix_w">
+		<div class="lay_left">
+			<a href="/eng/" class="logo"><img src="/kor/img/f_logo.svg" alt="ICH Courier 로고" /></a>
+			<div class="address">
+				<p class="addr">95 Seohak-Ro, Wansan-Gu, Republic of Korea 55101</p>
+				<span class="tel">TEL. <a href="tel:+82632309702"><strong>+82-63-230-9702</strong></a></span>
+				<span class="fax">FAX. <strong>+82-63-230-9700</strong></span>
+			</div>
+		</div>
+
+		<div class="lay_right">
+			<ul class="menu">
+				
+
+
+	
+		<li>
+			<a href="https://www.unesco-ichcap.org/eng/" target="_blank" title="ICHCAP 새창열림" rel="noopener noreferrer" >ICHCAP</a>
+		</li>
+		
+	
+
+
+
+			</ul>
+		</div>
+	</div>
+</div>
+
+<div class="lay_bottom">
+	<div class="layout_fix_w">
+		<p class="copyright">© Copyright ICHCAP, all right reserved.</p>
+	</div>
+</div>
+
+<div class="bottom_fix">
+	
+		
+		
+		
+			<a href="#" class="trans" onclick="Translations('/board.es?act=view&b_list=12&bid=A102&list_no=645&mid=a10104000000','a10104000000','1272','a2'); return false;"><i class="ri-loop-left-line"></i>KR</a>
+		
+	
+	<a href="javascript:void(0);" class="go_top" title="TOP"><i class="ri-arrow-up-line"></i>TOP</a>
+</div>
+	</footer><!-- Footer E -->
+</div><!-- Wrap E -->
+
+
+
+
+<script src="/template/template.js"></script>
+
+
+<script src="/eng/js/layout.js"></script>
+
+
+
+	<script src="/eng/js/sub.js"></script>
+
+	
+
+	
+	<script>
+		try { initNavigation('010400'); } catch (e) { console.log(""); }	// 메인메뉴 활성화
+		try { initLeftMenuLI('0104', '010400'); } catch (e) { console.log(""); }	// 서브메뉴 활성화
+		try { init3DepthMenu('010400'); } catch (e) { console.log(""); }
+		try { init4DepthMenu('01040000'); } catch (e) { console.log(""); }
+		try { init5DepthMenu('0104000000'); } catch (e) { console.log(""); }
+		try { init1DepthComboMenu('01'); } catch (e) { console.log(""); }
+		try { init2DepthComboMenu('0104'); } catch (e) { console.log(""); }
+		try { init3DepthComboMenu('010400'); } catch (e) { console.log(""); }
+		try { init4DepthComboMenu('01040000'); } catch (e) { console.log(""); }
+		try { init5DepthComboMenu('0104000000'); } catch (e) { console.log(""); }
+		try { init1DepthComboMenu2('01'); } catch (e) { console.log(""); }
+		try { init2DepthComboMenu2('0104'); } catch (e) { console.log(""); }
+		try { init3DepthComboMenu2('010400'); } catch (e) { console.log(""); }
+		$.ajax({ url:'/logInsert.es?mid=a10104000000' });		// 로그기록
+	</script>
+	
+	
+
+
+</body>
+</html>

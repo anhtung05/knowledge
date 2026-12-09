@@ -1,0 +1,207 @@
+Nguồn: unesco-my-son
+Ngày đối chiếu: 2026-12-09 (Asia/Saigon)
+Phương pháp: web_reader_text; lưu nguyên đầu ra công cụ đọc/tìm kiếm, không phải HTML gốc hoặc toàn văn đầy đủ.
+Giới hạn: thời điểm máy chủ và HTTP status không do công cụ cung cấp; kết quả tìm kiếm có thể chứa các trang liên quan ngoài nguồn chính.
+
+My Son Sanctuary - UNESCO World Heritage Centre (https://whc.unesco.org/en/list/949)
+citeturn21view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://whc.unesco.org/en/list/949","lineno":null}); Total lines: 199
+L0: 【0†iframe†www.googletagmanager.com】Your browser does not support JavaScript.
+L1: 
+L2: # My Son Sanctuary
+L3: ###### My Son Sanctuary
+L4: 
+L5: Between the 4th and 13th centuries a unique culture which owed its spiritual origins to Indian Hinduism developed on the coast of contemporary Viet Nam. This is graphically illustrated by the remains of a series of impressive tower-temples located in a dramatic site that was the religious and political capital of the Champa Kingdom for most of its existence.
+L6: 
+L7: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L8: ###### Sanctuaire de Mi-sön
+L9: 
+L10: Du IV^{e} au XIII^{e} siècle, la côte du Viet Nam contemporain accueillait une culture unique, associée par ses racines spirituelles à l'hindouisme indien. Cette relation est illustrée par les vestiges d'une série d'impressionnantes tours-sanctuaires, au cœur d'un site remarquable qui fut pendant quasiment toute son existence la capitale religieuse et politique du royaume de Champâ.
+L11: 
+L12: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L13: ###### ضريح مي- سون
+L14: 
+L15: احتضن ساحل فييتنام الحديثة من القرن الرابع الى القرن الثالث عشر ثقافة فريدة ترتبط جذورها الروحية بالهندوسية الهندية. وتبرز هذه العلاقة في آثار سلسلة من الأبراج الهرمية المدهشة في قلب موقع ملفت شكّل طيلة فترة وجوده تقريباً عاصمة دينية وسياسية لمملكة تشامبا.
+L16: 
+L17: source: UNESCO/CPE
+L18: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L19: ###### 圣子修道院
+L20: 
+L21: 公元4世纪到13世纪，一种独特的文化在现在的越南边境地区得到了发展，这种文化的宗教起源是印度教。由占婆王国作为宗教和政治首府时所保存的一系列庙宇和殿堂生动地说明了这一切。
+L22: 
+L23: source: UNESCO/CPE
+L24: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L25: ###### Святилище Мишон
+L26: 
+L27: В период между IV и XIII вв. в этом приморском районе Вьетнама сложилась уникальная цивилизация, духовные основы которой были тесно связаны с индуизмом. Доказательством этому служат остатки впечатляющих башнеподобных храмов, расположенных в живописном месте, где некогда существовала религиозная и культурная столица государства Чампа.
+L28: 
+L29: source: UNESCO/CPE
+L30: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L31: ###### Santuario de My Son
+L32: 
+L33: En el litoral del actual Viet Nam floreció, entre los siglos IV y XIII, una civilización única en su género, cuyas raíces espirituales estaban estrechamente vinculadas al hinduismo. Vestigio de esa civilización es el conjunto de imponentes torres-santuarios erigidas en el sitio espectacular donde estuvo emplazada la ciudad que fue capital política y religiosa del Reino de Champa durante la casi totalidad de ese periodo.
+L34: source: UNESCO/CPE
+L35: Description is available under license 【1†CC-BY-SA IGO 3.0】
+L36: ###### ミーソン聖域
+L37: 
+L38: ベトナム中部、チャンパ王国初期の首都にあたるトラキエウの西方約15kmにある、ヒンドゥー教シヴァ神信仰の聖地。4世紀末に創建のリンガ寺院にはじまり、13世紀までに建てられた寺堂の遺構・遺跡は大小67カ所に及ぶ。最も注目されるのは遺構Aの中心にある煉瓦積みの祠堂で、装飾文様も高度に洗礼され、比較的保存もよく、インドなどからの影響を受けたチャンパ美術の頂点を示している。
+L39: 
+L40: source: 【2†NFUAJ†www.unesco.or.jp】
+L41: ###### My Son-heiligdom
+L42: Het My Son heiligdom dateert uit de 4e tot 13e eeuw voor Christus. In die periode ontwikkelde zich bij de kust van het hedendaagse Vietnam een unieke cultuur, die zijn spirituele oorsprong vond in het Indisch hindoeïsme. Dit blijkt duidelijk uit de overblijfselen van een reeks indrukwekkende toren-tempels, gelegen in een stad die voor het grootste deel van haar bestaan de religieuze en politieke hoofdstad was van het koninkrijk van Champa.
+L43: Onder invloed van het Indiaas hindoeïsme werden veel tempels gebouwd om Hindoegoden te eren. Hoewel Mahayana-boeddhisten de Cham-cultuur binnendrong, bleef het hindoeïsme de gevestigde staatsgodsdienst.
+L44: Source: 【3†unesco.nl†unesco.nl】
+L45: 
+L46: 【4†add】
+L47: ## Outstanding Universal Value
+L48: 
+L49: Brief synthesis
+L50: 
+L51: During the 4th to 13th centuries there was a unique culture on the coast of contemporary Vietnam, owing its spiritual origins to the Hinduism of India. This is graphically illustrated by the remains of a series of impressive tower temples in a dramatic site that was the religious and political capital of the Champa Kingdom for most of its existence.
+L52: My Son Sanctuary dates from the 4th to the 13th centuries CE. The property is located in the mountainous border Duy Xuyen District of Quang Nam Province, in central Viet Nam. It is situated within an elevated geological basin surrounded by a ring of mountains, which provides the watershed for the sacred Thu Bon river.
+L53: The source of the Thu Bon river is here and it flows past the monuments, out of the basin, and through the historic heartland of the Champa Kingdom, draining into the South China Sea at its mouth near the ancient port city of Hoi An. The location gives the sites its strategic significance as it is also easily defensible.
+L54: The tower temples were constructed over ten centuries of continuous development in what was the heart of the ancestral homeland of the ruling Dua Clan which unified the Cham clans and established the kingdom of Champapura (Sanskrit for City of the Cham people) in 192 CE. During the 4th to 13th centuries CE this unique culture, on the coast of contemporary Viet Nam, owed its spiritual origins to the Hinduism of the Indian sub-continent.
+L55: Under this influence many temples were built to the Hindu divinities such as Krishna and Vishnu, but above all Shiva. Although Mahayan Buddhist penetrated the Cham culture, probably from the 4thcentury CE, and became strongly established in the north of the kingdom, Shivite Hinduism remained the established state religion.
+L56: The monuments of the My Son sanctuary are the most important constructions of the My Son civilization. The tower temples have a variety of architectural designs symbolizing the greatness and purity of Mount Meru, the mythical sacred mountain home of Hindu gods at the center of the universe, now symbolically reproduced on Earth in the mountainous homeland of the Cham people. They are constructed in fired brick with stone pillars and decorated with sandstone bas-reliefs depicting scenes from Hindu mythology.
+L57: Their technological sophistication is evidence of Cham engineering skills while the elaborate iconography and symbolism of the tower-temples give insight into the content and evolution of Cham religious and political thought.
+L58: The My Son Sanctuary is a remarkable architectural ensemble that developed over a period of ten centuries. It presents a vivid picture of spiritual and political life in an important phase of the history of South-East Asia.
+L59: 
+L60: The monuments are unique and without equal in Southeast Asia.
+L61: Criterion (ii): The My Son Sanctuary is an exceptional example of cultural interchange, with an indigenous society adapting to external cultural influences, notably the Hindu art and architecture of the Indian sub-continent.
+L62: 
+L63: Criterion (iii): The Champa Kingdom was an important phenomenon in the political and cultural history of South – East Asia, vividly illustrated by the ruins of My Son.
+L64: 
+L65: Integrity
+L66: The Hindu tower temples of the My Son Sanctuary are located within a well-protected property with clearly defined boundaries. Eight groups of 71 standing monuments exist as well as extensive buried archaeology representing the complete historic sequence of construction of tower temples at the site, covering the entire period of the existence of the Champa Kingdom.
+L67: Conservation of the My Son monuments began in the early part of the 20^{th} century CE soon after their discovery in modern times by French archaeologists. During World War II, the First Indo-China War and, especially, during the Second Indo-China War, many tower temples were damaged. However, conservation work has been carried out and the remaining tower temples have been maintained and are well-preserved.
+L68: The site is at risk from severe climatic conditions such as flooding and high humidity, though stream widening and clearance of surrounding vegetation have minimized these impacts. There remains an enduring issue of the possible presence of unidentified, unexploded ordnance within the boundaries of the property’s buffer zone, which has affected the archaeological research of newly-discovered areas, restoration of eight monumental areas, as well as site presentation for visitors.
+L69: 
+L70: Authenticity
+L71: Our understanding of the authenticity of the My Son Sanctuary is underpinned by the work of Henry Parmentier in the early 20th century. Historically, investigation by archaeologists, historians, and other scholars in the 19th and early 20th century has recorded the significance of the site through its monuments, which are masterpieces of brick construction of the period, both in terms of the technology of their construction and because of their intricate carved-brick decorations.
+L72: The location and the sacred nature of the site ensured that the monuments have remained intact within their original natural setting, although many have suffered some damage over the years. Conservation interventions under French and Polish expert guidance have been relatively minor and do not affect the overall level of authenticity of the site. The authenticity of My Son in terms of design, materials, workmanship, and setting continues to support it Outstanding Universal Value.
+L73: Protection and management requirements
+L74: 
+L75: The property was recognized as a National Site in 1979 by the Culture Ministry and as a Special National site in 2009 by the national government. All local and national authorities must act according to the provisions of the Cultural Heritage Law (2001 amended 2009).
+L76: Overall responsibility for the protection of the property rests with the Ministry of Culture, Sports and Tourism, operating through its Department of Preservation and Museology. This responsibility is devolved to the Quang Nam Provincial Department of Culture, Sport and Tourism which collaborates closely with the People’s Committee of Duy Xuyen District, which has established My Son Management Board of Relics and Tourism.
+L77: Account is taken of the special needs of the historic heritage in the Nation Plan for the Development of Tourism and in the General Plan for the Socio – Economic Development of Duy Xuyen District.
+L78: A strategy for the revision of the Conservation Master plan of My Son is being developed as part of the current UNESCO Asia- Pacific World Heritage site project for My Son, and should be integrated within an up to date Management Plan for the site.
+L79: 
+L80: After the unification of Viet Nam in 1975, conservation work began again in earnest and now the conservation of the property is of a high standard with both national and international teams working on site.
+L81: Although the Vietnamese authorities demined unexploded ordnance at four main monuments since 1975, this is progressing slowly and much de-mining work remains to be carried out.
+L82: 
+L83: To further the safeguarding of the property, the Prime-Minister of Viet Nam promulgated Decision 1915/ QĐ-TTg, which gave formal approval and provided budgetary support for the property’s Master Plan (2008 to 2020) for the conservation and tourism promotion of the property.
+L84: The management of the forested areas surrounding the site needs to be improved to allow better environmental protection of the property. Detailed monitoring of these areas for the effects of extreme climatic conditions should continue to be addressed, and should be included in the future long-term management of the property.
+L85: With significantly increased numbers of tourists visiting the site, managing its carrying–capacity will be increasingly important and should also be addressed as part of a Management Plan as is required for the site.
+L86: 
+L87: It is essential to continue with the de-mining work to ensure the safety of people and to allow appropriate access and understanding of the monuments in their setting.
+L88: ## Links
+L89: 
+L90:   * 【5†Facebook page†www.facebook.com】
+L91:   * 【6†Official website page†disanvanhoamyson.vn】
+L92:   * 【7†Our Place World Heritage (in English only)†www.ourplaceworldheritage.com】
+L93: 
+L94: Activities 1
+L95: 
+L96: 【8†World Heritage and Museums】
+L97: 
+L98: News 2
+L99: 
+L100: 【9†My Son, Viet Nam: Director-General Celebrates Restoration of World Heritage Champa Kingdom Monuments】
+L101: 
+L102: 23 June 2013
+L103: 
+L104: 【10†World Heritage Committee Inscribes 48 New Sites on Heritage List】
+L105: 
+L106: 2 December 1999
+L107: 
+L108: Events 1
+L109: 【11†National Museum of Cambodia and UNESCO inaugurate “Our Common Heritage: Exploring World Heritage Sites of Cambodia, Laos and Viet Nam”】
+L110: 
+L111: 19 Feb 2013 - 30 Jun 2013
+L112: ##### Media
+L113: 
+L114: 【12†play_arrow My Son Sanctuary (UNESCO/NHK)】
+L115: 
+L116: 【12†play_arrow NHK World Heritage 100 Series】
+L117: 
+L118: 【13†Image】
+L119: 
+L120: 【14†Viet Nam】
+L121: 
+L122: Date of Inscription: 1999
+L123: 
+L124: Criteria: 【15†(ii)(iii)】
+L125: 
+L126: Property : 142 ha
+L127: 
+L128: Buffer zone: 920 ha
+L129: 
+L130: Dossier: 949
+L131: 
+L132: Duy Phu Commune, Duy Xuyen District, Quang Nam Province
+L133: 
+L134: N15 46 25.835 E108 6 33.008
+L135: 
+L136: Web Browser not supported for ESRI ArcGIS API version 4.10. WebGL must be enable, 【16†see documentation†developers.arcgis.com】
+L137: 
+L138: [Input]
+L139: 
+L140: Disclaimer
+L141: The Nomination files produced by the States Parties are published by the World Heritage Centre at its website and/or in working documents in order to ensure transparency, access to information and to facilitate the preparations of comparative analysis by other nominating States Parties.
+L142: The sole responsibility for the content of each Nomination file lies with the State Party concerned. The publication of the Nomination file, including the maps and names, does not imply the expression of any opinion whatsoever of the World Heritage Committee or of the Secretariat of UNESCO concerning the history or legal status of any country, territory, city or area or of its boundaries.
+L143: The georeferenced polygons for this property will be made available once the GIS data will be received by UNESCO. To experience the potential of GIS data, please visit the 【17†UNESCO Sites Navigator】.
+L144: ##### State of Conservation (SOC)
+L145: 
+L146: by year
+L147: 
+L148: 【18†2002】
+L149: 
+L150: 【19†Image: logo】
+L151: 
+L152: 【20†Committee sessions】 【21†Statutory Documents】 【22†Committee decisions】 【23†48^{th} session (2026)】 【24†47^{th} session (2025)】
+L153: 
+L154: 【25†General Assembly】 【26†26^{th} GA (2027)】 【27†25^{th} GA (2025)】
+L155: 【28†About World Heritage】 【29†The Convention】 【30†Convention Text】 【31†Policy Compendium】 【32†Declaration of principles】 【33†Operational Guidelines】 【34†The Emblem】 【35†The States Parties】 【36†The Advisory Bodies】 【37†The Centre】 【38†Employment & Internships】 【39†Who's Who】
+L156: 
+L157: 【40†The List】 【40†World Heritage List】 【41†World Heritage in Danger】 【42†New Inscriptions】 【15†Criteria for Selection】 【43†Tentative Lists】 【44†World Heritage List Nominations】
+L158: 【45†Reporting & Monitoring】 【46†State of Conservation (SOC)】 【47†Periodic Reporting】 【48†Questionnaires 2018-2024】 【49†Questionnaires 2008-2015】 【50†Reactive Monitoring】 【51†Africa】 【52†Arab States】 【53†Asia & Pacific】 【54†Latin America and the Caribbean】 【55†Europe and North America】
+L159: 
+L160: 【56†Partnerships】 【57†Become a Partner】 【58†What Partners Do】 【59†Our Partners】
+L161: 
+L162: 【60†Activities】 【60†All our activities】 【61†Volunteer】
+L163: 【62†Publications】 【63†World Heritage Review】 【64†Series】 【65†Resource Manuals】 【66†World Heritage wall map】 【62†More publications ...】
+L164: 
+L165: 【67†Funding】 【68†World Heritage Fund】 【69†International Assistance】
+L166: 
+L167: 【70†More】 【71†Contacts】 【72†Site Map】 【73†Become a member】 【74†Donate Now!】
+L168: 【75†UNESCO†www.unesco.org】 【76†UNESCO Latest News†www.unesco.org】 【77†Take Action†www.unesco.org】 【78†Ideas & Data†www.unesco.org】 【79†Our Impact†www.unesco.org】 【80†Our expertise†www.unesco.org】 【81†Core Data Portal†core.unesco.org】 【82†Subscribe to our newsletters†eepurl.com】
+L169: 
+L170: 【83†Terms of use†www.unesco.org】 【83†Terms of Use†www.unesco.org】 【84†UNESCO Name & Logo†www.unesco.org】 【85†UNESCO FAQ†www.unesco.org】 【86†Report fraud, abuse, misconduct†www.unesco.org】 【87†Scam alert†www.unesco.org】
+L171: 【88†Policies†www.unesco.org】
+L172: 【89†Protection of human rights (Procedure 104)†www.unesco.org】 【90†Access to Information†www.unesco.org】 【91†Website Privacy Notice†www.unesco.org】 【92†Events Privacy Notice†www.unesco.org】 【93†Data Protection and Privacy†www.unesco.org】 【94†Environmental and Social Policies†www.unesco.org】
+L173: 
+L174: Follow us
+L175: 
+L176: 【95†Facebook†www.facebook.com】 【96†Instagram†instagram.com】 【97†Twitter†twitter.com】 【98†Youtube†www.youtube.com】 【99†Linkedin†www.linkedin.com】 【100†Syndication RSS】
+L177: 【101†© UNESCO World Heritage Centre 1992-2026】
+L178: 
+L179: 【102†Image†www.unesco.org】
+L180: ##### You don't have your Password or Username
+L181: 
+L182: Please enter your email. You will receive a message with the process to get your password.
+L183: 
+L184: [Input: Your email address]
+L185: 
+L186: [Button: Search ]
+L187: 
+L188: ##### Login
+L189: 
+L190: Please enter your username [Input: Username]
+L191: 
+L192: [Input] remember my profile
+L193: 
+L194: 【103†Forgot your username or password?】 【104†Become a member】
+L195: 
+L196: [Button: Next  ]
+L197: 
+L198: [Input] [Input] [Input]
+
