@@ -1,0 +1,32 @@
+{
+  "checked_local_date": "2026-12-12",
+  "status": "pass",
+  "counts": {
+    "new_food_records": 9,
+    "new_curated_documents": 11,
+    "new_food_story_documents": 9,
+    "new_dialogue_cases": 27,
+    "total_dialogue_cases": 57,
+    "fictional_narrators": 4,
+    "total_curated_documents": 50,
+    "total_tour_documents": 27,
+    "total_sources": 63,
+    "local_links_checked": 353
+  },
+  "errors": [],
+  "checks": [
+    "Source hashes and file paths",
+    "Numeric citations and complete source sections",
+    "Curated headings and tour-only YAML",
+    "57 JSON/Markdown dialogue texts and identifiers",
+    "9 food records, exact mark text, count units, unknown fields and story/narrator links",
+    "Dataset hashes and narrator provenance"
+  ],
+  "limits": [
+    "User table transcription not independently verified from label images.",
+    "New descriptive records are not confirmed distinct physical objects.",
+    "No current display, exact date, dimensions, inventory or runtime mapping.",
+    "Research context does not independently confirm individual objects.",
+    "No commit, push, merge or deployment."
+  ]
+}

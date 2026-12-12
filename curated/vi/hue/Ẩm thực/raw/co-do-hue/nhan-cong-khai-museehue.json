@@ -1,0 +1,21 @@
+{
+  "kind": "editorial_extraction_of_public_label_dictionary",
+  "source_id": "museehue-trang-chu",
+  "source_html_sha256": "a323e248ebfa557a42479122918425e19f4baf856a0c452d9c895f40bf28181d",
+  "retrieved_local_date": "2026-12-12",
+  "json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+  "next_build_id": "vBZxLSCMG44uIZiAS9grM",
+  "labels": {
+    "ngai-hoang-de": "Emperor Duy Tan's Throne",
+    "qua-cau-cuu-long": "Nine Dragon Sphere",
+    "to": "King's Bowl",
+    "thu-but-tu-huan-luc": "Emperor Tự Đức's Notebook Records Empress Dowager's Teachings",
+    "chau-canh-vang-la-ngoc": "Golden Branches and Jade Leaves",
+    "canh-vang-la-ngoc": "Cành vàng lá ngọc",
+    "bo-xam-huong": "The Tablets of Fortune",
+    "doi-hia": "Emperor Khải Định's Boots"
+  },
+  "not_object_inventory": true,
+  "not_asset_binding": true,
+  "limits": "Mixed project translations exist in same dictionary. Presence is not proof of active scene or physical object identity."
+}

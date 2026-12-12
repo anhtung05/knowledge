@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "kind": "editorial_reconciliation_of_user_supplied_artifact_list",
+  "heritage_slug": "bao-tang-co-vat-cung-dinh-hue",
+  "last_reviewed": "2026-12-12",
+  "reference_file": null,
+  "reference_file_available": false,
+  "records": [
+    {
+      "record_id": "HUE10-01",
+      "display_name": "Ngai Hoàng đế",
+      "editorial_slug": "ngai-hoang-de",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md",
+      "user_supplied_candidate_keys": [
+        "ngai-hoang-de"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "ngai-hoang-de": "Emperor Duy Tan's Throne"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "identity_conflict",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Khải Định theo bài 2024; Duy Tân theo nhãn web hiện có",
+      "reported_materials": "Gỗ sơn son thếp vàng",
+      "display_history_note": "Long An theo bài 2024",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        60
+      ],
+      "narrator_name": "Người đọc hồ sơ",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/ngai-hoang-de.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-ho-so",
+      "dialogue_case_keys": [
+        "hue10-01-q1",
+        "hue10-01-q2",
+        "hue10-01-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-02",
+      "display_name": "Quả cầu Cửu Long",
+      "editorial_slug": "qua-cau-cuu-long",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md",
+      "user_supplied_candidate_keys": [
+        "qua-cau-cuu-long"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "qua-cau-cuu-long": "Nine Dragon Sphere"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "key_observed_binding_unverified",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Thời Nguyễn; liên hệ lễ Tứ tuần Khải Định theo bài 2024",
+      "reported_materials": "Gỗ chạm lộng, sơn thếp",
+      "display_history_note": "Long An theo bài 2024",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "phapluat-cuu-long-2005",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        61,
+        60
+      ],
+      "narrator_name": "Người đọc hoa văn",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/qua-cau-cuu-long.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue10-02-q1",
+        "hue10-02-q2",
+        "hue10-02-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-03",
+      "display_name": "Kiệu vua",
+      "editorial_slug": "kieu-vua",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md",
+      "user_supplied_candidate_keys": [],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {},
+      "label_source_id": null,
+      "label_json_pointer": null,
+      "match_status": "reference_key_unknown",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Gắn Bảo Đại theo bài 2024",
+      "reported_materials": "Gỗ sơn son thếp vàng",
+      "display_history_note": "Chưa khóa nơi trưng bày hiện tại",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat"
+      ],
+      "source_citations": [
+        19,
+        47
+      ],
+      "narrator_name": "Người đọc đồ vật",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/kieu-vua.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue10-03-q1",
+        "hue10-03-q2",
+        "hue10-03-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-04",
+      "display_name": "Cơi thờ bằng bạc",
+      "editorial_slug": "coi-tho-bang-bac",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md",
+      "user_supplied_candidate_keys": [],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {},
+      "label_source_id": null,
+      "label_json_pointer": null,
+      "match_status": "reference_key_unknown",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Thời Khải Định theo bài 2024",
+      "reported_materials": "Bạc theo nhãn nguồn; chưa phân tích hợp kim",
+      "display_history_note": "Chưa khóa nơi trưng bày hiện tại",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "gac-bao-vat-hoang-cung"
+      ],
+      "source_citations": [
+        19,
+        47,
+        49
+      ],
+      "narrator_name": "Người đọc đồ vật",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/coi-tho-bang-bac.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue10-04-q1",
+        "hue10-04-q2",
+        "hue10-04-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-05",
+      "display_name": "Tô sứ ký kiểu",
+      "editorial_slug": "to-su-ky-kieu",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md",
+      "user_supplied_candidate_keys": [
+        "to"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "to": "King's Bowl"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "image_match_required",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Thời Minh Mạng theo bài 2024",
+      "reported_materials": "Sứ men trắng vẽ lam",
+      "display_history_note": "Chưa khóa nơi trưng bày hiện tại",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "bao-tang-rong-su-ky-kieu",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        58,
+        60
+      ],
+      "narrator_name": "Người đọc hoa văn",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/to-su-ky-kieu.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue10-05-q1",
+        "hue10-05-q2",
+        "hue10-05-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-06",
+      "display_name": "Thủ bút Từ huấn lục",
+      "editorial_slug": "thu-but-tu-huan-luc",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md",
+      "user_supplied_candidate_keys": [
+        "thu-but-tu-huan-luc"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "thu-but-tu-huan-luc": "Emperor Tự Đức's Notebook Records Empress Dowager's Teachings"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "key_observed_binding_unverified",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Gắn vua Tự Đức; không lấy khoảng nội dung làm tuổi mọi trang",
+      "reported_materials": "Thủ bút theo bài; chưa khảo sát giấy/mực",
+      "display_history_note": "Chưa khóa nơi trưng bày hiện tại",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "thu-vien-tu-huan-luc",
+        "htv-tu-huan-luc",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        56,
+        57,
+        60
+      ],
+      "narrator_name": "Người đọc chữ",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/thu-but-tu-huan-luc.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-chu",
+      "dialogue_case_keys": [
+        "hue10-06-q1",
+        "hue10-06-q2",
+        "hue10-06-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-07",
+      "display_name": "Bức phù điêu thời Minh Mạng",
+      "editorial_slug": "phu-dieu-thoi-minh-mang",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md",
+      "user_supplied_candidate_keys": [],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {},
+      "label_source_id": null,
+      "label_json_pointer": null,
+      "match_status": "reference_key_unknown",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "1829 theo Cục Di sản văn hóa",
+      "reported_materials": "Đá, khung gỗ và đế gỗ theo nguồn",
+      "display_history_note": "Bảo tàng Cổ vật Cung đình Huế theo nguồn 2025",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "dsvh-bao-vat-dot-13",
+        "vnexpress-phu-dieu-2025"
+      ],
+      "source_citations": [
+        19,
+        47,
+        50,
+        51
+      ],
+      "narrator_name": "Người đọc chữ",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/phu-dieu-thoi-minh-mang.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-chu",
+      "dialogue_case_keys": [
+        "hue10-07-q1",
+        "hue10-07-q2",
+        "hue10-07-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-08",
+      "display_name": "Chậu cành vàng lá ngọc",
+      "editorial_slug": "chau-canh-vang-la-ngoc",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md",
+      "user_supplied_candidate_keys": [
+        "chau-canh-vang-la-ngoc",
+        "canh-vang-la-ngoc"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "chau-canh-vang-la-ngoc": "Golden Branches and Jade Leaves",
+        "canh-vang-la-ngoc": "Cành vàng lá ngọc"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "candidate_alias_relation_unresolved",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Dạng lựu thời Đồng Khánh theo bài 2024",
+      "reported_materials": "Cốt gỗ thếp, đá/ngọc, chậu pháp lam theo từng nguồn",
+      "display_history_note": "Chưa khóa nơi trưng bày hiện tại",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "gac-bao-vat-hoang-cung",
+        "bao-tang-su-that-canh-vang",
+        "bao-tang-bao-vat-luu-lac",
+        "khamphahue-phap-lam",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        49,
+        53,
+        54,
+        55,
+        60
+      ],
+      "narrator_name": "Người đọc hoa văn",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/chau-canh-vang-la-ngoc.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue10-08-q1",
+        "hue10-08-q2",
+        "hue10-08-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-09",
+      "display_name": "Bộ xăm hường",
+      "editorial_slug": "bo-xam-huong",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md",
+      "user_supplied_candidate_keys": [
+        "bo-xam-huong"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "bo-xam-huong": "The Tablets of Fortune"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "key_observed_binding_unverified",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Gắn Tự Đức theo bài; chưa nối mọi bản ghi bằng mã",
+      "reported_materials": "Ngà theo nguồn, hộp gỗ cẩn xà cừ theo bài 2005",
+      "display_history_note": "Có lịch sử Hòa Khiêm; không tự coi đang ở Hòa Khiêm",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "tuoitre-hon-tet-2005",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        59,
+        60
+      ],
+      "narrator_name": "Người đọc đồ vật",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/bo-xam-huong.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue10-09-q1",
+        "hue10-09-q2",
+        "hue10-09-q3"
+      ]
+    },
+    {
+      "record_id": "HUE10-10",
+      "display_name": "Đôi hia",
+      "editorial_slug": "doi-hia",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md",
+      "user_supplied_candidate_keys": [
+        "doi-hia"
+      ],
+      "reference_key": null,
+      "reference_file": null,
+      "reference_file_status": "not_supplied_or_located_in_repository",
+      "observed_public_labels": {
+        "doi-hia": "Emperor Khải Định's Boots"
+      },
+      "label_source_id": "museehue-trang-chu",
+      "label_json_pointer": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "match_status": "image_match_required",
+      "inventory_id": null,
+      "physical_object_identity_verified": false,
+      "reported_period": "Nhãn web gắn Khải Định, cần đối chiếu đúng đôi",
+      "reported_materials": "Dệt/thêu theo nguồn; chưa giám định từng vật liệu",
+      "display_history_note": "Kiến Trung theo bài 2024",
+      "current_display": null,
+      "current_display_verified_at": null,
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "tuoitre-muoi-co-vat",
+        "bao-tang-hai-chau-got-ngoc",
+        "museehue-trang-chu"
+      ],
+      "source_citations": [
+        19,
+        47,
+        52,
+        60
+      ],
+      "narrator_name": "Người đọc đồ vật",
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/doi-hia.md",
+      "scene_id": null,
+      "requires_scene_mapping": true,
+      "not_official_inventory_id": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue10-10-q1",
+        "hue10-10-q2",
+        "hue10-10-q3"
+      ]
+    }
+  ],
+  "limits": [
+    "Observed label keys do not prove active asset mapping or physical-object identity.",
+    "Three artifact keys remain unknown; two botanical keys are not merged.",
+    "Throne labels conflict between 2024 reporting and current public translations.",
+    "No field survey, current display confirmation, private reference file or original inventory."
+  ]
+}

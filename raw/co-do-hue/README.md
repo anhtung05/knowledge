@@ -1,11 +1,11 @@
 # Nguồn thô — Cố đô Huế
 
-Thu thập và đối chiếu ngày **07/12/2026**. Bổ sung [hồ sơ Quần thể di tích Cố đô Huế](../../curated/vi/hue/dia-diem/co-do-hue/tong-quan.md) theo cách chia chủ đề của bộ Lăng Tự Đức và cách lưu nguồn của bộ An Định/Hòa Khiêm: lịch sử, kiến trúc, cổ vật, bảo tồn, người phát biểu và tư vấn. Không chép lại các hồ sơ từng địa điểm đã có; không chỉnh `tour-context/`.
+Thu thập và đối chiếu ngày **07/12/2026**. Bổ sung [hồ sơ Quần thể di tích Cố đô Huế](../../curated/vi/hue/dia-diem/co-do-hue/tong-quan.md) theo cách chia chủ đề của bộ Lăng Tự Đức và cách lưu nguồn của bộ An Định/Hòa Khiêm: lịch sử, kiến trúc, cổ vật, bảo tồn, người phát biểu và tư vấn. Đợt cũ không chỉnh tour-context; đợt 12/12/2026 bổ sung riêng bản thảo mười cổ vật. Không chép lại các hồ sơ từng địa điểm đã có.
 
 ## Thành phần và cách tra cứu
 
-- **45 nguồn:** **36 HTML tải nguyên phản hồi, 4 PDF (78, 8, 7 và 7 trang), 5 bản trích văn bản**. Ngoài ra giữ năm phản hồi gzip tương ứng với HTML đã giải nén và ba ảnh tham chiếu gắn bài; chúng không tính thành nguồn bài độc lập.
-- **27 bài curated**, trong đó 19 bài cổ vật; bảng 34 mục nhận định/tác giả của 22 người; 15 câu hỏi tư vấn chung, sáu câu riêng về bảo tàng và tư vấn theo từng chuyên đề mới, cùng gợi ý tham quan theo sở thích. Lời tư vấn biên soạn được phân biệt với lời chuyên gia do báo dẫn và nội dung do tác giả nghiên cứu viết; người quản lý và bên hiến tặng không tự được coi là chuyên gia giám định.
+- **63 nguồn:** **51 HTML tải nguyên phản hồi, 4 PDF (78, 8, 7 và 7 trang), 7 bản văn bản có ghi phương pháp và 1 bản chép do người dùng cung cấp**. Ngoài ra giữ năm phản hồi gzip tương ứng với HTML đã giải nén và ba ảnh tham chiếu gắn bài; chúng không tính thành nguồn bài độc lập.
+- **50 bài curated**, trong đó 42 bài cổ vật; bảng 34 mục nhận định/tác giả của 22 người; 15 câu hỏi tư vấn chung, sáu câu riêng về bảo tàng và tư vấn theo từng chuyên đề mới, cùng gợi ý tham quan theo sở thích. Lời tư vấn biên soạn được phân biệt với lời chuyên gia do báo dẫn và nội dung do tác giả nghiên cứu viết; người quản lý và bên hiến tặng không tự được coi là chuyên gia giám định.
 - [sources.json](sources.json): URL, tiêu đề, tác giả/cơ quan, ngày xuất bản và độ chính xác, ngày tải, thời điểm tải UTC nếu có, loại bản lưu, trạng thái HTTP nếu trực tiếp tải, kích thước, SHA-256 và giới hạn. `curated_documents` ánh xạ số dẫn của từng bài sang ID nguồn.
 - Đường dẫn nguồn trong manifest tính từ thư mục này; đường dẫn curated tính từ gốc repository. `null`/`unknown` là chưa xác minh, không suy từ ngày giao diện hoặc chuỗi số trong URL. Ngày sự kiện và năm quyết định được tách khỏi ngày đăng web.
 
@@ -19,7 +19,7 @@ Thu thập và đối chiếu ngày **07/12/2026**. Bổ sung [hồ sơ Quần t
 
 ## Danh mục nguồn
 
-Số trong cột đầu là số dẫn dùng thống nhất trong 27 bài; ID ổn định và URL gốc nằm trong manifest.
+Số trong cột đầu là số dẫn dùng thống nhất trong 50 bài; ID ổn định và URL gốc nằm trong manifest.
 
 | Số và bản lưu | Tác giả/cơ quan; ngày đăng nếu xác minh | Nội dung và giới hạn chính |
 | --- | --- | --- |
@@ -96,3 +96,17 @@ Phần bổ sung tập trung tại [hồ sơ bảo tàng](../../curated/vi/hue/d
 7. Đăng trong mục Nghiên cứu trên tên miền bảo tàng không tự chứng minh bài là kiểm kê gốc hoặc mọi chi tiết đều đúng. Tên mũ bình thiên, niên đại một ấn gắn Chính Mông, phép đếm thơ và mô hình bộ trà đã được ghi riêng chỗ chưa thống nhất; bản nguồn giữ nguyên, không âm thầm sửa.
 
 Toàn bộ thay đổi hiện là **tệp làm việc cục bộ, chưa commit, push, upload, ingestion hoặc publish**. Thêm tệp không tự đưa tri thức vào chatbot.
+
+
+## Đợt 12/12/2026 — mười cổ vật và người kể chuyện
+
+Bổ sung 16 nguồn số 46–61 và 12 bài curated, nối với nguồn 19 và các nghiên cứu có sẵn. Xem [nguồn và đối chiếu](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/muoi-co-vat-nguon-va-doi-chieu.md>), [bảng10 hiện vật](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/doi-chieu-10-co-vat.json>), [nhãn công khai](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nhan-cong-khai-museehue.json>), [20 phát biểu](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/so-phat-bieu-10-co-vat.json>), [bản thảo tour](<../../curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md>). Có 4 vai kể hư cấu,10 lời dẫn và 30 tình huống; ba khóa chưa xác định, hai khóa cây chưa gộp, nhãn ngai còn xung đột. [Kiểm tra](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/verification-10-co-vat.json>).
+
+## Đối chiếu hash và xuống dòng ngày 12/12/2026
+
+Tám bản nguồn cũ trong working tree có xuống dòng CRLF, trong khi hash đã ghi khớp chính xác khi quy về LF. Không sửa file nguồn: manifest giữ hash/dung lượng LF cũ ở `archival_lf_record`, đồng thời ghi `bytes`/`sha256` cho đúng bytes working tree hiện tại và giải thích trong `byte_representation_note`. Không phải thay đổi nội dung văn bản hoặc tải lại nguồn.
+
+
+## Bổ sung bảng đồ dùng ẩm thực
+
+Nguồn 62 giữ bản chép chín hàng do người dùng cung cấp; nguồn 63 là nghiên cứu bối cảnh yến tiệc, không xác nhận từng vật. Thêm 11 bài curated,9 lời dẫn và 27 đối thoại, đưa registry lên 4 vai/57 tình huống. Tất cả file mới ở thư mục Ẩm thực. [Nguồn và đối chiếu](<../../curated/vi/hue/Ẩm thực/raw/co-do-hue/am-thuc-nguon-va-doi-chieu.md>).

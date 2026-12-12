@@ -1,0 +1,21 @@
+{
+  "kind": "editorial_derivation_record",
+  "fictional": true,
+  "real_person_interviews": false,
+  "museum_endorsement": false,
+  "registry": {
+    "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.json",
+    "fictional": true,
+    "narrators": 4,
+    "dialogue_cases": 57,
+    "status": "draft",
+    "bytes": 47951,
+    "sha256": "93f30b6fb0b803090820949492dac5724f76654924d3ef10e3b07a7e7d7956ba"
+  },
+  "artifact_dataset": "curated/vi/hue/Ẩm thực/raw/co-do-hue/doi-chieu-10-co-vat.json",
+  "claim_index": "curated/vi/hue/Ẩm thực/raw/co-do-hue/so-phat-bieu-10-co-vat.json",
+  "source_manifest": "../../../../../../raw/co-do-hue/sources.json",
+  "last_reviewed": "2026-12-12",
+  "additional_food_dataset": "curated/vi/hue/Ẩm thực/raw/co-do-hue/am-thuc-9-hien-vat.json",
+  "additional_food_label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung"
+}

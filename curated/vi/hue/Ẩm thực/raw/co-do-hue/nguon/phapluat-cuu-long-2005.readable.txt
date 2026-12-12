@@ -1,0 +1,192 @@
+Archive method: readable web tool result; original HTTP attempt returned 404. Not original HTML. Retrieved 2026-12-12.
+Đề nghị công nhận nhóm hiện vật triều Nguyễn là bảo vật quốc gia | Báo Pháp Luật Việt Nam (https://baophapluat.vn/de-nghi-cong-nhan-nhom-hien-vat-trieu-nguyen-la-bao-vat-quoc-gia-post69015.html)
+citeturn108view0 [wordlim: 200] Crawled: 2 months ago; Content type: text/html; Source: open({"ref_id":"https://baophapluat.vn/de-nghi-cong-nhan-nhom-hien-vat-trieu-nguyen-la-bao-vat-quoc-gia-post69015.html","lineno":157}); Total lines: 188
+L0: Hotline: 0869 359 588 Email: baodientuphapluat@gmail.com
+L1: 
+L2: baodientuphapluat@gmail.com
+L3: 
+L4: [Input: Tìm kiếm]
+L5:   * 【0†Trang chủ】
+L6:   * 【1†Thời sự】
+L7:   * 【2†Tư pháp】
+L8:     * 【3†Hoạt động ngành Tư pháp】
+L9:     * 【4†Thể chế trong Kỷ nguyên mới】
+L10:     * 【5†Hoạt động Bộ trưởng】
+L11:   * 【6†Media】
+L12:     * 【7†Hot news】
+L13:     * 【8†Tư pháp】
+L14:     * 【9†Infographic - eMagazine】
+L15:     * 【10†Ống kính pháp luật】
+L16:     * 【11†Toạ đàm】
+L17:     * 【12†Văn hóa - Giải trí】
+L18:     * 【13†Xã hội】
+L19:     * 【14†Doanh nghiệp - Doanh nhân】
+L20:     * 【15†Bất động sản】
+L21:   * 【16†Quốc tế】
+L22:   * 【17†Podcasts】
+L23:     * 【18†Giải đáp Pháp luật】
+L24:     * 【19†Bản tin Pháp luật】
+L25:     * 【20†Gương sáng Pháp luật】
+L26:     * 【21†Hôn nhân gia đình】
+L27:     * 【22†Lãng mạn Pháp luật】
+L28:     * 【23†Sống vui sống khỏe】
+L29:   * 【24†Pháp luật】
+L30:   * 【25†Xã hội】
+L31:     * 【26†Khoa học - Công nghệ】
+L32:     * 【27†Giáo dục】
+L33:     * 【28†Y tế】
+L34:     * 【29†Chương trình nông thôn mới】
+L35:     * 【30†Giao thông】
+L36:     * 【31†Môi trường】
+L37:   * 【32†Văn hóa】
+L38:     * 【33†Giải trí】
+L39:     * 【34†Thể thao】
+L40:     * 【35†Sống an vui】
+L41:     * 【36†Giới thiệu sách】
+L42:     * 【37†Sáng tác】
+L43:     * 【38†Du lịch】
+L44:     * 【39†Bản sắc Việt】
+L45:   * 【40†Kinh tế】
+L46:     * 【41†Đầu tư công】
+L47:     * 【42†Tài chính】
+L48:     * 【43†Chứng khoán】
+L49:     * 【44†Ngân hàng】
+L50:     * 【45†Kinh tế số】
+L51:     * 【46†Doanh nghiệp - Doanh nhân】
+L52:     * 【47†Sử dụng năng lượng tiết kiệm và hiệu quả】
+L53:   * 【48†Bất động sản】
+L54:     * 【49†Nhà đẹp】
+L55:     * 【50†Không gian xanh】
+L56:     * 【51†Tin đất lành】
+L57:     * 【52†Chính sách】
+L58:     * 【53†Doanh nghiệp】
+L59:     * 【54†Thị trường】
+L60:     * 【55†Sàn giao dịch】
+L61:     * 【56†Phong thủy】
+L62:   * 【57†Bạn đọc】
+L63:     * 【58†Cử tri】
+L64:     * 【59†Đường dây nóng】
+L65:     * 【60†Góc nhìn】
+L66:     * 【61†Tư vấn pháp luật】
+L67:     * 【62†Giải quyết đơn thư】
+L68:   * 【63†Tin địa phương】
+L69: 【0†Trang chủ Đề nghị công nhận nhóm hiện vật triều Nguyễn là bảo vật quốc gia】
+L70: 
+L71: 【1†Thời sự】
+L72: 
+L73: 【64†Trong nước】 【65†Quốc phòng an ninh】
+L74: 
+L75: 【2†Tư pháp】
+L76: 
+L77: 【3†Hoạt động ngành Tư pháp】 【4†Thể chế trong Kỷ nguyên mới】 【5†Hoạt động Bộ trưởng】
+L78: 
+L79: 【6†Media】
+L80: 
+L81: 【7†Hot news】 【8†Tư pháp】 【9†Infographic - eMagazine】 【10†Ống kính pháp luật】 【11†Toạ đàm】 【12†Văn hóa - Giải trí】 【13†Xã hội】 【14†Doanh nghiệp - Doanh nhân】 【15†Bất động sản】
+L82: 
+L83: 【16†Quốc tế】
+L84: 
+L85: 【66†Cuộc sống đó đây】 【67†Thời sự quốc tế】
+L86: 
+L87: 【17†Podcasts】
+L88: 【18†Giải đáp Pháp luật】 【19†Bản tin Pháp luật】 【20†Gương sáng Pháp luật】 【21†Hôn nhân gia đình】 【22†Lãng mạn Pháp luật】 【23†Sống vui sống khỏe】
+L89: 
+L90: 【24†Pháp luật】
+L91: 
+L92: 【68†Tin nóng】 【69†Pháp đình】 【70†Hồ sơ vụ án】 【71†Điều tra】
+L93: 
+L94: 【25†Xã hội】
+L95: 
+L96: 【26†Khoa học - Công nghệ】 【27†Giáo dục】 【28†Y tế】 【29†Chương trình nông thôn mới】 【30†Giao thông】 【31†Môi trường】
+L97: 
+L98: 【32†Văn hóa】
+L99: 
+L100: 【33†Giải trí】 【34†Thể thao】 【35†Sống an vui】 【36†Giới thiệu sách】 【37†Sáng tác】 【38†Du lịch】 【39†Bản sắc Việt】
+L101: 
+L102: 【40†Kinh tế】
+L103: 【41†Đầu tư công】 【42†Tài chính】 【43†Chứng khoán】 【44†Ngân hàng】 【45†Kinh tế số】 【46†Doanh nghiệp - Doanh nhân】 【47†Sử dụng năng lượng tiết kiệm và hiệu quả】
+L104: 
+L105: 【48†Bất động sản】
+L106: 
+L107: 【49†Nhà đẹp】 【50†Không gian xanh】 【51†Tin đất lành】 【52†Chính sách】 【53†Doanh nghiệp】 【54†Thị trường】 【55†Sàn giao dịch】 【56†Phong thủy】
+L108: 
+L109: 【57†Bạn đọc】
+L110: 
+L111: 【58†Cử tri】 【59†Đường dây nóng】 【60†Góc nhìn】 【61†Tư vấn pháp luật】 【62†Giải quyết đơn thư】
+L112: 
+L113: 【63†Tin địa phương】
+L114: 
+L115: 【1†Thời sự】
+L116: 
+L117: 【64†Trong nước】 【65†Quốc phòng an ninh】
+L118: 
+L119: 【2†Tư pháp】
+L120: 【3†Hoạt động ngành Tư pháp】 【4†Thể chế trong Kỷ nguyên mới】 【5†Hoạt động Bộ trưởng】
+L121: 
+L122: 【6†Media】
+L123: 
+L124: 【15†Bất động sản】 【72†Chuyên đề】 【14†Doanh nghiệp - Doanh nhân】 【7†Hot news】 【10†Ống kính pháp luật】 【11†Toạ đàm】 【8†Tư pháp】 【12†Văn hóa - Giải trí】 【13†Xã hội】
+L125: 
+L126: 【16†Quốc tế】
+L127: 
+L128: 【17†Podcasts】
+L129: 
+L130: 【18†Giải đáp Pháp luật】 【22†Lãng mạn Pháp luật】 【23†Sống vui sống khỏe】 【21†Hôn nhân gia đình】 【20†Gương sáng Pháp luật】 【19†Bản tin Pháp luật】
+L131: 
+L132: 【24†Pháp luật】
+L133: 
+L134: 【68†Tin nóng】 【70†Hồ sơ vụ án】 【69†Pháp đình】 【71†Điều tra】
+L135: 【25†Xã hội】
+L136: 
+L137: 【26†Khoa học - Công nghệ】
+L138: 
+L139: 【32†Văn hóa】
+L140: 
+L141: 【39†Bản sắc Việt】 【38†Du lịch】 【33†Giải trí】 【36†Giới thiệu sách】 【37†Sáng tác】 【35†Sống an vui】 【34†Thể thao】
+L142: 
+L143: 【40†Kinh tế】
+L144: 
+L145: 【43†Chứng khoán】 【44†Ngân hàng】 【45†Kinh tế số】 【73†Tự hào hàng Việt Nam】 【46†Doanh nghiệp - Doanh nhân】 【42†Tài chính】
+L146: 
+L147: 【48†Bất động sản】
+L148: 
+L149: 【53†Doanh nghiệp】 【54†Thị trường】 【51†Tin đất lành】 【56†Phong thủy】 【49†Nhà đẹp】 【52†Chính sách】 【55†Sàn giao dịch】 【50†Không gian xanh】
+L150: 
+L151: 【74†Tiêu dùng & Dư luận】
+L152: 【75†Tiêu dùng thông minh】 【76†Trên mặt trận phòng chống hàng giả】 【77†Tự hào hàng Việt Nam, Tinh hoa hàng Việt Nam】 【78†Cảnh báo】 【79†Thị trường 360】 【80†Xe】
+L153: 
+L154: 【57†Bạn đọc】
+L155: 
+L156: 【58†Cử tri】 【61†Tư vấn pháp luật】 【59†Đường dây nóng】 【81†Bảo hiểm xã hội】 【60†Góc nhìn】 【62†Giải quyết đơn thư】
+L157: # Đề nghị công nhận nhóm hiện vật triều Nguyễn là bảo vật quốc gia
+L158: ## Trung tâm Bảo tồn di tích Cố đô Huế đang lập hồ sơ đề nghị Bộ Văn hóa Thông tin công nhận một số hiện vật quý thời Nguyễn, đang được lưu giữ tại Bảo tàng Mỹ thuật cung đình Huế, là bảo vật quốc gia.
+L159: 
+L160: Thứ Tư 23/02/2005 15:00 (GMT+7)
+L161: Đặc biệt được chú ý là nhóm hiện vật gỗ gồm chiếc ngai vàng đặt tại điện Thái Hòa từng gắn bó với nhiều đời vua nhà Nguyễn, vật chứng tiêu biểu cho chế độ quân chủ cuối cùng của VN, và quả cầu 'Cửu long tranh châu', quả cầu bằng gỗ chạm hình 6 con rồng tranh nhau một viên trân châu lớn, được làm từ đầu thế kỷ 20. Bên cạnh đó là nhóm cổ vật bằng đá, tiêu biểu là tấm bia 'Thánh Đức thần công' tại lăng Tự Đức.
+L162: Tấm bia nặng 20 tấn, cao 4m, rộng 2m, có khắc toàn bộ bài 'Khiêm cung ký' dài 4.935 chữ của vua Tự Đức. Nhóm hiện vật đồ đồng gồm có Cửu đỉnh, Cửu vị thần công, 10 chiếc vạc bằng đồng và chuông chùa Thiên Mụ.Cửu đỉnh hiện ở trong sân Thế tổ miếu được đúc từ thời Minh Mạng 1835, mỗi chiếc nặng 2 tấn, cao xấp xỉ 2,5m, toàn bộ có 153 hình ảnh chạm nổi trên đó. Cửu đỉnh được mệnh danh là bộ Đại Nam nhất thống chí bằng đồng của VN.
+L163: Cửu vị thần công là 9 khẩu đại bác lớn trước Ngọ Môn, được đúc năm 1804, mỗi khẩu dài 5,1m, nặng xấp xỉ 10 tấn. Các vạc đồng hiện đang được trưng bày ở Bảo tàng Mỹ thuật cung đình Huế. Chuông chùa Thiên Mụ, được đúc từ thời Chúa Nguyễn Phúc Chu (năm 1.710) để cúng cho ngôi Quốc tự, nặng hơn 2.000kg, hiện đặt tại chùa Thiên Mụ.
+L164: Bảo tàng Mỹ thuật cung đình Huế, thuộc Trung tâm bảo tồn di tích cố đô Huế, hiện lưu giữ 8.388 hiện vật và nhóm hiện vật thuộc nhiều thể loại như đồ sứ, đồng, vải, đồ gỗ, ngà-sừng, đồ thủy tinh, đồ giấy, pháp lam. Ngoài ra, Bảo tàng còn có hồ sơ của 2.413 hiện vật đang trưng bày và bảo quản tại 12 cơ sở di tích khác nhau của quần thể di tích cố đô Huế.(Tuổi trẻ)
+L165: 
+L166: Báo điện tử Pháp luật Việt Nam
+L167: 
+L168: Giấy phép xuất bản số 180/GP-BTTTT ngày 5/7/2024
+L169: 
+L170: Cơ quan chủ quản: Bộ Tư pháp
+L171: Tổng biên tập: Tiến sĩ Vũ Hoài Nam
+L172: 
+L173: Phó Tổng biên tập: Hà Ánh Bình, Trần Ngọc Hà, Vũ Hồng Thúy
+L174: 
+L175: Trưởng Ban Thư ký Tòa soạn: Nguyễn Đức Trường (0904.86.8118)
+L176: 
+L177: Tòa soạn: Số 42/29 Nguyễn Chí Thanh, phường Giảng Võ, TP Hà Nội
+L178: 
+L179: Số 142 Trần Phú, phường Hà Đông, TP Hà Nội
+L180: 
+L181: E-mail: baodientuphapluat@gmail.com
+L182: 
+L183: Hotline: 0869 359 588
+L184: 
+L185: Thông tin - Quảng cáo: 0969 191 612
+L186: 
+L187: © All rights reserved - Bản quyền thuộc về Báo Pháp luật Việt Nam
+

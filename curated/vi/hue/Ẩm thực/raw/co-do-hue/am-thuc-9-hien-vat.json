@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "kind": "editorial_records_from_user_label_transcription",
+  "last_reviewed": "2026-12-12",
+  "source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+  "records": [
+    {
+      "record_id": "HUE-FOOD-01",
+      "name": "Tô sứ ký kiểu thời Minh Mạng",
+      "editorial_slug": "to-minh-mang-nien-tao",
+      "label_text_verbatim": "Men trắng vẽ lam; hình hai rồng chầu mặt trời; hiệu đề Minh Mạng niên tạo và chữ Nhật.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 1,
+      "reported_period": "Minh Mạng",
+      "reported_material": "sứ men trắng vẽ lam",
+      "reported_motifs": [
+        "hai rồng chầu mặt trời"
+      ],
+      "reported_marks": [
+        {
+          "kind": "text",
+          "text_as_supplied": "Minh Mạng niên tạo",
+          "position_as_supplied": null,
+          "visually_verified": false
+        },
+        {
+          "kind": "character",
+          "text_as_supplied": "Nhật",
+          "position_as_supplied": null,
+          "visually_verified": false
+        }
+      ],
+      "reported_function": null,
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-chu",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-minh-mang-nien-tao.md",
+      "context_source_ids": [
+        "bao-tang-do-tra-2016",
+        "bao-tang-rong-su-ky-kieu"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-chu",
+      "dialogue_case_keys": [
+        "hue-food-01-q1",
+        "hue-food-01-q2",
+        "hue-food-01-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-minh-mang-nien-tao.md"
+    },
+    {
+      "record_id": "HUE-FOOD-02",
+      "name": "Tô sứ thời Thiệu Trị",
+      "editorial_slug": "to-thieu-tri-nien-che",
+      "label_text_verbatim": "Men trắng vẽ lam, hai rồng tranh châu; hiệu đề Thiệu Trị niên chế.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 2,
+      "reported_period": "Thiệu Trị",
+      "reported_material": "sứ men trắng vẽ lam",
+      "reported_motifs": [
+        "hai rồng tranh châu"
+      ],
+      "reported_marks": [
+        {
+          "kind": "text",
+          "text_as_supplied": "Thiệu Trị niên chế",
+          "position_as_supplied": null,
+          "visually_verified": false
+        }
+      ],
+      "reported_function": null,
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-chu",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-thieu-tri-nien-che.md",
+      "context_source_ids": [
+        "bao-tang-rong-su-ky-kieu"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-chu",
+      "dialogue_case_keys": [
+        "hue-food-02-q1",
+        "hue-food-02-q2",
+        "hue-food-02-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-thieu-tri-nien-che.md"
+    },
+    {
+      "record_id": "HUE-FOOD-03",
+      "name": "Tô sứ thời Tự Đức — long hí thủy",
+      "editorial_slug": "to-tu-duc-long-hi-thuy",
+      "label_text_verbatim": "Dùng trong yến tiệc; men trắng vẽ lam; đáy có chữ Nhật.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 3,
+      "reported_period": "Tự Đức",
+      "reported_material": "sứ men trắng vẽ lam",
+      "reported_motifs": [
+        "long hí thủy"
+      ],
+      "reported_marks": [
+        {
+          "kind": "character",
+          "text_as_supplied": "Nhật",
+          "position_as_supplied": "đáy",
+          "visually_verified": false
+        }
+      ],
+      "reported_function": "Dùng trong yến tiệc",
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-hoa-van",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-hi-thuy.md",
+      "context_source_ids": [
+        "bao-tang-do-tra-2016",
+        "bao-tang-rong-su-ky-kieu",
+        "bao-tang-yen-tiec-2019"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue-food-03-q1",
+        "hue-food-03-q2",
+        "hue-food-03-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-tu-duc-long-hi-thuy.md"
+    },
+    {
+      "record_id": "HUE-FOOD-04",
+      "name": "Tô sứ thời Tự Đức — long phụng",
+      "editorial_slug": "to-tu-duc-long-phung",
+      "label_text_verbatim": "Trang trí rồng, phượng chầu mặt nguyệt, mây và sóng nước.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 4,
+      "reported_period": "Tự Đức",
+      "reported_material": null,
+      "reported_motifs": [
+        "rồng",
+        "phượng",
+        "mặt nguyệt",
+        "mây",
+        "sóng nước"
+      ],
+      "reported_marks": [],
+      "reported_function": null,
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-hoa-van",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-phung.md",
+      "context_source_ids": [
+        "bao-tang-rong-su-ky-kieu"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue-food-04-q1",
+        "hue-food-04-q2",
+        "hue-food-04-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-tu-duc-long-phung.md"
+    },
+    {
+      "record_id": "HUE-FOOD-05",
+      "name": "Bộ khay dĩa hình tròn",
+      "editorial_slug": "bo-khay-dia-tron-chin-dia",
+      "label_text_verbatim": "Gồm 9 đĩa sứ ghép hình hoa, đặt trong hộp gỗ sơn son thếp vàng; dùng bày bánh mứt.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 5,
+      "reported_period": null,
+      "reported_material": "đĩa sứ; hộp gỗ sơn son thếp vàng",
+      "reported_motifs": [
+        "hình hoa"
+      ],
+      "reported_marks": [],
+      "reported_function": "Bày bánh mứt",
+      "component_count_reported": 9,
+      "component_count_unit": "đĩa sứ",
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-do-vat",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-khay-dia-tron-chin-dia.md",
+      "context_source_ids": [
+        "gac-bao-vat-hoang-cung",
+        "khamphahue-phap-lam"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue-food-05-q1",
+        "hue-food-05-q2",
+        "hue-food-05-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bo-khay-dia-tron-chin-dia.md"
+    },
+    {
+      "record_id": "HUE-FOOD-06",
+      "name": "Bộ tìm bát giác chân cao — thời Thiệu Trị",
+      "editorial_slug": "bo-tim-bat-giac-thieu-tri",
+      "label_text_verbatim": "Đựng thức ăn; gồm nắp, thân, đĩa lót; trang trí viên long.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 6,
+      "reported_period": "Thiệu Trị",
+      "reported_material": null,
+      "reported_motifs": [
+        "viên long"
+      ],
+      "reported_marks": [],
+      "reported_function": "Đựng thức ăn",
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": [
+        "nắp",
+        "thân",
+        "đĩa lót"
+      ],
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-do-vat",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-tim-bat-giac-thieu-tri.md",
+      "context_source_ids": [
+        "bao-tang-do-tra-2016",
+        "bao-tang-rong-su-ky-kieu",
+        "bao-tang-yen-tiec-2019"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue-food-06-q1",
+        "hue-food-06-q2",
+        "hue-food-06-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bo-tim-bat-giac-thieu-tri.md"
+    },
+    {
+      "record_id": "HUE-FOOD-07",
+      "name": "Tìm trang trí long hí thủy trên nền văn quy giáp",
+      "editorial_slug": "tim-long-hi-thuy-quy-giap",
+      "label_text_verbatim": "Đựng thức ăn trong yến tiệc; sứ men trắng vẽ lam, hiệu đề viên long.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 7,
+      "reported_period": null,
+      "reported_material": "sứ men trắng vẽ lam",
+      "reported_motifs": [
+        "long hí thủy",
+        "văn quy giáp"
+      ],
+      "reported_marks": [
+        {
+          "kind": "pictorial_name",
+          "text_as_supplied": "viên long",
+          "position_as_supplied": null,
+          "visually_verified": false
+        }
+      ],
+      "reported_function": "Đựng thức ăn trong yến tiệc",
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-hoa-van",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/tim-long-hi-thuy-quy-giap.md",
+      "context_source_ids": [
+        "bao-tang-rong-su-ky-kieu",
+        "bao-tang-yen-tiec-2019"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "dialogue_case_keys": [
+        "hue-food-07-q1",
+        "hue-food-07-q2",
+        "hue-food-07-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/tim-long-hi-thuy-quy-giap.md"
+    },
+    {
+      "record_id": "HUE-FOOD-08",
+      "name": "Cù lao bạc",
+      "editorial_slug": "cu-lao-bac",
+      "label_text_verbatim": "Dụng cụ nấu và giữ nóng nước; bên trong có ống chứa than.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 8,
+      "reported_period": null,
+      "reported_material": "bạc",
+      "reported_motifs": [],
+      "reported_marks": [],
+      "reported_function": "Nấu và giữ nóng nước",
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-do-vat",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md",
+      "context_source_ids": [
+        "gac-bao-vat-hoang-cung"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue-food-08-q1",
+        "hue-food-08-q2",
+        "hue-food-08-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/cu-lao-bac.md"
+    },
+    {
+      "record_id": "HUE-FOOD-09",
+      "name": "Bếp lò đồng",
+      "editorial_slug": "bep-lo-dong",
+      "label_text_verbatim": "Thân tròn, ba chân; trang trí rồng, hổ phù và hoa văn.",
+      "label_source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "label_row": 9,
+      "reported_period": null,
+      "reported_material": "đồng",
+      "reported_motifs": [
+        "rồng",
+        "hổ phù",
+        "hoa văn"
+      ],
+      "reported_marks": [],
+      "reported_function": null,
+      "component_count_reported": null,
+      "component_count_unit": null,
+      "reported_parts": null,
+      "reference_key": null,
+      "inventory_id": null,
+      "current_display": null,
+      "physical_identity_verified": false,
+      "narrator_short_id": "nguoi-doc-do-vat",
+      "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bep-lo-dong.md",
+      "context_source_ids": [
+        "bao-tang-do-tra-2016"
+      ],
+      "context_is_not_independent_object_confirmation": true,
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "dialogue_case_keys": [
+        "hue-food-09-q1",
+        "hue-food-09-q2",
+        "hue-food-09-q3"
+      ],
+      "tour_file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bep-lo-dong.md"
+    }
+  ],
+  "distinct_physical_objects_confirmed": false,
+  "limits": "Nine descriptive rows, not nine independently verified museum objects. Possible relation to earlier bowl record is pending. Blank fields mean not supplied, not absence."
+}

@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "heritage_slug": "bao-tang-co-vat-cung-dinh-hue",
+  "language": "vi",
+  "status": "draft",
+  "requires_scene_mapping": true,
+  "last_reviewed": "2026-12-12",
+  "narrators": [
+    {
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-do-vat",
+      "name": "Người đọc đồ vật",
+      "fictional": true,
+      "represents_community": false,
+      "is_real_interview": false,
+      "temporal_position": "modern_interpreter",
+      "mission": "Giải thích công năng, quan hệ bộ phận và việc sử dụng; ưu tiên kiệu, cơi, trò chơi, hia.",
+      "voice_direction": "Ấm, rõ, gợi câu hỏi cụ thể; không bịa kinh nghiệm từng làm trong cung.",
+      "opening_line": "Ta thử nhìn vật này theo công việc nó đảm nhiệm, rồi mới tới tên gọi và hoa văn.",
+      "opening_is_historical_quote": false,
+      "profile": "nguoi-ke-chuyen/nguoi-doc-do-vat.md",
+      "artifact_record_ids": [
+        "HUE10-03",
+        "HUE10-04",
+        "HUE10-09",
+        "HUE10-10",
+        "HUE-FOOD-05",
+        "HUE-FOOD-06",
+        "HUE-FOOD-08",
+        "HUE-FOOD-09"
+      ],
+      "scene_id": null,
+      "scene_keys": [],
+      "source_ids": [
+        "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "bao-tang-do-tra-2016",
+        "bao-tang-hai-chau-got-ngoc",
+        "bao-tang-rong-su-ky-kieu",
+        "bao-tang-yen-tiec-2019",
+        "dantri-dinh-danh-so-2024",
+        "gac-bao-vat-hoang-cung",
+        "khamphahue-phap-lam",
+        "museehue-trang-chu",
+        "tuoitre-hon-tet-2005",
+        "tuoitre-muoi-co-vat"
+      ],
+      "dialogue_bank": "doi-thoai.md",
+      "dialogue_cases": [
+        {
+          "case_key": "hue10-03-q1",
+          "artifact_record_id": "HUE10-03",
+          "question": "Kiệu thuộc vua nào theo bài bộ mười?",
+          "answer": "Dân trí và Tuổi Trẻ năm 2024 gắn chiếc kiệu với Bảo Đại.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng ảnh chú thích hoặc sơ đồ bộ phận do biên tập vẽ; không diễn khiêng bằng hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md"
+        },
+        {
+          "case_key": "hue10-03-q2",
+          "artifact_record_id": "HUE10-03",
+          "question": "Có bao nhiêu người khiêng chiếc này?",
+          "answer": "Các nguồn đang dùng chưa cho con số gắn chắc với chính chiếc kiệu. Không suy từ các đoàn nghi trượng khác.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng ảnh chú thích hoặc sơ đồ bộ phận do biên tập vẽ; không diễn khiêng bằng hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md"
+        },
+        {
+          "case_key": "hue10-03-q3",
+          "artifact_record_id": "HUE10-03",
+          "question": "1926–1945 là khoảng chế tác của kiệu?",
+          "answer": "Đó là khoảng trị vì của Bảo Đại trong bài, chưa đủ xác định ngày làm vật. Cần hồ sơ tạo tác riêng.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng ảnh chú thích hoặc sơ đồ bộ phận do biên tập vẽ; không diễn khiêng bằng hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md"
+        },
+        {
+          "case_key": "hue10-04-q1",
+          "artifact_record_id": "HUE10-04",
+          "question": "Cơi này chắc là đồ ăn trầu của vua?",
+          "answer": "Nguồn của bộ mười nhấn công năng thờ tự. Chưa có bản kê xác định vật đựng bên trong hoặc người dùng cụ thể.",
+          "source_ids": [
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm chữ và hình trang trí qua ảnh; không mở nắp hoặc đánh bóng để xem rõ.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md"
+        },
+        {
+          "case_key": "hue10-04-q2",
+          "artifact_record_id": "HUE10-04",
+          "question": "Bạc nghĩa là bạc nguyên chất?",
+          "answer": "Đó là tên vật liệu theo nguồn; chưa có kết quả phân tích hợp kim hoặc độ tinh khiết trong hồ sơ.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm chữ và hình trang trí qua ảnh; không mở nắp hoặc đánh bóng để xem rõ.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md"
+        },
+        {
+          "case_key": "hue10-04-q3",
+          "artifact_record_id": "HUE10-04",
+          "question": "Có thể gọi tên nghệ nhân chế tác?",
+          "answer": "Chưa có dấu thợ hoặc văn bản gắn người làm với chiếc cơi. Tổ chức nghề cung đình là bối cảnh chung.",
+          "source_ids": [
+            "gac-bao-vat-hoang-cung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm chữ và hình trang trí qua ảnh; không mở nắp hoặc đánh bóng để xem rõ.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md"
+        },
+        {
+          "case_key": "hue10-09-q1",
+          "artifact_record_id": "HUE10-09",
+          "question": "Sáu xúc xắc là số phần còn nguyên của bộ ngà?",
+          "answer": "Bài nêu sáu trong luật chơi chung; chưa kiểm kê số hạt hiện còn của bộ đang tìm.",
+          "source_ids": [
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Có thể học bằng thẻ giấy với luật biên tập ghi rõ; không thao tác thẻ gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md"
+        },
+        {
+          "case_key": "hue10-09-q2",
+          "artifact_record_id": "HUE10-09",
+          "question": "Có luật nguyên bản đầy đủ để dựng trò chơi ngay?",
+          "answer": "Chưa có ảnh hai mặt toàn bộ thẻ hoặc bản luật đã kiểm. Hoạt động mô phỏng phải ghi luật biên tập hay biến thể dùng.",
+          "source_ids": [
+            "tuoitre-hon-tet-2005"
+          ],
+          "is_real_interview": false,
+          "next_step": "Có thể học bằng thẻ giấy với luật biên tập ghi rõ; không thao tác thẻ gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md"
+        },
+        {
+          "case_key": "hue10-09-q3",
+          "artifact_record_id": "HUE10-09",
+          "question": "Bộ có chắc đang trưng bày tại Hòa Khiêm?",
+          "answer": "Nguồn nói lịch sử lưu giữ và giới thiệu bộ trong bảo tàng. Chưa có xác nhận hiện trạng tại Hòa Khiêm.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-hon-tet-2005"
+          ],
+          "is_real_interview": false,
+          "next_step": "Có thể học bằng thẻ giấy với luật biên tập ghi rõ; không thao tác thẻ gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md"
+        },
+        {
+          "case_key": "hue10-10-q1",
+          "artifact_record_id": "HUE10-10",
+          "question": "Đến Long An chắc chắn thấy đôi này?",
+          "answer": "Bài2024 ghi đôi hia ở Kiến Trung. Chưa xác minh vị trí hiện tại để hứa có ở Long An.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024"
+          ],
+          "is_real_interview": false,
+          "next_step": "Đối chiếu ảnh toàn đôi và chi tiết; không thử xỏ hoặc suy thể trạng người mang.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md"
+        },
+        {
+          "case_key": "hue10-10-q2",
+          "artifact_record_id": "HUE10-10",
+          "question": "Điển chế hia tế Giao mô tả đúng mọi vật liệu của đôi này?",
+          "answer": "Điển chế là quy tắc bối cảnh. Cần kiểm tra đúng đôi trước khi gắn từng chất liệu hoặc dịp dùng.",
+          "source_ids": [
+            "bao-tang-hai-chau-got-ngoc"
+          ],
+          "is_real_interview": false,
+          "next_step": "Đối chiếu ảnh toàn đôi và chi tiết; không thử xỏ hoặc suy thể trạng người mang.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md"
+        },
+        {
+          "case_key": "hue10-10-q3",
+          "artifact_record_id": "HUE10-10",
+          "question": "Giày nhỏ chứng minh có tục bó chân?",
+          "answer": "Kích thước riêng lẻ không đủ. Tác giả nghiên cứu đã nêu câu hỏi tương tự và không tìm được chứng cứ trong sử liệu ông đọc.",
+          "source_ids": [
+            "bao-tang-hai-chau-got-ngoc"
+          ],
+          "is_real_interview": false,
+          "next_step": "Đối chiếu ảnh toàn đôi và chi tiết; không thử xỏ hoặc suy thể trạng người mang.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md"
+        },
+        {
+          "case_key": "hue-food-05-q1",
+          "artifact_record_id": "HUE-FOOD-05",
+          "question": "Chín đĩa nghĩa là chín món mứt cố định?",
+          "answer": "Chín là số đĩa sứ được chép. Chưa có danh sách chín món mứt hoặc quy tắc mỗi đĩa một món.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-khay-dia-tron-chin-dia.md"
+        },
+        {
+          "case_key": "hue-food-05-q2",
+          "artifact_record_id": "HUE-FOOD-05",
+          "question": "Cả bộ là vàng đặc?",
+          "answer": "Bảng tách đĩa sứ và hộp gỗ sơn son thếp vàng. Lớp thếp không biến cốt gỗ thành vàng đặc.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-khay-dia-tron-chin-dia.md"
+        },
+        {
+          "case_key": "hue-food-05-q3",
+          "artifact_record_id": "HUE-FOOD-05",
+          "question": "Đây là bộ khay pháp lam Thiệu Trị?",
+          "answer": "Chưa được nối. Bảng nói đĩa sứ, không nêu triều đại; chất liệu và ảnh cần được đối chiếu riêng.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung",
+            "gac-bao-vat-hoang-cung",
+            "khamphahue-phap-lam"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-khay-dia-tron-chin-dia.md"
+        },
+        {
+          "case_key": "hue-food-06-q1",
+          "artifact_record_id": "HUE-FOOD-06",
+          "question": "Bát giác thì có phải bộ trà trong nghiên cứu?",
+          "answer": "Chưa. Bảng xác định bộ tìm đựng thức ăn; nghiên cứu khác có đồ trà bát giác. Cùng dáng chưa đủ gộp.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung",
+            "bao-tang-do-tra-2016"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-tim-bat-giac-thieu-tri.md"
+        },
+        {
+          "case_key": "hue-food-06-q2",
+          "artifact_record_id": "HUE-FOOD-06",
+          "question": "Nắp, thân, đĩa lót là ba bộ riêng?",
+          "answer": "Đó là ba phần được bảng mô tả trong một tổ hợp, không ba bộ độc lập.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-tim-bat-giac-thieu-tri.md"
+        },
+        {
+          "case_key": "hue-food-06-q3",
+          "artifact_record_id": "HUE-FOOD-06",
+          "question": "Có chân cao và nắp thì dùng trực tiếp trên lửa?",
+          "answer": "Chưa có dữ kiện ấy. Bảng nói đựng thức ăn; không biến mô tả dáng thành quy trình đun.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-tim-bat-giac-thieu-tri.md"
+        },
+        {
+          "case_key": "hue-food-08-q1",
+          "artifact_record_id": "HUE-FOOD-08",
+          "question": "Cù lao này là nồi lẩu cung đình?",
+          "answer": "Bảng mô tả công năng nấu và giữ nóng nước. Không tự đổi sang món ăn hoặc nồi lẩu.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md"
+        },
+        {
+          "case_key": "hue-food-08-q2",
+          "artifact_record_id": "HUE-FOOD-08",
+          "question": "Có thể xác định bạc nguyên chất?",
+          "answer": "Bảng dùng tên bạc, chưa có số liệu phân tích hợp kim và từng bộ phận.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md"
+        },
+        {
+          "case_key": "hue-food-08-q3",
+          "artifact_record_id": "HUE-FOOD-08",
+          "question": "Có thể đốt thử để minh họa?",
+          "answer": "Hồ sơ chỉ dùng để tìm hiểu công năng. Chưa có khảo sát cấu tạo hoặc điều kiện vận hành hiện vật.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md"
+        },
+        {
+          "case_key": "hue-food-09-q1",
+          "artifact_record_id": "HUE-FOOD-09",
+          "question": "Ba chân nghĩa là chắc chắn ổn định và chịu tải tốt?",
+          "answer": "Số chân là mô tả dáng; chưa cho trạng thái, bố trí chân hoặc khả năng chịu tải của vật.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bep-lo-dong.md"
+        },
+        {
+          "case_key": "hue-food-09-q2",
+          "artifact_record_id": "HUE-FOOD-09",
+          "question": "Bếp lò này thuộc bộ với cù lao bạc?",
+          "answer": "Bảng đặt hai hàng cạnh nhau nhưng chưa xác nhận chúng là một bộ. Không tự tạo liên kết sở hữu hoặc sử dụng.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bep-lo-dong.md"
+        },
+        {
+          "case_key": "hue-food-09-q3",
+          "artifact_record_id": "HUE-FOOD-09",
+          "question": "Có thể gắn một loại than và nhiệt độ cụ thể?",
+          "answer": "Bảng chưa cung cấp nhiên liệu hoặc nhiệt độ. Nghiên cứu đồ trà chỉ giúp hiểu bối cảnh chuỗi dụng cụ.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung",
+            "bao-tang-do-tra-2016"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bep-lo-dong.md"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-hoa-van",
+      "name": "Người đọc hoa văn",
+      "fictional": true,
+      "represents_community": false,
+      "is_real_interview": false,
+      "temporal_position": "modern_interpreter",
+      "mission": "Đọc bố cục, chất liệu và biểu tượng trên cầu, tô, cây; giữ khác biệt quan sát với diễn giải.",
+      "voice_direction": "Chậm, cụ thể, không gán quyền năng siêu nhiên hoặc ý định chắc chắn cho người thợ.",
+      "opening_line": "Ta có thể chọn một đường nét nhìn rõ, rồi xem nó góp phần vào toàn bộ tác phẩm thế nào.",
+      "opening_is_historical_quote": false,
+      "profile": "nguoi-ke-chuyen/nguoi-doc-hoa-van.md",
+      "artifact_record_ids": [
+        "HUE10-02",
+        "HUE10-05",
+        "HUE10-08",
+        "HUE-FOOD-03",
+        "HUE-FOOD-04",
+        "HUE-FOOD-07"
+      ],
+      "scene_id": null,
+      "scene_keys": [],
+      "source_ids": [
+        "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "bao-tang-bao-vat-luu-lac",
+        "bao-tang-do-tra-2016",
+        "bao-tang-rong-su-ky-kieu",
+        "bao-tang-su-that-canh-vang",
+        "bao-tang-yen-tiec-2019",
+        "dantri-dinh-danh-so-2024",
+        "gac-bao-vat-hoang-cung",
+        "khamphahue-phap-lam",
+        "museehue-trang-chu",
+        "phapluat-cuu-long-2005",
+        "tuoitre-muoi-co-vat"
+      ],
+      "dialogue_bank": "doi-thoai.md",
+      "dialogue_cases": [
+        {
+          "case_key": "hue10-02-q1",
+          "artifact_record_id": "HUE10-02",
+          "question": "Có thể khẳng định khắc từ một khối gỗ?",
+          "answer": "Nguồn nói gỗ chạm lộng, rỗng lòng, nhưng chưa cho cấu trúc ghép. Chưa chốt một khối hay nhiều phần.",
+          "source_ids": [
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Nhìn quan hệ hình rồng, khoảng trống và mô típ châu; không xoay hay luồn tay vào phần lộng.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md"
+        },
+        {
+          "case_key": "hue10-02-q2",
+          "artifact_record_id": "HUE10-02",
+          "question": "Cửu Long là chín nhánh sông?",
+          "answer": "Nguồn của tác phẩm đang mô tả hình rồng–châu và biểu tượng số chín. Chưa có căn cứ gán bản đồ Mekong cho vật này.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Nhìn quan hệ hình rồng, khoảng trống và mô típ châu; không xoay hay luồn tay vào phần lộng.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md"
+        },
+        {
+          "case_key": "hue10-02-q3",
+          "artifact_record_id": "HUE10-02",
+          "question": "Bài 2005 ghi sáu rồng thì phải sửa thành chín?",
+          "answer": "Giữ nguyên phát biểu của từng nguồn. Chưa có mã để xác nhận cùng vật, nên không tự sửa bài hoặc đếm bù.",
+          "source_ids": [
+            "phapluat-cuu-long-2005",
+            "dantri-dinh-danh-so-2024"
+          ],
+          "is_real_interview": false,
+          "next_step": "Nhìn quan hệ hình rồng, khoảng trống và mô típ châu; không xoay hay luồn tay vào phần lộng.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md"
+        },
+        {
+          "case_key": "hue10-05-q1",
+          "artifact_record_id": "HUE10-05",
+          "question": "Ký kiểu nghĩa là làm tại Huế?",
+          "answer": "Nghiên cứu mô tả quan hệ người Việt đặt mẫu và lò Trung Hoa sản xuất. Cần tách nơi thiết kế, nơi làm và nơi dùng.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "bao-tang-rong-su-ky-kieu"
+          ],
+          "is_real_interview": false,
+          "next_step": "Quan sát bố cục lòng–vành trên ảnh có chú thích; không lật hiện vật để xem đáy.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md"
+        },
+        {
+          "case_key": "hue10-05-q2",
+          "artifact_record_id": "HUE10-05",
+          "question": "Khóa to có thể nối mọi ảnh tô?",
+          "answer": "Tên chung chỉ là tín hiệu tìm kiếm. Cần hình, đáy, nhãn và số kiểm kê để chọn đúng hiện vật.",
+          "source_ids": [
+            "museehue-trang-chu",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Quan sát bố cục lòng–vành trên ảnh có chú thích; không lật hiện vật để xem đáy.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md"
+        },
+        {
+          "case_key": "hue10-05-q3",
+          "artifact_record_id": "HUE10-05",
+          "question": "Có thể đọc ngay hiệu Minh Mạng niên chế từ niên đại bài?",
+          "answer": "Chưa. Bài gọi thời Minh Mạng không chứng minh đúng dòng chữ đáy. Chưa có bản đọc hiệu đề riêng được đối chiếu.",
+          "source_ids": [
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Quan sát bố cục lòng–vành trên ảnh có chú thích; không lật hiện vật để xem đáy.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md"
+        },
+        {
+          "case_key": "hue10-08-q1",
+          "artifact_record_id": "HUE10-08",
+          "question": "Hai khóa cành vàng đã là alias chính thức?",
+          "answer": "Chúng cùng xuất hiện trong từ điển nhãn, nhưng chưa có liên kết asset hoặc mã hiện vật chứng minh quan hệ alias.",
+          "source_ids": [
+            "museehue-trang-chu"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm dấu hoa/quả để phân biệt biến thể; không dùng màu tổng thể làm căn cứ duy nhất.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md"
+        },
+        {
+          "case_key": "hue10-08-q2",
+          "artifact_record_id": "HUE10-08",
+          "question": "Mọi cành đều bằng vàng đặc?",
+          "answer": "Các nguồn về nhóm ở Huế mô tả cốt gỗ thếp vàng; hoa, lá và chậu phải đọc riêng.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "bao-tang-su-that-canh-vang",
+            "bao-tang-bao-vat-luu-lac"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm dấu hoa/quả để phân biệt biến thể; không dùng màu tổng thể làm căn cứ duy nhất.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md"
+        },
+        {
+          "case_key": "hue10-08-q3",
+          "artifact_record_id": "HUE10-08",
+          "question": "Cây lựu cao 42 hay55cm?",
+          "answer": "Hai nguồn có số khác nhau và phạm vi nhận diện chưa đủ. Không tự lấy số của mai trắng hoặc gộp các vật.",
+          "source_ids": [
+            "bao-tang-su-that-canh-vang",
+            "gac-bao-vat-hoang-cung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Tìm dấu hoa/quả để phân biệt biến thể; không dùng màu tổng thể làm căn cứ duy nhất.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md"
+        },
+        {
+          "case_key": "hue-food-03-q1",
+          "artifact_record_id": "HUE-FOOD-03",
+          "question": "Có thể nói chiếc tô từng đựng món canh cụ thể?",
+          "answer": "Bảng nói dùng trong yến tiệc; chưa chỉ món ăn. Tên long hí thủy không là tên món đã đựng.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung",
+            "bao-tang-yen-tiec-2019"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-hi-thuy.md"
+        },
+        {
+          "case_key": "hue-food-03-q2",
+          "artifact_record_id": "HUE-FOOD-03",
+          "question": "Đáy có cả Tự Đức niên chế phải không?",
+          "answer": "Hàng này chỉ chép chữ Nhật ở đáy; chưa có lời chép hiệu đề niên chế.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-hi-thuy.md"
+        },
+        {
+          "case_key": "hue-food-03-q3",
+          "artifact_record_id": "HUE-FOOD-03",
+          "question": "Tìm long hý thủy trong nghiên cứu là cùng vật này?",
+          "answer": "Bài nghiên cứu có chú thích bộ tìm đời Minh Mạng; chưa có mã nối với tô Tự Đức trong bảng.",
+          "source_ids": [
+            "bao-tang-yen-tiec-2019",
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-hi-thuy.md"
+        },
+        {
+          "case_key": "hue-food-04-q1",
+          "artifact_record_id": "HUE-FOOD-04",
+          "question": "Có phượng thì chắc tô dành cho hoàng hậu?",
+          "answer": "Mô típ chưa đủ chứng minh chủ nhân. Bảng chỉ mô tả hình và thời Tự Đức.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-phung.md"
+        },
+        {
+          "case_key": "hue-food-04-q2",
+          "artifact_record_id": "HUE-FOOD-04",
+          "question": "Tô này cũng men trắng vẽ lam?",
+          "answer": "Hàng đang xét chưa nêu màu men. Không chép thuộc tính từ tô bên cạnh sang.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-phung.md"
+        },
+        {
+          "case_key": "hue-food-04-q3",
+          "artifact_record_id": "HUE-FOOD-04",
+          "question": "Có thể đổi mặt nguyệt thành mặt nhật?",
+          "answer": "Giữ “mặt nguyệt” theo bản chép. Chưa có ảnh để xác nhận hay sửa cách nhận diện.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-phung.md"
+        },
+        {
+          "case_key": "hue-food-07-q1",
+          "artifact_record_id": "HUE-FOOD-07",
+          "question": "Có viên long thì chốt thời Thiệu Trị?",
+          "answer": "Liên hệ phong cách không đủ. Hàng này chưa ghi triều vua; niên đại giữ chưa xác định.",
+          "source_ids": [
+            "bao-tang-rong-su-ky-kieu",
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/tim-long-hi-thuy-quy-giap.md"
+        },
+        {
+          "case_key": "hue-food-07-q2",
+          "artifact_record_id": "HUE-FOOD-07",
+          "question": "Hiệu đề viên long là hai chữ viết ở đáy?",
+          "answer": "Bảng gọi như vậy nhưng chưa có ảnh hoặc vị trí. Hồ sơ giữ tên dấu dạng hình, chưa dựng một dòng chữ.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/tim-long-hi-thuy-quy-giap.md"
+        },
+        {
+          "case_key": "hue-food-07-q3",
+          "artifact_record_id": "HUE-FOOD-07",
+          "question": "Quy giáp nghĩa là có mai rùa trong vật liệu?",
+          "answer": "Đây là tên nền trang trí theo bảng; vật liệu được chép là sứ men trắng vẽ lam.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/tim-long-hi-thuy-quy-giap.md"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-chu",
+      "name": "Người đọc chữ",
+      "fictional": true,
+      "represents_community": false,
+      "is_real_interview": false,
+      "temporal_position": "modern_interpreter",
+      "mission": "Phân biệt người nói, người ghi, bản khắc, thủ bút và bản dịch.",
+      "voice_direction": "Điềm tĩnh, ghi người dịch khi trích; không giả giọng vua hoặc thái hậu.",
+      "opening_line": "Trước khi hiểu một trang chữ, ta hỏi ai nói, ai ghi và bản nào đang ở trước mắt.",
+      "opening_is_historical_quote": false,
+      "profile": "nguoi-ke-chuyen/nguoi-doc-chu.md",
+      "artifact_record_ids": [
+        "HUE10-06",
+        "HUE10-07",
+        "HUE-FOOD-01",
+        "HUE-FOOD-02"
+      ],
+      "scene_id": null,
+      "scene_keys": [],
+      "source_ids": [
+        "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "bao-tang-do-tra-2016",
+        "bao-tang-rong-su-ky-kieu",
+        "dantri-dinh-danh-so-2024",
+        "dsvh-bao-vat-dot-13",
+        "htv-tu-huan-luc",
+        "museehue-trang-chu",
+        "thu-vien-tu-huan-luc",
+        "tuoitre-muoi-co-vat",
+        "vnexpress-phu-dieu-2025"
+      ],
+      "dialogue_bank": "doi-thoai.md",
+      "dialogue_cases": [
+        {
+          "case_key": "hue10-06-q1",
+          "artifact_record_id": "HUE10-06",
+          "question": "225 lời đều nằm trên trang đang chụp?",
+          "answer": "Không. Đó là con số nội dung tác phẩm được nguồn giới thiệu, khác một trang minh họa hay tập thủ bút.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng bản in có nguồn; không tạo bản phiên âm từ nét chữ mờ hoặc yêu cầu lật trang gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md"
+        },
+        {
+          "case_key": "hue10-06-q2",
+          "artifact_record_id": "HUE10-06",
+          "question": "431 trang là số trang thủ bút còn lại?",
+          "answer": "Đó là mô tả ấn bản sách năm 2021 trong biểu ghi thư viện, chưa phải kiểm kê thủ bút.",
+          "source_ids": [
+            "thu-vien-tu-huan-luc"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng bản in có nguồn; không tạo bản phiên âm từ nét chữ mờ hoặc yêu cầu lật trang gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md"
+        },
+        {
+          "case_key": "hue10-06-q3",
+          "artifact_record_id": "HUE10-06",
+          "question": "Người kể có thể tự nói như lời Từ Dụ?",
+          "answer": "Vai này chỉ diễn giải hiện đại. Chưa dùng ngôi tôi của thái hậu hoặc sáng tác câu mới rồi gọi là nguyên văn.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "thu-vien-tu-huan-luc",
+            "htv-tu-huan-luc"
+          ],
+          "is_real_interview": false,
+          "next_step": "Dùng bản in có nguồn; không tạo bản phiên âm từ nét chữ mờ hoặc yêu cầu lật trang gốc.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md"
+        },
+        {
+          "case_key": "hue10-07-q1",
+          "artifact_record_id": "HUE10-07",
+          "question": "1825 và 1829 thì chọn năm nào cho hiện vật?",
+          "answer": "Thông báo của Cục Di sản nêu1829. Năm 1825 gắn với bài minh theo báo; không tự thay niên đại vật bằng năm của một văn bản.",
+          "source_ids": [
+            "dsvh-bao-vat-dot-13",
+            "vnexpress-phu-dieu-2025"
+          ],
+          "is_real_interview": false,
+          "next_step": "Xem ảnh hai mặt thay vì tự xoay vật; xác định số đo mô tả phần đá hay cả giá.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md"
+        },
+        {
+          "case_key": "hue10-07-q2",
+          "artifact_record_id": "HUE10-07",
+          "question": "Bảo vật được công nhận trong đợt số hóa tháng 5/2024?",
+          "answer": "Hai sự kiện khác nhau. Thông báo công nhận nêu Quyết định 1712 ngày 31/12/2024.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "dsvh-bao-vat-dot-13"
+          ],
+          "is_real_interview": false,
+          "next_step": "Xem ảnh hai mặt thay vì tự xoay vật; xác định số đo mô tả phần đá hay cả giá.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md"
+        },
+        {
+          "case_key": "hue10-07-q3",
+          "artifact_record_id": "HUE10-07",
+          "question": "13,4kg có chắc gồm cả giá gỗ?",
+          "answer": "Bài có con số ấy trong đoạn mô tả nhưng chưa có bảng đo phạm vi từng phần. Không tự gán cho toàn bộ cả giá.",
+          "source_ids": [
+            "vnexpress-phu-dieu-2025"
+          ],
+          "is_real_interview": false,
+          "next_step": "Xem ảnh hai mặt thay vì tự xoay vật; xác định số đo mô tả phần đá hay cả giá.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md"
+        },
+        {
+          "case_key": "hue-food-01-q1",
+          "artifact_record_id": "HUE-FOOD-01",
+          "question": "Có thể đổi niên tạo thành niên chế cho thống nhất?",
+          "answer": "Giữ đúng “Minh Mạng niên tạo” như bản chép. Hai chuỗi không được tự thay cho nhau khi chưa có ảnh.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-minh-mang-nien-tao.md"
+        },
+        {
+          "case_key": "hue-food-01-q2",
+          "artifact_record_id": "HUE-FOOD-01",
+          "question": "Riêng chữ Nhật có xác định được Minh Mạng?",
+          "answer": "Không đủ. Nghiên cứu đồ trà minh họa chữ Nhật trên vật thuộc cả Minh Mạng và Tự Đức.",
+          "source_ids": [
+            "bao-tang-do-tra-2016"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-minh-mang-nien-tao.md"
+        },
+        {
+          "case_key": "hue-food-01-q3",
+          "artifact_record_id": "HUE-FOOD-01",
+          "question": "Đây đã là tô trong khóa to của nhóm trước?",
+          "answer": "Có nét mô tả tương ứng, nhưng chưa có ảnh hay mã nối. Hồ sơ chỉ giữ quan hệ có thể liên quan.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung",
+            "tuoitre-muoi-co-vat",
+            "museehue-trang-chu"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-minh-mang-nien-tao.md"
+        },
+        {
+          "case_key": "hue-food-02-q1",
+          "artifact_record_id": "HUE-FOOD-02",
+          "question": "Tranh châu có thể gọi luôn là chầu mặt trời?",
+          "answer": "Bản chép dùng hai tên khác nhau cho hai tô. Giữ từng tên và chờ ảnh để đối chiếu hình giữa.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-thieu-tri-nien-che.md"
+        },
+        {
+          "case_key": "hue-food-02-q2",
+          "artifact_record_id": "HUE-FOOD-02",
+          "question": "Đã biết hiệu đề nằm dưới đáy?",
+          "answer": "Hàng bảng có tên hiệu đề nhưng chưa nêu vị trí. Trường vị trí để chưa biết.",
+          "source_ids": [
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-thieu-tri-nien-che.md"
+        },
+        {
+          "case_key": "hue-food-02-q3",
+          "artifact_record_id": "HUE-FOOD-02",
+          "question": "Đồ Thiệu Trị nào cũng là viên long?",
+          "answer": "Nghiên cứu bàn sự ưa chuộng viên long, không quy định mọi món đều cùng mô típ; bảng này nêu hai rồng tranh châu.",
+          "source_ids": [
+            "bao-tang-rong-su-ky-kieu",
+            "bang-gioi-thieu-am-thuc-nguoi-dung"
+          ],
+          "is_real_interview": false,
+          "next_step": "Mở hồ sơ của đúng hàng bảng, phân biệt lời chép với phần giải thích; dùng tư liệu thay thao tác trên hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-thieu-tri-nien-che.md"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "narrator_id": "bao-tang-co-vat-cung-dinh-hue:nguoi-doc-ho-so",
+      "name": "Người đọc hồ sơ",
+      "fictional": true,
+      "represents_community": false,
+      "is_real_interview": false,
+      "temporal_position": "modern_interpreter",
+      "mission": "Giữ đúng hiện vật, khóa, niên đại và địa điểm; xử lý các phát biểu xung đột.",
+      "voice_direction": "Thẳng, dễ hiểu, nói rõ điều đã biết; không tự nhận là giám tuyển hoặc cơ quan thẩm định.",
+      "opening_line": "Một tên gọi giúp ta bắt đầu, còn ảnh, nguồn và hồ sơ giúp ta nhận đúng vật.",
+      "opening_is_historical_quote": false,
+      "profile": "nguoi-ke-chuyen/nguoi-doc-ho-so.md",
+      "artifact_record_ids": [
+        "HUE10-01"
+      ],
+      "scene_id": null,
+      "scene_keys": [],
+      "source_ids": [
+        "dantri-dinh-danh-so-2024",
+        "museehue-trang-chu",
+        "tuoi-tre-ngai-duy-tan-2025",
+        "tuoitre-muoi-co-vat"
+      ],
+      "dialogue_bank": "doi-thoai.md",
+      "dialogue_cases": [
+        {
+          "case_key": "hue10-01-q1",
+          "artifact_record_id": "HUE10-01",
+          "question": "Ngai trong bộ mười có phải ngai Duy Tân?",
+          "answer": "Bài ảnh 2024 ghi thời Khải Định, còn nhãn công khai hiện có ghi Duy Tân. Chưa đủ căn cứ nối đúng asset và hiện vật.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "museehue-trang-chu"
+          ],
+          "is_real_interview": false,
+          "next_step": "Chọn một vùng lưng, tay hoặc chân trong ảnh có chú thích; không yêu cầu chạm vào hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md"
+        },
+        {
+          "case_key": "hue10-01-q2",
+          "artifact_record_id": "HUE10-01",
+          "question": "Ngai có phải vàng đặc?",
+          "answer": "Nguồn mô tả cốt gỗ sơn son thếp vàng. Màu mặt ngoài không thay thông tin vật liệu cốt.",
+          "source_ids": [
+            "dantri-dinh-danh-so-2024",
+            "tuoitre-muoi-co-vat"
+          ],
+          "is_real_interview": false,
+          "next_step": "Chọn một vùng lưng, tay hoặc chân trong ảnh có chú thích; không yêu cầu chạm vào hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md"
+        },
+        {
+          "case_key": "hue10-01-q3",
+          "artifact_record_id": "HUE10-01",
+          "question": "Có thể lấy số đo ngai Duy Tân điền vào hồ sơ này?",
+          "answer": "Chỉ khi đã nhận diện cùng vật. Hiện hai nhóm tư liệu được giữ riêng; số đo của một ngai không chuyển sang ngai khác.",
+          "source_ids": [
+            "tuoi-tre-ngai-duy-tan-2025",
+            "dantri-dinh-danh-so-2024",
+            "museehue-trang-chu"
+          ],
+          "is_real_interview": false,
+          "next_step": "Chọn một vùng lưng, tay hoặc chân trong ảnh có chú thích; không yêu cầu chạm vào hiện vật.",
+          "curated_file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md"
+        }
+      ],
+      "status": "draft"
+    }
+  ]
+}

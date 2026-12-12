@@ -26,6 +26,12 @@ Nguyễn Văn Tưởng, thuộc phòng quản lý kho cổ vật theo bài, kể
 
 Hỏi đủ tên hiện vật, địa điểm, thời điểm bày, bản gốc hay phiên bản. Không nhận diện chỉ từ màu vàng hoặc mô-típ rồng. Nếu ảnh chụp không có nhãn, chưa rõ ngày, nên trả lời có điều kiện thay vì chốt đó là ngai Thái Hòa, Duy Tân hay ngai thời Khải Định.
 
+## Đối chiếu bổ sung ngày công nhận và khóa ngai
+
+Thông báo Cục Di sản văn hóa về Quyết định 1712/QĐ-TTg ngày 31/12/2024 có mục Ngai Hoàng đế Duy Tân. Vì vậy cách bài báo nguồn 14 ghi công nhận năm 2025 cần phân biệt với ngày quyết định 2024. Repo lưu thông báo chính thức, chưa có toàn bộ hồ sơ khoa học gốc. [50]
+
+Khóa `ngai-hoang-de` trong nhãn công khai gọi Duy Tân, nhưng ảnh nhóm mười năm 2024 ghi thời Khải Định. Xem [hồ sơ ngai nhóm định danh](<../../../Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md>) trước khi nối dữ liệu; không chuyển thông số ngai Duy Tân sang vật được chú thích Khải Định. [19][60]
+
 ## Nguồn
 
 Thu thập, đối chiếu: 2026-12-07. [Hồ sơ nguồn](../../../../../../raw/co-do-hue/README.md).
@@ -35,3 +41,7 @@ Thu thập, đối chiếu: 2026-12-07. [Hồ sơ nguồn](../../../../../../raw
 - [15] Bộ VHTTDL — [Báo cáo vụ Ngai vua triều Nguyễn bị xâm hại](https://bvhttdl.gov.vn/trung-tam-bao-ton-di-tich-co-do-hue-bao-cao-vu-ngai-vua-trieu-nguyen-bi-xam-hai-20250525125025643.htm), 2025-05-25.
 - [16] Bộ VHTTDL, theo TTXVN — [Huế bảo tồn tối đa yếu tố gốc khi phục chế Bảo vật quốc gia Ngai vua triều Nguyễn](https://bvhttdl.gov.vn/hue-bao-ton-toi-da-yeu-to-goc-khi-phuc-che-bao-vat-quoc-gia-ngai-vua-trieu-nguyen.htm), 2026-06-04.
 - [17] Vi Thảo/Dân trí — [Sử dụng vàng thật phục chế ngai vua triều Nguyễn](https://dantri.com.vn/du-lich/su-dung-vang-that-phuc-che-ngai-vua-trieu-nguyen-20260604141321549.htm), 2026-06-04.
+
+- [19] [Ngắm 10 cổ vật triều Nguyễn vừa được định danh số | Báo Dân trí](https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm) — Vi Thảo / Dân trí; đối chiếu 2026-12-12.
+- [50] [Thủ tướng Chính phủ ký Quyết định công nhận bảo vật quốc gia đợt 13](https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-13-22196) — Cục Di sản văn hóa; đối chiếu 2026-12-12.
+- [60] [Muséehue – triển lãm số](https://museehue.vn/) — Muséehue – giao diện ghi Phygital Labs và Trung tâm Bảo tồn Di tích Cố đô Huế; đối chiếu 2026-12-12.

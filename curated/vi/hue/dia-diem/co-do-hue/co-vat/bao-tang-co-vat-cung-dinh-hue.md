@@ -60,6 +60,14 @@ Không. Nơi sưu tầm và lưu giữ không phải nơi/thời điểm chế t
 
 Không. Bài 2022, 2023 hoặc triển lãm 2010 không xác nhận lịch trưng bày hiện tại. Hỏi đúng tên món và tình trạng bản gốc/phiên bản; không áp lịch miễn phí năm 2022 hay giờ mở cửa năm 2016 cho chuyến đi mới. [21][22][24][27][28]
 
+## Mười hiện vật định danh số — hồ sơ từng món
+
+[Mục lục mười cổ vật](<../../../Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md>) mở các hồ sơ ngai, cầu Cửu Long, kiệu, cơi bạc, tô, Từ huấn lục, phù điêu, cành vàng, xăm hường và hia. Có bảng khóa, phạm vi ảnh và [sổ sai biệt](<../../../Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/sai-biet-nhan-dien-muoi-co-vat.md>). Đây là nhóm người dùng yêu cầu, không kiểm kê hiện trạng tất cả hiện vật ở một phòng. [19][47]
+
+Khóa `ngai-hoang-de` có nhãn Duy Tân trên dữ liệu web hiện có, khác chú thích Khải Định của ảnh năm 2024. Hai khóa cành vàng cùng xuất hiện, chưa xác nhận trùng. Ba khóa kiệu, cơi và phù điêu chưa xác định; không tạo mã chính thức từ tên bài. [60]
+
+[Tuyến đọc tư liệu và bốn vai kể](<../../../Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md>) gồm mười lời dẫn, ba mươi tình huống, hoàn toàn là bản thảo mới với vai hư cấu hiện đại.
+
 ## Nguồn
 
 Thu thập, đối chiếu: 2026-12-07. [Nguồn thô và giới hạn](../../../../../../raw/co-do-hue/README.md).
@@ -83,3 +91,7 @@ Thu thập, đối chiếu: 2026-12-07. [Nguồn thô và giới hạn](../../..
 - [37] Bài, ảnh Trần Đức Anh Sơn – Trần Đình Sơn/Bảo tàng Lịch sử quốc gia — [Những bộ đồ trà thời Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/19310/nhung-bo-djo-tra-thoi-nguyen.html), 2016-06-26.
 - [38] Nguyễn Đình Chiến – Đinh Ngọc Triển/Bảo tàng Lịch sử quốc gia — [Những bảo vật thuộc bộ đồ ăn trầu trong Hoàng cung triều Nguyễn](https://baotanglichsu.vn/vi/Articles/3101/19292/nhung-bao-vat-thuoc-bo-djo-an-trau-trong-hoang-cung-trieu-nguyen.html), 2016-06-20.
 - [39] Đồng Văn/Báo Thừa Thiên Huế, nay Huế Ngày Nay — [Hoàng bào triều Nguyễn](https://huengaynay.vn/van-hoa-nghe-thuat/thong-tin-van-hoa/hoang-bao-trieu-nguyen-81961.html), 2020-01-19.
+
+- [19] [Ngắm 10 cổ vật triều Nguyễn vừa được định danh số | Báo Dân trí](https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm) — Vi Thảo / Dân trí; đối chiếu 2026-12-12.
+- [47] [Mục sở thị 10 cổ vật triều Nguyễn được định danh số](https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm) — Tuổi Trẻ – Du lịch TP.HCM; chưa xác nhận tên cá nhân tác giả; đối chiếu 2026-12-12.
+- [60] [Muséehue – triển lãm số](https://museehue.vn/) — Muséehue – giao diện ghi Phygital Labs và Trung tâm Bảo tồn Di tích Cố đô Huế; đối chiếu 2026-12-12.

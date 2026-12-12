@@ -25,6 +25,10 @@ Xem riêng [cổ vật Hòa Khiêm](../../dien-hoa-khiem/co-vat/tong-quan-va-pha
 
 [Hồ sơ Bảo tàng Cổ vật Cung đình Huế](bao-tang-co-vat-cung-dinh-hue.md) dẫn tới sáu chuyên đề bổ sung: long sàng/trấn phong, sứ phương Tây/quà bang giao, mũ quan–áo Nhật Bình, án thư/bộ dụng cụ phi tiêu, sưu tập Chăm, vũ khí/nhạc khí. Mỗi chuyên đề ghi người phát biểu nếu nguồn có nêu tên; nếu chỉ là chú thích ảnh thì ghi rõ tác giả và báo, không tạo lời chuyên gia. Trang này cũng có sáu câu tư vấn riêng cho việc tìm hiểu bảo tàng.
 
+## Nhóm mười hiện vật định danh số
+
+[Mười hồ sơ chuyên sâu](<../../../Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md>) đi từ quyền uy và di chuyển tới vật liệu, văn bản và trò chơi. Có bảng đối chiếu khóa ứng viên, phát biểu có vị trí tra nguồn và [người kể chuyện](<../../../Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md>). Các quan hệ vật–khóa chưa đủ chứng cứ vẫn giữ mở. [19][47][60]
+
 ## Nguồn
 
 Thu thập, đối chiếu: 2026-12-07. [Hồ sơ nguồn](../../../../../../raw/co-do-hue/README.md).
@@ -33,3 +37,6 @@ Thu thập, đối chiếu: 2026-12-07. [Hồ sơ nguồn](../../../../../../raw
 - [13] Vi Thảo/Dân trí — [Tiết lộ quy trình lưu giữ đặc biệt với bảo vật quốc gia quý hiếm](https://dantri.com.vn/thoi-su/tiet-lo-quy-trinh-luu-giu-dac-biet-voi-bao-vat-quoc-gia-quy-hiem-20241006100204742.htm), 2024-10-06.
 - [14] Nhật Linh/Tuổi Trẻ — [Ngai vua Duy Tân – báu vật suýt bị lãng quên](https://tuoitre.vn/ngai-vua-duy-tan-bau-vat-suyt-bi-lang-quen-20250127085242105.htm), 2025-01-28.
 - [19] Vi Thảo/Dân trí — [Ngắm 10 cổ vật triều Nguyễn vừa được định danh số](https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm), 2024-05-20.
+
+- [47] [Mục sở thị 10 cổ vật triều Nguyễn được định danh số](https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm) — Tuổi Trẻ – Du lịch TP.HCM; chưa xác nhận tên cá nhân tác giả; đối chiếu 2026-12-12.
+- [60] [Muséehue – triển lãm số](https://museehue.vn/) — Muséehue – giao diện ghi Phygital Labs và Trung tâm Bảo tồn Di tích Cố đô Huế; đối chiếu 2026-12-12.

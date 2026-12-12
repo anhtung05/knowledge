@@ -61,3 +61,5 @@ knowledge/curated/vi/hue/dia-diem/chua-thien-mu/lich-su/<content-hash>.txt
 ```
 
 Upload không tự đồng bộ thư mục và không tự đưa tài liệu vào chatbot. Pipeline sẽ tạo `processed/corpus-vN/`, passage, manifest và search index rồi kiểm tra trước khi publish. Không tự tạo `processed/` bằng tay.
+
+[Mười cổ vật cung đình Huế](<curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md>): hồ sơ từng món, đối chiếu khóa ứng viên và [người kể chuyện](<curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md>). Chưa có file tham chiếu riêng; giữ xung đột nhận diện ngai, ba khóa chưa rõ và hai khóa cành vàng chưa gộp. Bản thảo không gắn ID vận hành.

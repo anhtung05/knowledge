@@ -1,0 +1,358 @@
+{
+  "scope": "co-do-hue corpus plus 10-artifact expansion and draft tour",
+  "checked_local_date": "2026-12-12",
+  "status": "pass",
+  "counts": {
+    "total_sources": 61,
+    "new_sources": 16,
+    "html_sources": 50,
+    "pdf_sources": 4,
+    "text_sources": 7,
+    "curated_documents": 39,
+    "new_curated_documents": 12,
+    "tour_markdown_documents": 17,
+    "artifact_records": 10,
+    "located_claims": 20,
+    "fictional_narrators": 4,
+    "dialogue_cases": 30,
+    "unknown_reference_keys": 3,
+    "observed_candidate_keys": 8,
+    "local_links": 311
+  },
+  "errors": [],
+  "checks": [
+    "All61 source hashes and sizes; original gzip files and existing image hashes",
+    "39 curated and17 tour document coverage; numeric citations and source URLs",
+    "Local links and YAML limited to tour context",
+    "10 artifacts,3 unknown keys, unresolved aliases and throne identity conflict",
+    "Public label snapshot independently parsed from archived HTML",
+    "30 dialogue texts and IDs match JSON,10 story files and narrator links",
+    "20 source-located statements and derived dataset hashes"
+  ],
+  "limits": [
+    "No field visit, original museum inventory or confirmed current display.",
+    "Private reference file not supplied/located; label keys are not runtime asset bindings.",
+    "Lao Dong indexed result only; Phap Luat readable tool result, not original HTML.",
+    "Draft narrators are editorial fiction, not real interviews or museum endorsement.",
+    "Sources preserved with individual reading scope; no media download or deployment."
+  ],
+  "relocation_verification": {
+    "status": "pass",
+    "destination": "curated/vi/hue/Ẩm thực",
+    "files_moved": 52,
+    "source_archives_byte_identical": 16,
+    "checked_local_links": 265,
+    "overwrites": 0,
+    "original_tracked_files_moved": 0,
+    "git_head_unchanged": true,
+    "git_index_unchanged": true,
+    "files": [
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md",
+        "before_sha256": "9d921d72de3b8b43f7c7811e295e2a8e10cc363d23c589616609b65022df029d",
+        "after_sha256": "7333d9ed4401cb8ecddd5123514a655656b3b8634cc935d832f37c0463488129"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md",
+        "before_sha256": "8d896a952d369e6b34767513d8df3d5faf263881acfcbfe59624bc2b56282760",
+        "after_sha256": "8d896a952d369e6b34767513d8df3d5faf263881acfcbfe59624bc2b56282760"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md",
+        "before_sha256": "769177d24953b38dd72b5f783cb8ca624b0876a75231161c3e087221953b0d70",
+        "after_sha256": "39a5738ddd58dc647d39d63cfc87c2d130ba738a5a26effd241c6abdfffff4be"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md",
+        "before_sha256": "01777ae207538577e0a07f84e06a829542de028d3d29a139e42e04eea32acd8a",
+        "after_sha256": "01777ae207538577e0a07f84e06a829542de028d3d29a139e42e04eea32acd8a"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md",
+        "before_sha256": "e0e8fda02d2b1a53b7f6fdf5183206e8c7565e75677a5f73242ccfc78be9804a",
+        "after_sha256": "e0e8fda02d2b1a53b7f6fdf5183206e8c7565e75677a5f73242ccfc78be9804a"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md",
+        "before_sha256": "9fff5669e0592c5898aa1c10f875cafa493d7293afe921ff502922ada5bac40f",
+        "after_sha256": "9fff5669e0592c5898aa1c10f875cafa493d7293afe921ff502922ada5bac40f"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md",
+        "before_sha256": "a451f883e46d6b8d983a5bb9bef7a20162837018bb254f10032ff25feb164592",
+        "after_sha256": "ddb2b0b2d7230a5f7035426b78e33caac3ec8f9fc42aaf51b00423d16723d147"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md",
+        "before_sha256": "6b9d0123af90ef8145536947f0df67d4828b9207608f6102338305d9f152b6aa",
+        "after_sha256": "6b9d0123af90ef8145536947f0df67d4828b9207608f6102338305d9f152b6aa"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md",
+        "before_sha256": "d4834bddb4a44428e43460ba6bad137080ac3fb2d055a8bc64744c3bb2938360",
+        "after_sha256": "d4834bddb4a44428e43460ba6bad137080ac3fb2d055a8bc64744c3bb2938360"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/sai-biet-nhan-dien-muoi-co-vat.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/sai-biet-nhan-dien-muoi-co-vat.md",
+        "before_sha256": "233e4afa8863d0c3153a7e9f2f5a6dd7e6cb9329162e150454303c26d8454fa4",
+        "after_sha256": "233e4afa8863d0c3153a7e9f2f5a6dd7e6cb9329162e150454303c26d8454fa4"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md",
+        "before_sha256": "2f7b37defb6b47911b5a37f94413a837e6cd2014e0702cbe93513b1d1a35413d",
+        "after_sha256": "2f7b37defb6b47911b5a37f94413a837e6cd2014e0702cbe93513b1d1a35413d"
+      },
+      {
+        "old": "curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md",
+        "new": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md",
+        "before_sha256": "e9de9eb336f3b309672fe46fa046bef31ca34655373b0f3a4ce65f086ea0666d",
+        "after_sha256": "3ca4779b00058950cdaddde72cd36d798b2f83c8bf32d749cfe7546db981f452"
+      },
+      {
+        "old": "raw/co-do-hue/doi-chieu-10-co-vat.json",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/doi-chieu-10-co-vat.json",
+        "before_sha256": "190fc79a46db2e23376f452b2a266eabffae4a4ddf6fac65ac2e4d1b0fd2eadd",
+        "after_sha256": "36c73abe3d80d47a5ef1ae506d26000508722512940414dc6abe481b45dd672c"
+      },
+      {
+        "old": "raw/co-do-hue/muoi-co-vat-nguon-va-doi-chieu.md",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/muoi-co-vat-nguon-va-doi-chieu.md",
+        "before_sha256": "e5bff89df546ef1b5d34430ea30564d7e8ce753f9f19c39ac74940842e089903",
+        "after_sha256": "e5bff89df546ef1b5d34430ea30564d7e8ce753f9f19c39ac74940842e089903"
+      },
+      {
+        "old": "raw/co-do-hue/nguoi-ke-chuyen-10-co-vat-provenance.json",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguoi-ke-chuyen-10-co-vat-provenance.json",
+        "before_sha256": "69d58654ac25f58ed7de54f4c9e5ef49aec1c7440f4703f4b6e184df0cdde191",
+        "after_sha256": "973deb01961ac02ec03a36b185cd7c42016daa4828731a9501ded23976bd01e7"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/bao-tang-bao-vat-luu-lac.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-bao-vat-luu-lac.html",
+        "before_sha256": "abc7dc91c2b100111fedc62a8d15087eaa0cecec54a5ce14089aca499ed96fe5",
+        "after_sha256": "abc7dc91c2b100111fedc62a8d15087eaa0cecec54a5ce14089aca499ed96fe5"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/bao-tang-hai-chau-got-ngoc.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-hai-chau-got-ngoc.html",
+        "before_sha256": "2329ea524cf0ae2ec08df2c94a1ef133de79aa92d807f359854722a48ab1b25e",
+        "after_sha256": "2329ea524cf0ae2ec08df2c94a1ef133de79aa92d807f359854722a48ab1b25e"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/bao-tang-rong-su-ky-kieu.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-rong-su-ky-kieu.html",
+        "before_sha256": "ff86b8b4ae3284638445972c6d29e5818bd1d282eca07eddcd994617711faa33",
+        "after_sha256": "ff86b8b4ae3284638445972c6d29e5818bd1d282eca07eddcd994617711faa33"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/bao-tang-su-that-canh-vang.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-su-that-canh-vang.html",
+        "before_sha256": "9289ac7d37c7fb0e1f794ec620aca923fb674daa3dff0679958d0d3472e8db48",
+        "after_sha256": "9289ac7d37c7fb0e1f794ec620aca923fb674daa3dff0679958d0d3472e8db48"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/dsvh-bao-vat-dot-13.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/dsvh-bao-vat-dot-13.html",
+        "before_sha256": "d67be5775db8e094e0935b5f2c7b8c3b1c66257cdd637270ea6cba0a3cd5b70a",
+        "after_sha256": "d67be5775db8e094e0935b5f2c7b8c3b1c66257cdd637270ea6cba0a3cd5b70a"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/gac-bao-vat-hoang-cung.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/gac-bao-vat-hoang-cung.html",
+        "before_sha256": "853bb2ced97943738e36bf07ec567ef407f579417338f3a788994d6aa47cecda",
+        "after_sha256": "853bb2ced97943738e36bf07ec567ef407f579417338f3a788994d6aa47cecda"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/htv-tu-huan-luc.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/htv-tu-huan-luc.html",
+        "before_sha256": "33e2e9fbeecf88b128c1ebf2f3aee0b6c556981aeffa96b79619b81a68299f50",
+        "after_sha256": "33e2e9fbeecf88b128c1ebf2f3aee0b6c556981aeffa96b79619b81a68299f50"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/khamphahue-phap-lam.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/khamphahue-phap-lam.html",
+        "before_sha256": "e03acb7ca3e7fc466511ef1ff0747a7b515139bbcfcec4b61b58b7a52c9b3d70",
+        "after_sha256": "e03acb7ca3e7fc466511ef1ff0747a7b515139bbcfcec4b61b58b7a52c9b3d70"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/laodong-trien-lam-so-2024.index.txt",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/laodong-trien-lam-so-2024.index.txt",
+        "before_sha256": "8b367d59fe47bed4fbee73f60587ef133f4f4565c93aa5042a12571bfd8b837e",
+        "after_sha256": "8b367d59fe47bed4fbee73f60587ef133f4f4565c93aa5042a12571bfd8b837e"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/museehue-trang-chu.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/museehue-trang-chu.html",
+        "before_sha256": "a323e248ebfa557a42479122918425e19f4baf856a0c452d9c895f40bf28181d",
+        "after_sha256": "a323e248ebfa557a42479122918425e19f4baf856a0c452d9c895f40bf28181d"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/nhandan-cua-toan-cau-2024.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/nhandan-cua-toan-cau-2024.html",
+        "before_sha256": "80e9927d3c3309250870917c876426f3f0e2d148f78d4e36781983d88a236096",
+        "after_sha256": "80e9927d3c3309250870917c876426f3f0e2d148f78d4e36781983d88a236096"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/phapluat-cuu-long-2005.readable.txt",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/phapluat-cuu-long-2005.readable.txt",
+        "before_sha256": "07b576f63f4564e45b6d75361906bbd8ed505bada492c712525f663a94af9cc0",
+        "after_sha256": "07b576f63f4564e45b6d75361906bbd8ed505bada492c712525f663a94af9cc0"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/thu-vien-tu-huan-luc.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/thu-vien-tu-huan-luc.html",
+        "before_sha256": "18c0783a0a5b1e4554a4df637870747c283e81c4310b4493f1365572d9da6ffd",
+        "after_sha256": "18c0783a0a5b1e4554a4df637870747c283e81c4310b4493f1365572d9da6ffd"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/tuoitre-hon-tet-2005.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/tuoitre-hon-tet-2005.html",
+        "before_sha256": "5e8449dd9282f15612b06b0bc5b92fe43fbc835faf5cc8e39401c7994d3740a0",
+        "after_sha256": "5e8449dd9282f15612b06b0bc5b92fe43fbc835faf5cc8e39401c7994d3740a0"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/tuoitre-muoi-co-vat.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/tuoitre-muoi-co-vat.html",
+        "before_sha256": "5ac35439b51a65327327a41ee115507bbf9ddfb04eb2a58685223a430632f075",
+        "after_sha256": "5ac35439b51a65327327a41ee115507bbf9ddfb04eb2a58685223a430632f075"
+      },
+      {
+        "old": "raw/co-do-hue/nguon/vnexpress-phu-dieu-2025.html",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/vnexpress-phu-dieu-2025.html",
+        "before_sha256": "3bdb738858dccbc0eb8e26febb8acf9e463f25b3c5301d9f376350b3a565a73b",
+        "after_sha256": "3bdb738858dccbc0eb8e26febb8acf9e463f25b3c5301d9f376350b3a565a73b"
+      },
+      {
+        "old": "raw/co-do-hue/nhan-cong-khai-museehue.json",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nhan-cong-khai-museehue.json",
+        "before_sha256": "e21447c4d5ed787dc5da3cc467f4ea4d6f0273a1f1f6f1f6d8372d73f621eabe",
+        "after_sha256": "e21447c4d5ed787dc5da3cc467f4ea4d6f0273a1f1f6f1f6d8372d73f621eabe"
+      },
+      {
+        "old": "raw/co-do-hue/so-phat-bieu-10-co-vat.json",
+        "new": "curated/vi/hue/Ẩm thực/raw/co-do-hue/so-phat-bieu-10-co-vat.json",
+        "before_sha256": "26ae9d355eb72b712d9f2f2c34cfcdbc1e57e8ef1c5ad5b2062b09a0cac14ea7",
+        "after_sha256": "26ae9d355eb72b712d9f2f2c34cfcdbc1e57e8ef1c5ad5b2062b09a0cac14ea7"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/doi-thoai.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/doi-thoai.md",
+        "before_sha256": "e831573b1362710457776114931272a8e38bcb207a5686c024a103a55a94318f",
+        "after_sha256": "e831573b1362710457776114931272a8e38bcb207a5686c024a103a55a94318f"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/bo-xam-huong.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/bo-xam-huong.md",
+        "before_sha256": "a0c3a0cdac44acfcf7692ed8a63fb484cbb578fa033f0cd4750810dc6537e7c1",
+        "after_sha256": "a0c3a0cdac44acfcf7692ed8a63fb484cbb578fa033f0cd4750810dc6537e7c1"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/chau-canh-vang-la-ngoc.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/chau-canh-vang-la-ngoc.md",
+        "before_sha256": "2c91b7a0ccf294225997fdc54b07bbbe9fb0c411b52fa960e1d9a59255b0ee28",
+        "after_sha256": "2c91b7a0ccf294225997fdc54b07bbbe9fb0c411b52fa960e1d9a59255b0ee28"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/coi-tho-bang-bac.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/coi-tho-bang-bac.md",
+        "before_sha256": "1694c9202a64e6f4430559e07ee6c762eb08e5eb9abbfce8717c27a4a8700756",
+        "after_sha256": "1694c9202a64e6f4430559e07ee6c762eb08e5eb9abbfce8717c27a4a8700756"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/doi-hia.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/doi-hia.md",
+        "before_sha256": "56a56be3540381bfc062bab9d911b7129fed72fda0ba6d4731721a1cfab762f2",
+        "after_sha256": "56a56be3540381bfc062bab9d911b7129fed72fda0ba6d4731721a1cfab762f2"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/kieu-vua.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/kieu-vua.md",
+        "before_sha256": "fe4d37d372762e01e1ea75e3bd1d2e0b181b47a3be88ad9ca0fdf9f64a4844f1",
+        "after_sha256": "fe4d37d372762e01e1ea75e3bd1d2e0b181b47a3be88ad9ca0fdf9f64a4844f1"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/ngai-hoang-de.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/ngai-hoang-de.md",
+        "before_sha256": "2c0e2ea99267fec56644026488ce296e639ccad7c7bd675db67e3c5b50608e30",
+        "after_sha256": "2c0e2ea99267fec56644026488ce296e639ccad7c7bd675db67e3c5b50608e30"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/phu-dieu-thoi-minh-mang.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/phu-dieu-thoi-minh-mang.md",
+        "before_sha256": "8152ee7f1f72f8e7c8bfebff1c22e9c146f86e424d1b6ebf81b5a216953b0465",
+        "after_sha256": "8152ee7f1f72f8e7c8bfebff1c22e9c146f86e424d1b6ebf81b5a216953b0465"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/qua-cau-cuu-long.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/qua-cau-cuu-long.md",
+        "before_sha256": "80923c10d4a056a4e3b073d852b8cf444e85773efe0a2214fa80a897ca849239",
+        "after_sha256": "80923c10d4a056a4e3b073d852b8cf444e85773efe0a2214fa80a897ca849239"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/thu-but-tu-huan-luc.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/thu-but-tu-huan-luc.md",
+        "before_sha256": "9a081fe286075ab2694bd456189cef3ac2838d26e20e93c528665c4d40585703",
+        "after_sha256": "9a081fe286075ab2694bd456189cef3ac2838d26e20e93c528665c4d40585703"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/to-su-ky-kieu.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/to-su-ky-kieu.md",
+        "before_sha256": "d12e221641eba3ec5f56bda95b52ff1f23bde24ad1d9a161fa5db18deff2b634",
+        "after_sha256": "d12e221641eba3ec5f56bda95b52ff1f23bde24ad1d9a161fa5db18deff2b634"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-chu.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-chu.md",
+        "before_sha256": "2b086e75a52948b53fc90300b02c67cf669cf82cd8cad3466a57bbf61057c827",
+        "after_sha256": "2b086e75a52948b53fc90300b02c67cf669cf82cd8cad3466a57bbf61057c827"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-do-vat.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-do-vat.md",
+        "before_sha256": "142780158936508688d492e6378d057d067a3436dbea2fc5551a765837bcf24f",
+        "after_sha256": "142780158936508688d492e6378d057d067a3436dbea2fc5551a765837bcf24f"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-ho-so.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-ho-so.md",
+        "before_sha256": "855d68bc895e3756a34353cebbbe8ddc14a0e13527ba12cbe8e06907c883e867",
+        "after_sha256": "855d68bc895e3756a34353cebbbe8ddc14a0e13527ba12cbe8e06907c883e867"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-hoa-van.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-hoa-van.md",
+        "before_sha256": "be6353d9ed42af61e92b5c93282c3d068625320a151dcaf42b4e53a1a825ac8c",
+        "after_sha256": "be6353d9ed42af61e92b5c93282c3d068625320a151dcaf42b4e53a1a825ac8c"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.json",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.json",
+        "before_sha256": "9291fb6abef52c5d4672d85fc9e2ee7b0c49844c06c9224b1475259e51a09114",
+        "after_sha256": "98056be01e13ffd7280679976e8975465fc8680d7c4059e0bc39b61dfb65f065"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.md",
+        "before_sha256": "90131de4624c438cad637982da44999a2202d9c88029033e3d4acc717d4ddf4d",
+        "after_sha256": "90131de4624c438cad637982da44999a2202d9c88029033e3d4acc717d4ddf4d"
+      },
+      {
+        "old": "tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md",
+        "new": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md",
+        "before_sha256": "60c1cfd707d3c9d61e4e921d9170d2682f320af65c9273cbdf15b4b530d2fc46",
+        "after_sha256": "60c1cfd707d3c9d61e4e921d9170d2682f320af65c9273cbdf15b4b530d2fc46"
+      }
+    ]
+  }
+}

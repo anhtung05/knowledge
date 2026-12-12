@@ -1,7 +1,7 @@
 {
   "collection": "Cố đô Huế — Quần thể di tích, cổ vật và tư vấn tìm hiểu",
-  "retrieved_local_date": "2026-12-07",
-  "scope": "45 nguồn: 36 HTML, 4 PDF (78, 8, 7 và 7 trang), 5 bản trích văn bản ghi rõ phương pháp; 3 ảnh tham chiếu lưu riêng, không tính nguồn bài độc lập. 27 bài curated, trong đó 19 bài cổ vật. Đợt minh văn thêm 6 nguồn, bảng đối chiếu từng trường hợp/nhóm mũ áo, ấn, nghiên, đồ thư phòng và trà–trầu; giữ nguyên giới hạn mã, cách đọc khác nhau và nơi lưu giữ. Chưa upload, publish hoặc ingestion.",
+  "retrieved_local_date": "2026-12-12",
+  "scope": "63 nguồn;50 bài curated;27 bài tour. Nhóm đồ dùng ẩm thực bổ sung11 bài từ9 hàng bảng người dùng,9 lời dẫn và27 đối thoại; tổng4 vai/57 đối thoại. Nhóm10 định danh và9 bản mô tả chưa gộp thành19 vật độc lập. Các bản nguồn cũ được giữ nguyên; chưa triển khai hoặc commit.",
   "path_conventions": "local_file và transport_original.file tính từ raw/co-do-hue; curated_documents.file tính từ gốc repository. null/unknown là chưa xác minh. published_date khác event_date/document_year và ngày thu thập.",
   "sources": [
     {
@@ -17,14 +17,21 @@
       "acquisition_method": "Selected passages from read_web_page full-content result; not a complete webpage or original HTTP response",
       "access_note": "Local HTTP requests received 403; read_web_page returned readable content. Exact tool fetch/archival instant not retained; date is known.",
       "local_file": "nguon/unesco-quan-the.txt",
-      "bytes": 3487,
-      "sha256": "d25b264ea8b6c08f3b4730009178ef217e8ab8f51867be72c1a60be8329c587c",
+      "bytes": 3524,
+      "sha256": "c2900266a190836d94319848e1f4cb0716ccdfd2bd39a988d38df90cec413aed",
       "citation_number": 1,
       "author_or_organization": "UNESCO World Heritage Centre",
       "published_date": null,
       "published_date_precision": "unknown",
       "retrieved_local_date": "2026-12-07",
-      "use_and_limitations": "Trang mô tả và OUV. Chỉ giữ trích văn bản, không HTML; nội dung quản lý có bối cảnh lịch sử, không phải toàn bộ được cập nhật năm 2026."
+      "use_and_limitations": "Trang mô tả và OUV. Chỉ giữ trích văn bản, không HTML; nội dung quản lý có bối cảnh lịch sử, không phải toàn bộ được cập nhật năm 2026.",
+      "archival_lf_record": {
+        "bytes": 3487,
+        "sha256": "d25b264ea8b6c08f3b4730009178ef217e8ab8f51867be72c1a60be8329c587c",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "unesco-bao-cao-chu-ky",
@@ -267,8 +274,8 @@
         "sha256": "04f3fdc31a99b83f69e9e20fcd67e1aaa356883ce15418148920e104dd62f08d"
       },
       "local_file": "nguon/tien-phong-bau-vat-2015.html",
-      "bytes": 146234,
-      "sha256": "e6e42ad1238284e3dabd945ec5856371f7bd388a1a13d3c262547b043fa759bd",
+      "bytes": 146332,
+      "sha256": "9d18ff2f3ad272578a725948e1ebbc38a1e27f65251f0ab9f289ce53e5cf0d43",
       "archive_format": "html_response",
       "acquisition_method": "urllib.request; response bytes retained; gzip decoded only when declared",
       "title": "'Điểm danh' những báu vật cung đình còn lại ở cố đô Huế",
@@ -277,7 +284,14 @@
       "published_date": "2015-12-08",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
-      "use_and_limitations": "Bản đăng lại dẫn Huỳnh Thị Anh Vân. Số 13.000 và danh hiệu thuộc năm 2015; không dùng thay kiểm kê hiện tại. Bài trước thời điểm công nhận ngai cuối tháng 12/2015."
+      "use_and_limitations": "Bản đăng lại dẫn Huỳnh Thị Anh Vân. Số 13.000 và danh hiệu thuộc năm 2015; không dùng thay kiểm kê hiện tại. Bài trước thời điểm công nhận ngai cuối tháng 12/2015.",
+      "archival_lf_record": {
+        "bytes": 146234,
+        "sha256": "e6e42ad1238284e3dabd945ec5856371f7bd388a1a13d3c262547b043fa759bd",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "dantri-bao-quan-2024",
@@ -439,15 +453,22 @@
       "acquisition_method": "Selected passages from read_web_page full-content result; not a complete webpage or original HTTP response",
       "access_note": "Local HTTP requests received 403; read_web_page returned readable content. Exact tool fetch/archival instant not retained; date is known.",
       "local_file": "nguon/unesco-quyet-dinh-1993.txt",
-      "bytes": 1148,
-      "sha256": "ad45e83beeffe05b8a5eb9b682e3ce9e9cef4fe4489c463a2ebabc67e3af6b39",
+      "bytes": 1170,
+      "sha256": "42110f7bf5ab9d0141eb6efc529b55fcab40fa93c1ca304e03c09be95c78287f",
       "citation_number": 20,
       "author_or_organization": "UNESCO World Heritage Committee / World Heritage Centre",
       "published_date": null,
       "published_date_precision": "unknown",
       "retrieved_local_date": "2026-12-07",
       "use_and_limitations": "Quyết định 17 COM XI năm 1993 ghi C(iv), điều kiện hiệu lực và thư 9/12. Ngày đăng web chưa xác minh. Chỉ giữ trích văn bản từ công cụ đọc web, không phải HTML gốc.",
-      "document_year": "1993"
+      "document_year": "1993",
+      "archival_lf_record": {
+        "bytes": 1148,
+        "sha256": "ad45e83beeffe05b8a5eb9b682e3ce9e9cef4fe4489c463a2ebabc67e3af6b39",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "vtc-bau-vat-2023",
@@ -482,14 +503,21 @@
       "archive_format": "html_response",
       "acquisition_method": "urllib.request; response bytes retained; gzip decoded only when declared",
       "local_file": "nguon/vnexpress-co-vat-2022.html",
-      "bytes": 320776,
-      "sha256": "a4dad33b26c01d838f11d5bb2b8e8f06024d741076d71a7191b3fd30d92b8d4f",
+      "bytes": 322450,
+      "sha256": "79123f933f03b4ae95f54aff20b2a81d9c357993d9a589eb4ab513be9dae4b65",
       "citation_number": 22,
       "author_or_organization": "Võ Thạnh / VnExpress",
       "published_date": "2022-11-21",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
-      "use_and_limitations": "Bài ảnh: long sàng, trấn phong Ưng Chuẩn, súng điểu thương, bản phục chế trang phục. Không có phát biểu chuyên gia nêu tên. Không dùng câu gán quyết định 1927 cho Khải Định; số 33 và tổng hiện vật không phải kiểm kê hiện tại."
+      "use_and_limitations": "Bài ảnh: long sàng, trấn phong Ưng Chuẩn, súng điểu thương, bản phục chế trang phục. Không có phát biểu chuyên gia nêu tên. Không dùng câu gán quyết định 1927 cho Khải Định; số 33 và tổng hiện vật không phải kiểm kê hiện tại.",
+      "archival_lf_record": {
+        "bytes": 320776,
+        "sha256": "a4dad33b26c01d838f11d5bb2b8e8f06024d741076d71a7191b3fd30d92b8d4f",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "vietnamnet-hoi-huong-2021",
@@ -550,15 +578,22 @@
       "archive_format": "selected_text_excerpt",
       "acquisition_method": "Selected passages from read_web_page full-content result; not a complete webpage or original HTTP response",
       "local_file": "nguon/lao-dong-mu-quan-2022.txt",
-      "bytes": 3495,
-      "sha256": "ae0dadb6ff47643043a49565775160dee8f8e306a04ac9f1cf769aefc711aeb0",
+      "bytes": 3524,
+      "sha256": "9ce8dedf6b3b8fdf7733f20d275ea2ad7322a5a59181515d7b0e4f9d80fe960a",
       "citation_number": 25,
       "author_or_organization": "Tường Minh / Lao Động",
       "published_date": "2022-04-16",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
       "use_and_limitations": "Trần Đức Anh Sơn nhận xét độ nguyên vẹn mũ; Vũ Kim Lộc diễn giải giao long và đối sánh ảnh. So sánh Bùi Bằng Đoàn không xác định chủ nhân. Áo được bài nhận định cung tần bậc 3, khá hoàn chỉnh; cần giữ khác biệt với VnExpress cùng đợt.",
-      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known."
+      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known.",
+      "archival_lf_record": {
+        "bytes": 3495,
+        "sha256": "ae0dadb6ff47643043a49565775160dee8f8e306a04ac9f1cf769aefc711aeb0",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "vnexpress-mu-ao-2022",
@@ -572,14 +607,21 @@
       "archive_format": "html_response",
       "acquisition_method": "urllib.request; response bytes retained; gzip decoded only when declared",
       "local_file": "nguon/vnexpress-mu-ao-2022.html",
-      "bytes": 290247,
-      "sha256": "d21a928488533c78141d602989d0fac458eba7140c8f63285f0e51f8d078b4cd",
+      "bytes": 291762,
+      "sha256": "b50e8639aaae31cee61d37b40dd4e63d012f51b30538ca1b8bc67162838a76f2",
       "citation_number": 26,
       "author_or_organization": "Võ Thạnh / VnExpress",
       "published_date": "2022-04-17",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
-      "use_and_limitations": "Mô tả màu và tình trạng áo có dè dặt; dẫn Nguyễn Văn Phương và Hoàng Việt Trung. Mức 160.000 euro của áo là lời Hoàng Việt Trung được bài dẫn, bài tự ghi không thấy thông tin áo trên website đấu giá. Chưa có biên bản thẩm định gốc."
+      "use_and_limitations": "Mô tả màu và tình trạng áo có dè dặt; dẫn Nguyễn Văn Phương và Hoàng Việt Trung. Mức 160.000 euro của áo là lời Hoàng Việt Trung được bài dẫn, bài tự ghi không thấy thông tin áo trên website đấu giá. Chưa có biên bản thẩm định gốc.",
+      "archival_lf_record": {
+        "bytes": 290247,
+        "sha256": "d21a928488533c78141d602989d0fac458eba7140c8f63285f0e51f8d078b4cd",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "du-lich-co-vat-cham-2016",
@@ -593,15 +635,22 @@
       "archive_format": "selected_text_excerpt",
       "acquisition_method": "Selected passages from read_web_page full-content result; not a complete webpage or original HTTP response",
       "local_file": "nguon/du-lich-co-vat-cham-2016.txt",
-      "bytes": 2902,
-      "sha256": "ea0982ff53c6dd8275ae25e8fc25f352b0b160a08ad4b7d9b676e8d0e163d1aa",
+      "bytes": 2919,
+      "sha256": "f78a88f13d95b08d9b0ef9ea1afd465656147a80e82860eb0032dea3ea0edfde",
       "citation_number": 27,
       "author_or_organization": "Cổng thông tin du lịch, ghi nguồn Báo Nhân dân; chưa xác minh tên tác giả gốc",
       "published_date": "2016-11-24",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
       "use_and_limitations": "Bản đăng lại dẫn Trần Kỳ Phương; gần 30 món trưng bày trong sưu tập 86 món năm 2016, không tổng hiện tại. Không có danh sách mã từng tượng; giờ mở 2016 không áp dụng hiện nay.",
-      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known."
+      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known.",
+      "archival_lf_record": {
+        "bytes": 2902,
+        "sha256": "ea0982ff53c6dd8275ae25e8fc25f352b0b160a08ad4b7d9b676e8d0e163d1aa",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "bao-tang-su-phuong-tay-2010",
@@ -636,15 +685,22 @@
       "archive_format": "selected_text_excerpt",
       "acquisition_method": "Selected passages from read_web_page full-content result; not a complete webpage or original HTTP response",
       "local_file": "nguon/lao-dong-hoi-huong-2022.txt",
-      "bytes": 3440,
-      "sha256": "5cde43b12ade2494611659145e315734285a96d7fdc2201f5690912f2c2842a7",
+      "bytes": 3463,
+      "sha256": "02f1a019cafefb2fae6d0c91743e22da9d7b4186537560099666876b5855fcb8",
       "citation_number": 29,
       "author_or_organization": "Tường Minh / Lao Động",
       "published_date": "2022-04-17",
       "published_date_precision": "day",
       "retrieved_local_date": "2026-12-07",
       "use_and_limitations": "Phan Thanh Hải nhận định huy động nguồn lực ngoài ngân sách; Trần Đức Anh Sơn nêu kinh nghiệm quốc tế. Không dùng làm văn bản chính sách thuế hoặc tư vấn nhập khẩu hiện hành. Cụm ngày mai 17.4 không khớp ngày đăng: xác nhận lễ bằng nguồn 24/26.",
-      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known."
+      "access_note": "Direct local HTTP 200 returned only a JS cookie/reload challenge (Lao Động) or JS application shell (tourism), without article text. Exact tool archival instant unknown; retrieval date known.",
+      "archival_lf_record": {
+        "bytes": 3440,
+        "sha256": "5cde43b12ade2494611659145e315734285a96d7fdc2201f5690912f2c2842a7",
+        "normalization": "CRLF to LF only",
+        "verified_exact_match": true
+      },
+      "byte_representation_note": "Existing working-tree file has CRLF; CRLF-to-LF normalization matches prior manifest hash exactly. Current bytes and SHA256 below describe untouched working-tree file; prior archival LF hash retained separately. No raw source bytes modified in this task."
     },
     {
       "id": "bao-tang-trang-phuc-2015",
@@ -985,6 +1041,763 @@
       "published_date_precision": "year",
       "use_and_limitations": "Số 1 (50), 2015, 7 trang in 57–63; đối chiếu nghiên, ngọc tỷ, thư phòng, đồ trà–trầu. Ngày duyệt 19/01/2015 không phải ngày xuất bản. Không tự đồng nhất phiến Ngự diên văn bảo khác màu/đồ án với nguồn 35; không kế thừa lỗi Minh Mệnh 6 (1835) và địa danh chưa khảo chứng.",
       "pages": 7
+    },
+    {
+      "id": "nhandan-cua-toan-cau-2024",
+      "citation_number": 46,
+      "title": "Cánh cửa toàn cầu cho cổ vật triều Nguyễn",
+      "url": "https://nhandan.vn/canh-cua-toan-cau-cho-co-vat-trieu-nguyen-post812583.html",
+      "final_url": "https://nhandan.vn/canh-cua-toan-cau-cho-co-vat-trieu-nguyen-post812583.html",
+      "archived_at_utc": "2026-12-12T12:32:35.791497+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/nhandan-cua-toan-cau-2024.html",
+      "bytes": 64037,
+      "sha256": "80e9927d3c3309250870917c876426f3f0e2d148f78d4e36781983d88a236096",
+      "published_date": "2024-06-04",
+      "published_date_precision": "day",
+      "author_or_organization": "Tuấn Hiệp – Báo Nhân Dân/Thời Nay",
+      "use_and_limitations": "Bối cảnh định danh 2024, dự kiến mở rộng không phải kết quả hiện hành. Nội dung bài và nhãn không thay hồ sơ kiểm kê.",
+      "html_metadata": {
+        "description": "Để định danh số và đưa cổ vật triều Nguyễn lên trưng bày ở không gian số là cả quá trình làm việc nhọc nhằn áp dụng công nghệ vào bảo tồn di sản của tiền nhân.",
+        "null": "2024-06-04T22:17:38+07:00",
+        "revisit-after": "1 days",
+        "viewport": "width=device-width, initial-scale=1",
+        "format-detection": "address=no",
+        "mobile-web-app-capable": "yes",
+        "apple-mobile-web-app-status-bar-style": "black",
+        "apple-mobile-web-app-title": "Báo Nhân Dân điện tử",
+        "referrer": "no-referrer-when-downgrade",
+        "msvalidate.01": "15453C7AE8174F674FF6A2D5FD846E1B",
+        "author": "Báo Nhân Dân điện tử",
+        "copyright": "Copyright © 2026 by Báo Nhân Dân điện tử",
+        "RATING": "GENERAL",
+        "GENERATOR": "Báo Nhân Dân điện tử",
+        "source": "Báo Nhân Dân điện tử",
+        "medium": "news",
+        "robots": "index, follow, max-image-preview:large",
+        "GOOGLEBOT": "index, follow, max-image-preview:large",
+        "og:site_name": "Báo Nhân Dân điện tử",
+        "og:rich_attachment": "true",
+        "og:type": "article",
+        "og:url": "https://nhandan.vn/canh-cua-toan-cau-cho-co-vat-trieu-nguyen-post812583.html",
+        "og:image": "https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-N-aOWj8wihIwVjITpin9sOslTGxWewXXtPzIbf6ZE3ofjFHWAbNWyrBY2MmLuoVig/121-7641.jpg.webp",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:title": "Cánh cửa toàn cầu cho cổ vật triều Nguyễn",
+        "og:description": "Để định danh số và đưa cổ vật triều Nguyễn lên trưng bày ở không gian số là cả quá trình làm việc nhọc nhằn áp dụng công nghệ vào bảo tồn di sản của tiền nhân.",
+        "twitter:url": "https://nhandan.vn/canh-cua-toan-cau-cho-co-vat-trieu-nguyen-post812583.html",
+        "twitter:title": "Cánh cửa toàn cầu cho cổ vật triều Nguyễn",
+        "twitter:description": "Để định danh số và đưa cổ vật triều Nguyễn lên trưng bày ở không gian số là cả quá trình làm việc nhọc nhằn áp dụng công nghệ vào bảo tồn di sản của tiền nhân.",
+        "twitter:image": "https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-N-aOWj8wihIwVjITpin9sOslTGxWewXXtPzIbf6ZE3ofjFHWAbNWyrBY2MmLuoVig/121-7641.jpg.webp",
+        "twitter:site": "@Báo Nhân Dân điện tử",
+        "twitter:creator": "@Báo Nhân Dân điện tử",
+        "article:publisher": "https://www.facebook.com/nhandandientutiengviet",
+        "article:section": "Văn hóa - Văn nghệ,Thời Nay",
+        "article:published_time": "2024-06-04T22:17:38+07:00",
+        "article:modified_time": "2024-06-04T22:17:38+07:00"
+      },
+      "review_scope": "Bối cảnh định danh 2024, dự kiến mở rộng không phải kết quả hiện hành. Nội dung bài và nhãn không thay hồ sơ kiểm kê.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "tuoitre-muoi-co-vat",
+      "citation_number": 47,
+      "title": "Mục sở thị 10 cổ vật triều Nguyễn được định danh số",
+      "url": "https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm",
+      "final_url": "https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm",
+      "archived_at_utc": "2026-12-12T12:32:35.421112+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/tuoitre-muoi-co-vat.html",
+      "bytes": 232139,
+      "sha256": "5ac35439b51a65327327a41ee115507bbf9ddfb04eb2a58685223a430632f075",
+      "published_date": "2024-06-05",
+      "published_date_precision": "day",
+      "author_or_organization": "Tuổi Trẻ – Du lịch TP.HCM; chưa xác nhận tên cá nhân tác giả",
+      "use_and_limitations": "Đọc chú thích 10 món; các miêu tả biểu tượng và quy định chung khác giám định từng hiện vật. Giữ lỗi mốc 1840 ở nhãn tô, không dùng làm kết thúc triều Minh Mạng.",
+      "html_metadata": {
+        "null": "General",
+        "viewport": "width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=1",
+        "google-site-verification": "tHidnQVmKnUaqOCHbFr1uG-FxOHKJ_2CmTJZ60mPikA",
+        "description": "10 cổ vật được định danh trong đợt đầu này gồm các cổ vật tiêu biểu của vua, quan nhà Nguyễn với ngai vua, kiệu vua, quả cầu cửu long sơn thếp, đôi hia thêu rồng mây, chậu Cành vàng lá ngọc, tô sứ ký kiểu thời vua Minh Mạng, cơi thờ bằng bạc, bức phù điêu chạm khắc cảnh đẹp, bộ xăm hường, thủ bút Từ Huấn Lục.",
+        "og:title": "‘Mục sở thị’ 10 cổ vật triều Nguyễn được định danh số",
+        "og:description": "10 cổ vật được định danh trong đợt đầu này gồm các cổ vật tiêu biểu của vua, quan nhà Nguyễn với ngai vua, kiệu vua, quả cầu cửu long sơn thếp, đôi hia thêu rồng mây, chậu Cành vàng lá ngọc, tô sứ ký kiểu thời vua Minh Mạng, cơi thờ bằng bạc, bức phù điêu chạm khắc cảnh đẹp, bộ xăm hường, thủ bút Từ Huấn Lục.",
+        "revisit-after": "1 days",
+        "author": "TUOI TRE ONLINE",
+        "copyright": "Copyright © 2026 by TUOITRE.VN",
+        "distribution": "Global",
+        "GENERATOR": "https://tuoitre.vn",
+        "RATING": "GENERAL",
+        "Language": "vi",
+        "Googlebot": "index,follow",
+        "Googlebot-News": "index,follow",
+        "robots": "index,follow,all",
+        "og:type": "website",
+        "og:site_name": "TUOI TRE ONLINE",
+        "og:rich_attachment": "true",
+        "article:publisher": "https://www.facebook.com/baotuoitre",
+        "og:url": "https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm",
+        "og:image": "https://cdn2.tuoitre.vn/tcdulichtphcm/media/upload/2-2024/images/2024-06-05/1717548880-thumbnail-width750height563.jpg",
+        "twitter:image": "https://cdn2.tuoitre.vn/tcdulichtphcm/media/upload/2-2024/images/2024-06-05/1717548880-thumbnail-width750height563.jpg",
+        "og:image:type": "image/jpg",
+        "twitter:card": "summary_large_image",
+        "og:image:width": "600",
+        "og:image:height": "315",
+        "og:locale": "vi_VN",
+        "og:locale:alternate": "vi_VN",
+        "article:published_time": "2024-06-05T11:49:00+07:00",
+        "article:modified_time": "2024-06-05T11:49:00+07:00",
+        "fb:app_id": "769128874330419",
+        "fb:pages": "214610578564918",
+        "MobileOptimized": "100",
+        "apple-mobile-web-app-capable": "yes",
+        "apple-touch-fullscreen": "yes",
+        "format-detection": "address=no"
+      },
+      "review_scope": "Đọc chú thích 10 món; các miêu tả biểu tượng và quy định chung khác giám định từng hiện vật. Giữ lỗi mốc 1840 ở nhãn tô, không dùng làm kết thúc triều Minh Mạng.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "laodong-trien-lam-so-2024",
+      "citation_number": 48,
+      "title": "Chiêm ngưỡng 10 hiện vật quý trong triển lãm số ở Huế",
+      "url": "https://laodong.vn/du-lich/media/chiem-nguong-10-hien-vat-quy-trong-trien-lam-so-o-hue-1426259.html",
+      "final_url": "https://laodong.vn/du-lich/media/chiem-nguong-10-hien-vat-quy-trong-trien-lam-so-o-hue-1426259.html",
+      "archived_at_utc": "2026-12-12T12:32:35.171224+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": null,
+      "content_type": "text/plain; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "indexed_search_excerpt",
+      "acquisition_method": "Actual web search result retained; only target result used",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/laodong-trien-lam-so-2024.index.txt",
+      "bytes": 14673,
+      "sha256": "8b367d59fe47bed4fbee73f60587ef133f4f4565c93aa5042a12571bfd8b837e",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "Báo Lao Động; chưa xác nhận tác giả/ngày gốc",
+      "use_and_limitations": "Chỉ lưu kết quả chỉ mục của bài đích; HTTP nhận trang JavaScript cookie challenge, không toàn văn bài. Không dùng cho số đo hoặc nhận diện chi tiết.",
+      "html_metadata": {},
+      "original_http_attempt": {
+        "status": 200,
+        "content": "177-byte JavaScript cookie challenge; not article"
+      },
+      "review_scope": "Chỉ lưu kết quả chỉ mục của bài đích; HTTP nhận trang JavaScript cookie challenge, không toàn văn bài. Không dùng cho số đo hoặc nhận diện chi tiết.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "gac-bao-vat-hoang-cung",
+      "citation_number": 49,
+      "title": "Bảo vật và Cổ vật Hoàng cung",
+      "url": "https://artsandculture.google.com/story/5wXB0ube9-kKJw?hl=vi",
+      "final_url": "https://artsandculture.google.com/story/5wXB0ube9-kKJw?hl=vi",
+      "archived_at_utc": "2026-12-12T12:32:36.662552+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/gac-bao-vat-hoang-cung.html",
+      "bytes": 1292603,
+      "sha256": "853bb2ced97943738e36bf07ec567ef407f579417338f3a788994d6aa47cecda",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "Google Arts & Culture; trang ghi By Sở Du lịch Quảng Bình và Thua Thien Hue Province Department of Tourism; ảnh Trần Tuấn Việt",
+      "use_and_limitations": "Bài trưng bày số tổng hợp. Giữ nguyên cách ghi đơn vị cung cấp; không coi mọi ảnh trong bài là 10 món thí điểm. Mai trắng và lựu có mô tả, số đo khác với bài 2010.",
+      "html_metadata": {
+        "viewport": "initial-scale=1, width=device-width, user-scalable=no, shrink-to-fit=no",
+        "apple-itunes-app": "app-id=1050970557",
+        "apple-mobile-web-app-title": "Google Arts & Culture",
+        "application-name": "Google Arts & Culture",
+        "google": "notranslate",
+        "mobile-web-app-capable": "yes",
+        "theme-color": "#ffffff",
+        "description": "Khám phá các cổ vật tại Bảo tàng Cổ vật Cung đình Huế và Bảo tàng Mỹ thuật Cung đình Huế",
+        "og:title": "Bảo vật và Cổ vật Hoàng cung - Google Arts & Culture",
+        "og:description": "Khám phá các cổ vật tại Bảo tàng Cổ vật Cung đình Huế và Bảo tàng Mỹ thuật Cung đình Huế",
+        "og:image": "https://lh3.googleusercontent.com/ci/AL18g_Qa6LDL1VRPgKqLomi5bshKyjxkWidr9ItQc1x0GGdK4P9SmsLkMkBtf6pwsc8UAC2h7axEpLw",
+        "og:locale": "vi",
+        "og:url": "https://artsandculture.google.com/story/bảo-vật-và-cổ-vật-hoàng-cung/5wXB0ube9-kKJw",
+        "og:site_name": "Google Arts & Culture",
+        "og:type": "article",
+        "twitter:card": "summary_large_image",
+        "twitter:site": "@googlearts",
+        "google-site-verification": "Q1TlbIC_aeCIkZ1iFw7ub4WEnHrN9jmy46YFLxxs7n0"
+      },
+      "review_scope": "Bài trưng bày số tổng hợp. Giữ nguyên cách ghi đơn vị cung cấp; không coi mọi ảnh trong bài là 10 món thí điểm. Mai trắng và lựu có mô tả, số đo khác với bài 2010.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "dsvh-bao-vat-dot-13",
+      "citation_number": 50,
+      "title": "Thủ tướng Chính phủ ký Quyết định công nhận bảo vật quốc gia đợt 13",
+      "url": "https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-13-22196",
+      "final_url": "https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-13-22196",
+      "archived_at_utc": "2026-12-12T12:32:35.988456+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/dsvh-bao-vat-dot-13.html",
+      "bytes": 75267,
+      "sha256": "d67be5775db8e094e0935b5f2c7b8c3b1c66257cdd637270ea6cba0a3cd5b70a",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "Cục Di sản văn hóa",
+      "use_and_limitations": "Thông báo quyết định 1712/QĐ-TTg ngày 31/12/2024; phù điêu niên đại 1829. Chưa lưu bản quyết định ký hoặc hồ sơ khoa học toàn bộ.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0"
+      },
+      "review_scope": "Thông báo quyết định 1712/QĐ-TTg ngày 31/12/2024; phù điêu niên đại 1829. Chưa lưu bản quyết định ký hoặc hồ sơ khoa học toàn bộ.",
+      "verification_status": "reviewed_for_cited_claims",
+      "document_date": "2024-12-31",
+      "document_number": "1712/QĐ-TTg"
+    },
+    {
+      "id": "vnexpress-phu-dieu-2025",
+      "citation_number": 51,
+      "title": "Tài thơ của vua Minh Mạng",
+      "url": "https://vnexpress.net/tai-tho-cua-vua-minh-mang-4845171.html",
+      "final_url": "https://vnexpress.net/tai-tho-cua-vua-minh-mang-4845171.html",
+      "archived_at_utc": "2026-12-12T12:32:37.450029+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/vnexpress-phu-dieu-2025.html",
+      "bytes": 289365,
+      "sha256": "3bdb738858dccbc0eb8e26febb8acf9e463f25b3c5301d9f376350b3a565a73b",
+      "published_date": "2025-02-07",
+      "published_date_precision": "day",
+      "author_or_organization": "Phương Linh – VnExpress; ảnh Cục Di sản văn hóa",
+      "use_and_limitations": "Dẫn mô tả, số đo và thơ từ tài liệu Cục Di sản. Phân biệt thơ năm 1825 với niên khoản mặt trước 1829; không trích toàn thơ hoặc suy xuất xứ chắc chắn.",
+      "html_metadata": {
+        "description": "Trên phù điêu của hoàng đế Minh Mạng - bảo vật quốc gia - có hai bài thơ tả cảnh, nhắc nhở các bậc đế vương phải biết tu dưỡng. - VnExpress",
+        "keywords": "Phù điêu thời Minh Mạng, Bảo vật quốc gia",
+        "news_keywords": "Phù điêu thời Minh Mạng, Bảo vật quốc gia",
+        "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, user-scalable=1",
+        "null": "982",
+        "fb:app_id": "1547540628876392",
+        "apple-mobile-web-app-capable": "yes",
+        "apple-mobile-web-app-title": "Vnexpress.net",
+        "tt_article_id": "4845171",
+        "tt_category_id": "1002734",
+        "tt_site_id": "1002691",
+        "tt_site_id_new": "1002691",
+        "tt_list_folder": "1000000,1002691,1002721,1002734",
+        "tt_list_folder_name": "VnExpress,Giải trí,Sách,Làng văn",
+        "tt_page_type": "article",
+        "tt_page_type_new": "3",
+        "og:site_name": "vnexpress.net",
+        "og:rich_attachment": "true",
+        "og:type": "article",
+        "article:publisher": "https://www.facebook.com/congdongvnexpress/",
+        "og:url": "https://vnexpress.net/tai-tho-cua-vua-minh-mang-4845171.html",
+        "og:image": "https://i1-giaitri.vnecdn.net/2025/02/07/tithcavuaminhmng-1738894407-3437-1738894457.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6zu6q1ACY3eLPDv8DoKRnA",
+        "og:image:width": "1200",
+        "og:image:height": "675",
+        "og:image:type": "image/jpeg",
+        "og:image:alt": "Tài thơ của vua Minh Mạng",
+        "og:title": "Tài thơ của vua Minh Mạng",
+        "og:description": "Trên phù điêu của hoàng đế Minh Mạng - bảo vật quốc gia - có hai bài thơ tả cảnh, nhắc nhở các bậc đế vương phải biết tu dưỡng.",
+        "article:tag": "Bảo vật quốc gia,Bảo vật quốc gia",
+        "liston_category": "1002691,1002721,1002734",
+        "tt_site_id_detail": "1002691",
+        "medium": "news",
+        "source": "Tin nhanh VnExpress",
+        "pubdate": "2025-02-07T00:00:00+07:00",
+        "lastmod": "2025-02-07T00:00:00+07:00",
+        "copyright": "VnExpress",
+        "author": "VnExpress",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "twitter:card": "summary_large_image",
+        "twitter:url": "https://vnexpress.net/tai-tho-cua-vua-minh-mang-4845171.html",
+        "twitter:title": "Tài thơ của vua Minh Mạng",
+        "twitter:description": "Trên phù điêu của hoàng đế Minh Mạng - bảo vật quốc gia - có hai bài thơ tả cảnh, nhắc nhở các bậc đế vương phải biết tu dưỡng.",
+        "twitter:image": "https://i1-giaitri.vnecdn.net/2025/02/07/tithcavuaminhmng-1738894407-3437-1738894457.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6zu6q1ACY3eLPDv8DoKRnA",
+        "twitter:site": "@VnEnews",
+        "twitter:creator": "@VnEnews",
+        "tt_page_ads": "1",
+        "tt_page_special": "0",
+        "its_url": "https://vnexpress.net/tai-tho-cua-vua-minh-mang-4845171.html",
+        "its_id": "4845171",
+        "its_title": "Tài thơ của vua Minh Mạng",
+        "its_section": "giải trí",
+        "its_subsection": "giải trí, sách, làng văn",
+        "its_tag": "phù điêu thời minh mạng, bảo vật quốc gia",
+        "its_topic": "26288",
+        "its_embed": "0",
+        "its_author": "1700000615",
+        "its_type": "text",
+        "its_wordcount": "1220",
+        "its_publication": "1738861200",
+        "article_updatetime": "1738914240",
+        "its_user_needs": "3",
+        "tt_brand_safe": "lava,dentsu,groupm",
+        "tt_keyword": "golf,lifebuoy_body,infectious",
+        "tt_taxonomy_iab": "1182,1185,1204,1214",
+        "tt_sync_ad": "0",
+        "facebook-domain-verification": "wvm97b5u7iqh99xtqcj81z0955s2ha"
+      },
+      "review_scope": "Dẫn mô tả, số đo và thơ từ tài liệu Cục Di sản. Phân biệt thơ năm 1825 với niên khoản mặt trước 1829; không trích toàn thơ hoặc suy xuất xứ chắc chắn.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "bao-tang-hai-chau-got-ngoc",
+      "citation_number": 52,
+      "title": "Hài Châu, Gót Ngọc",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/18781/hai-chau-got-ngoc.html",
+      "final_url": "https://baotanglichsu.vn/vi/Articles/3101/18781/hai-chau-got-ngoc.html",
+      "archived_at_utc": "2026-12-12T12:33:51.559585+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-hai-chau-got-ngoc.html",
+      "bytes": 82165,
+      "sha256": "2329ea524cf0ae2ec08df2c94a1ef133de79aa92d807f359854722a48ab1b25e",
+      "published_date": "2015-11-13",
+      "published_date_precision": "day",
+      "author_or_organization": "Trần Đức Anh Sơn – Bảo tàng Lịch sử quốc gia đăng",
+      "use_and_limitations": "Nghiên cứu hia hài và điển chế nhiều hiện vật. Nhãn ảnh đôi Khải Định là đối sánh; không mã kiểm kê chứng minh trùng tuyệt đối với doi-hia trên website.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "og:title": "Hài Châu, Gót Ngọc",
+        "og:type": "article",
+        "og:image": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_2015111315h17m20s.jpg",
+        "og:url": "https://baotanglichsu.vn/vi/Articles/3101/18781/hai-chau-got-ngoc.html",
+        "og:site_name": "Bảo tàng Lịch sử Quốc gia",
+        "og:description": "Có lần, khi hướng dẫn một đoàn du khách nước ngoài viếng thăm lăng Tự Đức, một vị khách nhìn thấy đôi hài của hoàng hậu Lệ Thiên Anh (vợ vua Tự Đức) đang trưng bày trong tủ kính liền thắc mắc: “Sao đôi hài nhỏ quá, phải chăng hoàng hậu đã bó chân?”. Câu hỏi của vị khách tham quan đã khiến tôi phải tra cứu trong các nguồn sử liệu của nhà Nguyễn để xem thử có tồn tại hay không tục bó chân trong cung đình Huế. Các bộ sử của nhà Nguyễn mà tôi đọc được không có dòng nào viết về chuyện này. Tuy nhiên, câu hỏi vô tình của vị khách nọ đã cho tôi cơ hội tìm hiểu một khía cạnh rất thú vị trong đời sống cung đình Huế trước đây, xin tạm gọi là chuyện hia hài trong cung Nguyễn.",
+        "twitter:card": "summary",
+        "twitter:url": "https://baotanglichsu.vn/vi/Articles/3101/18781/hai-chau-got-ngoc.html",
+        "twitter:title": "Hài Châu, Gót Ngọc",
+        "twitter:description": "Có lần, khi hướng dẫn một đoàn du khách nước ngoài viếng thăm lăng Tự Đức, một vị khách nhìn thấy đôi hài của hoàng hậu Lệ Thiên Anh (vợ vua Tự Đức) đang trưng bày trong tủ kính liền thắc mắc: “Sao đôi hài nhỏ quá, phải chăng hoàng hậu đã bó chân?”. Câu hỏi của vị khách tham quan đã khiến tôi phải tra cứu trong các nguồn sử liệu của nhà Nguyễn để xem thử có tồn tại hay không tục bó chân trong cung đình Huế. Các bộ sử của nhà Nguyễn mà tôi đọc được không có dòng nào viết về chuyện này. Tuy nhiên, câu hỏi vô tình của vị khách nọ đã cho tôi cơ hội tìm hiểu một khía cạnh rất thú vị trong đời sống cung đình Huế trước đây, xin tạm gọi là chuyện hia hài trong cung Nguyễn.",
+        "twitter:image:src": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_2015111315h17m20s.jpg",
+        "null": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_2015111315h17m20s.jpg",
+        "description": "Có lần, khi hướng dẫn một đoàn du khách nước ngoài viếng thăm lăng Tự Đức, một vị khách nhìn thấy đôi hài của hoàng hậu Lệ Thiên Anh (vợ vua Tự Đức) đang trưng bày trong tủ kính liền thắc mắc: “Sao đôi hài nhỏ quá, phải chăng hoàng hậu đã bó chân?”. Câu hỏi của vị khách tham quan đã khiến tôi phải tra cứu trong các nguồn sử liệu của nhà Nguyễn để xem thử có tồn tại hay không tục bó chân trong cung đình Huế. Các bộ sử của nhà Nguyễn mà tôi đọc được không có dòng nào viết về chuyện này. Tuy nhiên, câu hỏi vô tình của vị khách nọ đã cho tôi cơ hội tìm hiểu một khía cạnh rất thú vị trong đời sống cung đình Huế trước đây, xin tạm gọi là chuyện hia hài trong cung Nguyễn.",
+        "keywords": "Hài Châu, Gót Ngọc"
+      },
+      "review_scope": "Nghiên cứu hia hài và điển chế nhiều hiện vật. Nhãn ảnh đôi Khải Định là đối sánh; không mã kiểm kê chứng minh trùng tuyệt đối với doi-hia trên website.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "bao-tang-su-that-canh-vang",
+      "citation_number": 53,
+      "title": "Sự thật về cành vàng lá ngọc",
+      "url": "https://baotanglichsu.vn/VI/Articles/3091/5990/su-that-ve-canh-vang-la-ngoc.html",
+      "final_url": "https://baotanglichsu.vn/VI/Articles/3091/5990/su-that-ve-canh-vang-la-ngoc.html",
+      "archived_at_utc": "2026-12-12T12:32:37.315893+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-su-that-canh-vang.html",
+      "bytes": 84533,
+      "sha256": "9289ac7d37c7fb0e1f794ec620aca923fb674daa3dff0679958d0d3472e8db48",
+      "published_date": "2010-02-08",
+      "published_date_precision": "day",
+      "author_or_organization": "Hải Trung – Giám đốc Bảo tàng Cổ vật Cung đình Huế theo bài; Bảo tàng Lịch sử quốc gia đăng lại từ Lao Động",
+      "use_and_limitations": "Khảo luận cành vàng lá ngọc, số đo theo từng biến thể. Số lượng tổng 21 trong bài không khớp phép cộng 4+8+10; giữ sai biệt, không dùng thống kê hiện hành.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "og:title": "Sự thật về “cành vàng lá ngọc”",
+        "og:type": "article",
+        "og:image": "https://baotanglichsu.vn/DataFiles/News/cvln1.jpg",
+        "og:url": "https://baotanglichsu.vn/VI/Articles/3091/5990/su-that-ve-canh-vang-la-ngoc.html",
+        "og:site_name": "Bảo tàng Lịch sử Quốc gia",
+        "og:description": "“Cành vàng lá ngọc” - một trong những loại hình cổ vật độc đáo của triều Nguyễn - đến nay vẫn chưa được đánh giá và nhận thức thật sự đúng, đầy đủ, dù đã có rất nhiều bài viết. Và một trong những câu hỏi thường gặp là “cành vàng lá ngọc” thật sự nó ra ra làm sao?",
+        "twitter:card": "summary",
+        "twitter:url": "https://baotanglichsu.vn/VI/Articles/3091/5990/su-that-ve-canh-vang-la-ngoc.html",
+        "twitter:title": "Sự thật về “cành vàng lá ngọc”",
+        "twitter:description": "“Cành vàng lá ngọc” - một trong những loại hình cổ vật độc đáo của triều Nguyễn - đến nay vẫn chưa được đánh giá và nhận thức thật sự đúng, đầy đủ, dù đã có rất nhiều bài viết. Và một trong những câu hỏi thường gặp là “cành vàng lá ngọc” thật sự nó ra ra làm sao?",
+        "twitter:image:src": "https://baotanglichsu.vn/DataFiles/News/cvln1.jpg",
+        "null": "https://baotanglichsu.vn/DataFiles/News/cvln1.jpg",
+        "description": "“Cành vàng lá ngọc” - một trong những loại hình cổ vật độc đáo của triều Nguyễn - đến nay vẫn chưa được đánh giá và nhận thức thật sự đúng, đầy đủ, dù đã có rất nhiều bài viết. Và một trong những câu hỏi thường gặp là “cành vàng lá ngọc” thật sự nó ra ra làm sao?",
+        "keywords": "Sự thật về “cành vàng lá ngọc”"
+      },
+      "review_scope": "Khảo luận cành vàng lá ngọc, số đo theo từng biến thể. Số lượng tổng 21 trong bài không khớp phép cộng 4+8+10; giữ sai biệt, không dùng thống kê hiện hành.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "bao-tang-bao-vat-luu-lac",
+      "citation_number": 54,
+      "title": "Theo dấu bảo vật lưu lạc xứ người bằng vàng của triều Nguyễn",
+      "url": "https://baotanglichsu.vn/vi/Articles/1508/51064/theo-dau-bao-vat-luu-lac-xu-nguoi-bang-vang-cua-trieu-nguyen.html",
+      "final_url": "https://baotanglichsu.vn/vi/Articles/1508/51064/theo-dau-bao-vat-luu-lac-xu-nguoi-bang-vang-cua-trieu-nguyen.html",
+      "archived_at_utc": "2026-12-12T12:32:36.956265+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-bao-vat-luu-lac.html",
+      "bytes": 81574,
+      "sha256": "abc7dc91c2b100111fedc62a8d15087eaa0cecec54a5ce14089aca499ed96fe5",
+      "published_date": "2011-06-10",
+      "published_date_precision": "day",
+      "author_or_organization": "Bảo tàng Lịch sử quốc gia đăng lại; tác giả cá nhân chưa xác nhận",
+      "use_and_limitations": "So sánh hiện vật lưu lạc và nhóm ở Huế theo thời điểm bài, không tự nhận diện một vật trong bộ 10 bằng ảnh tương tự.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "og:title": "Theo dấu bảo vật lưu lạc xứ người bằng vàng của triều Nguyễn",
+        "og:type": "article",
+        "og:image": "https://baotanglichsu.vn/DataFiles/Uploaded/Portal0/Images/14_1_1064.jpg",
+        "og:url": "https://baotanglichsu.vn/vi/Articles/1508/51064/theo-dau-bao-vat-luu-lac-xu-nguoi-bang-vang-cua-trieu-nguyen.html",
+        "og:site_name": "Bảo tàng Lịch sử Quốc gia",
+        "og:description": "Những năm gần đây, nhiều cổ vật triều Nguyễn (1802 - 1945), trong đó, có không  ít bảo vật bằng vàng, bạc, đá quý được đấu giá công khai ở London, Paris, New York… hay được rao bán trên các trang web chuyên về cổ vật và nghệ thuật phẩm như eBay hay Spink. Đây quả là điều đáng buồn cho những ai quan tâm và yêu quý cổ vật Việt Nam nói chung và bảo vật của triều Nguyễn nói riêng.",
+        "twitter:card": "summary",
+        "twitter:url": "https://baotanglichsu.vn/vi/Articles/1508/51064/theo-dau-bao-vat-luu-lac-xu-nguoi-bang-vang-cua-trieu-nguyen.html",
+        "twitter:title": "Theo dấu bảo vật lưu lạc xứ người bằng vàng của triều Nguyễn",
+        "twitter:description": "Những năm gần đây, nhiều cổ vật triều Nguyễn (1802 - 1945), trong đó, có không  ít bảo vật bằng vàng, bạc, đá quý được đấu giá công khai ở London, Paris, New York… hay được rao bán trên các trang web chuyên về cổ vật và nghệ thuật phẩm như eBay hay Spink. Đây quả là điều đáng buồn cho những ai quan tâm và yêu quý cổ vật Việt Nam nói chung và bảo vật của triều Nguyễn nói riêng.",
+        "twitter:image:src": "https://baotanglichsu.vn/DataFiles/Uploaded/Portal0/Images/14_1_1064.jpg",
+        "null": "https://baotanglichsu.vn/DataFiles/Uploaded/Portal0/Images/14_1_1064.jpg",
+        "description": "Những năm gần đây, nhiều cổ vật triều Nguyễn (1802 - 1945), trong đó, có không  ít bảo vật bằng vàng, bạc, đá quý được đấu giá công khai ở London, Paris, New York… hay được rao bán trên các trang web chuyên về cổ vật và nghệ thuật phẩm như eBay hay Spink. Đây quả là điều đáng buồn cho những ai quan tâm và yêu quý cổ vật Việt Nam nói chung và bảo vật của triều Nguyễn nói riêng.",
+        "keywords": "Theo dấu bảo vật lưu lạc xứ người bằng vàng của triều Nguyễn"
+      },
+      "review_scope": "So sánh hiện vật lưu lạc và nhóm ở Huế theo thời điểm bài, không tự nhận diện một vật trong bộ 10 bằng ảnh tương tự.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "khamphahue-phap-lam",
+      "citation_number": 55,
+      "title": "Những nhận thức mới về Pháp lam Huế thời Nguyễn",
+      "url": "https://khamphahue.com.vn/Truyen-thong-so/Tin-tuyen-dung/tid/Nhung-nhan-thuc-moi-ve-Phap-lam-Hue-thoi-Nguyen.html/pid/12510/cid/84",
+      "final_url": "https://khamphahue.com.vn/Truyen-thong-so/Tin-tuyen-dung/tid/Nhung-nhan-thuc-moi-ve-Phap-lam-Hue-thoi-Nguyen.html/pid/12510/cid/84",
+      "archived_at_utc": "2026-12-12T12:32:41.669004+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/khamphahue-phap-lam.html",
+      "bytes": 363958,
+      "sha256": "e03acb7ca3e7fc466511ef1ff0747a7b515139bbcfcec4b61b58b7a52c9b3d70",
+      "published_date": "2016-08-02",
+      "published_date_precision": "day",
+      "author_or_organization": "Khám phá Huế – bài nghiên cứu pháp lam; tác giả cá nhân chưa xác nhận",
+      "use_and_limitations": "Bàn kỹ thuật và xuất xứ pháp lam; không kết luận mọi chậu tại Huế sản xuất ở Huế. Chỉ phần liên quan đã đọc.",
+      "html_metadata": {
+        "null": "text/html; charset=UTF-8",
+        "COPYRIGHT": "Thiết kế và xây dựng: HueCIT",
+        "AUTHOR": "Khám phá Huế - Mang Huế đến với mọi người",
+        "RESOURCE-TYPE": "DOCUMENT",
+        "DISTRIBUTION": "GLOBAL",
+        "ROBOTS": "INDEX, FOLLOW",
+        "REVISIT-AFTER": "1 DAYS",
+        "RATING": "GENERAL",
+        "DESCRIPTION": "Trong những di sản văn hóa do triều Nguyễn (1802 – 1945) để lại trên đất Huế có một loại di sản vật thể rất đặc biệt. Đó là PHÁP LAM HUẾ.",
+        "KEYWORDS": "Những nhận thức mới về Pháp lam Huế thời Nguyễn",
+        "fb:app_id": "2366665203476192",
+        "og:url": "https://khamphahue.com.vn/Truyen-thong-so/Tin-tuyen-dung/tid/Nhung-nhan-thuc-moi-ve-Phap-lam-Hue-thoi-Nguyen.html/pid/12510/cid/84",
+        "og:type": "website",
+        "og:title": "Những nhận thức mới về Pháp lam Huế thời Nguyễn",
+        "og:description": "Trong những di sản văn hóa do triều Nguyễn (1802 – 1945) để lại trên đất Huế có một loại di sản vật thể rất đặc biệt. Đó là PHÁP LAM HUẾ.",
+        "og:image": "https://khamphahue.com.vn/Portals/0/Media/T7/upload/vhdl/vanhoa/disan/vatthe/2016/phaplam/anh-39.jpg",
+        "og:site_name": "Trang thông tin điện tử tổng hợp Khám Phá Huế",
+        "viewport": "width=device-width, initial-scale=1.0"
+      },
+      "review_scope": "Bàn kỹ thuật và xuất xứ pháp lam; không kết luận mọi chậu tại Huế sản xuất ở Huế. Chỉ phần liên quan đã đọc.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "thu-vien-tu-huan-luc",
+      "citation_number": 56,
+      "title": "Từ huấn lục: những ghi chép lời dạy của Hoàng thái hậu Từ Dụ – biểu ghi thư viện",
+      "url": "https://phucvu.thuvientphcm.gov.vn/Item/ItemDetail/740818",
+      "final_url": "https://phucvu.thuvientphcm.gov.vn/Item/ItemDetail/740818",
+      "archived_at_utc": "2026-12-12T12:32:39.824470+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/thu-vien-tu-huan-luc.html",
+      "bytes": 209083,
+      "sha256": "18c0783a0a5b1e4554a4df637870747c283e81c4310b4493f1365572d9da6ffd",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "Thư viện Khoa học Tổng hợp TP. Hồ Chí Minh",
+      "use_and_limitations": "Biểu ghi ấn bản 2021, 431 trang, ISBN 9786046870067; không toàn văn sách, không bản kiểm kê thủ bút.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "null": "upgrade-insecure-requests"
+      },
+      "review_scope": "Biểu ghi ấn bản 2021, 431 trang, ISBN 9786046870067; không toàn văn sách, không bản kiểm kê thủ bút.",
+      "verification_status": "reviewed_for_cited_claims",
+      "edition_year": 2021,
+      "isbn": "9786046870067"
+    },
+    {
+      "id": "htv-tu-huan-luc",
+      "citation_number": 57,
+      "title": "Từ huấn lục",
+      "url": "https://htv.vn/doanhnhansaigon/tu-huan-luc-208608.html",
+      "final_url": "https://htv.vn/doanhnhansaigon/tu-huan-luc-208608.html",
+      "archived_at_utc": "2026-12-12T12:32:38.587922+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/htv-tu-huan-luc.html",
+      "bytes": 78955,
+      "sha256": "33e2e9fbeecf88b128c1ebf2f3aee0b6c556981aeffa96b79619b81a68299f50",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "HTV đăng lại chuyên mục Doanh nhân Sài Gòn; chưa xác nhận tác giả cá nhân",
+      "use_and_limitations": "Bài giới thiệu sách: 225 lời dạy, khoảng 1859–1878. Ngày metadata dạng 11/9/2021 chưa chốt thứ tự tháng/ngày. Chưa đọc bản sách hoặc thủ bút đầy đủ.",
+      "html_metadata": {
+        "MobileOptimized": "device-width",
+        "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+        "null": "IE=edge,chrome=1",
+        "author": "htv.vn",
+        "HandheldFriendly": "true",
+        "robots": "noodp,max-image-preview:large,index,follow",
+        "googlebot-news": "index",
+        "keywords": "Từ huấn lục,Dục Tông Hoàng đế Tự Đức,Hoàng Thái hậu Từ Dũ,thiên vị,Thừa Thiên Cao Hoàng hậu,NXB Văn Hóa - Văn Nghệ,ĐH Hoa Sen",
+        "description": "Hoàng thái hậu Từ Dụ (Từ Dũ) là vợ của vua Thiệu Trị, mẹ của vua Tự Đức (1829-1883). Sinh thời, Đức Từ Dụ không chỉ thuộc sử sách mà còn am hiểu sự đời. Mỗi khi bà nói điều gì hay thì vua Tự Đức biên ngay vào một quyển giấy gọi là Từ Huấn Lục.",
+        "og:title": "Từ huấn lục",
+        "og:description": "Hoàng thái hậu Từ Dụ (Từ Dũ) là vợ của vua Thiệu Trị, mẹ của vua Tự Đức (1829-1883). Sinh thời, Đức Từ Dụ không chỉ thuộc sử sách mà còn am hiểu sự đời. Mỗi khi bà nói điều gì hay thì vua Tự Đức biên ngay vào một quyển giấy gọi là Từ Huấn Lục.",
+        "og:image": "https://dnsg.1cdn.vn/thumbs/1200x630/2021/11/09/i.doanhnhansaigon.vn-2021-11-07-_94tuhuanlucbia70-1636301272.jpg",
+        "og:url": "https://htv.vn/doanhnhansaigon/tu-huan-luc-208608.html",
+        "article:section": "Tủ sách Doanh nhân",
+        "article:published_time": "11/9/2021 2:15:00 AM",
+        "channel:url": "https://htv.vn/doanhnhansaigon/phong-cach-va-van-hoa/tu-sach-doanh-nhan",
+        "datetimenow": "12/10/2026 12:31:23 AM",
+        "og:site_name": "htv.vn",
+        "og:type": "website",
+        "og:locale": "vi_VN"
+      },
+      "review_scope": "Bài giới thiệu sách: 225 lời dạy, khoảng 1859–1878. Ngày metadata dạng 11/9/2021 chưa chốt thứ tự tháng/ngày. Chưa đọc bản sách hoặc thủ bút đầy đủ.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "bao-tang-rong-su-ky-kieu",
+      "citation_number": 58,
+      "title": "Những con rồng lai",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/19234/nhung-con-rong-lai.html",
+      "final_url": "https://baotanglichsu.vn/vi/Articles/3101/19234/nhung-con-rong-lai.html",
+      "archived_at_utc": "2026-12-12T12:32:39.655489+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-rong-su-ky-kieu.html",
+      "bytes": 70777,
+      "sha256": "ff86b8b4ae3284638445972c6d29e5818bd1d282eca07eddcd994617711faa33",
+      "published_date": "2016-05-24",
+      "published_date_precision": "day",
+      "author_or_organization": "Trần Đức Anh Sơn – Bảo tàng Lịch sử quốc gia",
+      "use_and_limitations": "Nghiên cứu rồng trên dòng sứ ký kiểu; dùng kiến thức so sánh, không gán mọi hiệu đề/hoa văn cho chiếc tô trong bộ 10.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "og:title": "Những con rồng lai",
+        "og:type": "article",
+        "og:image": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_201652422h29m31s.jpg",
+        "og:url": "https://baotanglichsu.vn/vi/Articles/3101/19234/nhung-con-rong-lai.html",
+        "og:site_name": "Bảo tàng Lịch sử Quốc gia",
+        "og:description": "Đó là những con rồng trên những món đồ sứ ký kiểu, do các triều Lê - Trịnh, chúa Nguyễn, Tây Sơn và Nguyễn ở Việt Nam đặt làm tại các lò đồ sứ của Trung Hoa, trong khoảng thời gian từ đầu thế kỷ XVIII đến đầu thế kỷ XX.",
+        "twitter:card": "summary",
+        "twitter:url": "https://baotanglichsu.vn/vi/Articles/3101/19234/nhung-con-rong-lai.html",
+        "twitter:title": "Những con rồng lai",
+        "twitter:description": "Đó là những con rồng trên những món đồ sứ ký kiểu, do các triều Lê - Trịnh, chúa Nguyễn, Tây Sơn và Nguyễn ở Việt Nam đặt làm tại các lò đồ sứ của Trung Hoa, trong khoảng thời gian từ đầu thế kỷ XVIII đến đầu thế kỷ XX.",
+        "twitter:image:src": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_201652422h29m31s.jpg",
+        "null": "https://baotanglichsu.vn/DataFiles/News/Tintuc_cgs_vn_201652422h29m31s.jpg",
+        "description": "Đó là những con rồng trên những món đồ sứ ký kiểu, do các triều Lê - Trịnh, chúa Nguyễn, Tây Sơn và Nguyễn ở Việt Nam đặt làm tại các lò đồ sứ của Trung Hoa, trong khoảng thời gian từ đầu thế kỷ XVIII đến đầu thế kỷ XX.",
+        "keywords": "Những con rồng lai"
+      },
+      "review_scope": "Nghiên cứu rồng trên dòng sứ ký kiểu; dùng kiến thức so sánh, không gán mọi hiệu đề/hoa văn cho chiếc tô trong bộ 10.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "tuoitre-hon-tet-2005",
+      "citation_number": 59,
+      "title": "Hồn tết Huế xưa",
+      "url": "https://tuoitre.vn/hon-tet-hue-xua-65888.htm",
+      "final_url": "https://tuoitre.vn/hon-tet-hue-xua-65888.htm",
+      "archived_at_utc": "2026-12-12T12:32:39.111554+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/tuoitre-hon-tet-2005.html",
+      "bytes": 490970,
+      "sha256": "5e8449dd9282f15612b06b0bc5b92fe43fbc835faf5cc8e39401c7994d3740a0",
+      "published_date": "2005-02-05",
+      "published_date_precision": "day",
+      "author_or_organization": "T.Đ.A.S. – Tuổi Trẻ",
+      "use_and_limitations": "Bài trò chơi Huế, mô tả bộ ngà Tự Đức và lịch sử Hòa Khiêm; chưa chứng minh bằng mã rằng trùng đúng bộ số hóa 2024.",
+      "html_metadata": {
+        "null": "General",
+        "google-site-verification": "y8PMKPH-UzpVdjHXzQjJ4oUEPfqLSWZl_EyOz5P02vc",
+        "description": "TTCN - Mỗi dịp tết đến, thơ thẩn ngắm nhìn những cổ vật trong điện Long An, tôi cứ ao ước đến một ngày có đủ điều kiện sẽ gom góp tất cả cổ vật liên quan đến tết xưa xứ Huế để làm một cuộc triển lãm với chủ đề: tết Huế xưa qua cổ vật.",
+        "og:title": "Hồn tết Huế xưa",
+        "og:description": "TTCN - Mỗi dịp tết đến, thơ thẩn ngắm nhìn những cổ vật trong điện Long An, tôi cứ ao ước đến một ngày có đủ điều kiện sẽ gom góp tất cả cổ vật liên quan đến tết xưa xứ Huế để làm một cuộc triển lãm với chủ đề: tết Huế xưa qua cổ vật.",
+        "twitter:title": "Hồn tết Huế xưa",
+        "twitter:description": "TTCN - Mỗi dịp tết đến, thơ thẩn ngắm nhìn những cổ vật trong điện Long An, tôi cứ ao ước đến một ngày có đủ điều kiện sẽ gom góp tất cả cổ vật liên quan đến tết xưa xứ Huế để làm một cuộc triển lãm với chủ đề: tết Huế xưa qua cổ vật.",
+        "revisit-after": "1 days",
+        "author": "TUOI TRE ONLINE",
+        "copyright": "Copyright © 2026 by TUOITRE.VN",
+        "distribution": "Global",
+        "GENERATOR": "TUOI TRE ONLINE",
+        "RATING": "GENERAL",
+        "Language": "vi",
+        "Googlebot": "index,follow",
+        "Googlebot-News": "index,follow",
+        "robots": "max-image-preview:large,index,follow,all",
+        "og:type": "article",
+        "og:site_name": "TUOI TRE ONLINE",
+        "og:rich_attachment": "true",
+        "article:publisher": "https://www.facebook.com/baotuoitre",
+        "og:url": "https://tuoitre.vn/hon-tet-hue-xua-65888.htm",
+        "og:image": "https://cdn2.tuoitre.vn/zoom/1200_630/tto/i/s626/2005/02/05/Jds4U2ll.jpg",
+        "twitter:image": "https://cdn2.tuoitre.vn/zoom/1200_630/tto/i/s626/2005/02/05/Jds4U2ll.jpg",
+        "og:image:type": "image/jpg",
+        "twitter:card": "summary_large_image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:locale": "vi_VN",
+        "og:locale:alternate": "vi_VN",
+        "article:published_time": "2005-02-05T13:01:00+07:00",
+        "article:section": "Văn hóa",
+        "article:author": "T.Đ.A.S.",
+        "article:modified_time": "2017-08-25T16:00:00+07:00",
+        "fb:app_id": "769128874330419",
+        "fb:pages": "214610578564918",
+        "MobileOptimized": "100",
+        "apple-mobile-web-app-capable": "yes",
+        "apple-touch-fullscreen": "yes",
+        "format-detection": "address=no"
+      },
+      "review_scope": "Bài trò chơi Huế, mô tả bộ ngà Tự Đức và lịch sử Hòa Khiêm; chưa chứng minh bằng mã rằng trùng đúng bộ số hóa 2024.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "museehue-trang-chu",
+      "citation_number": 60,
+      "title": "Muséehue – triển lãm số",
+      "url": "https://museehue.vn/",
+      "final_url": "https://museehue.vn/",
+      "archived_at_utc": "2026-12-12T12:32:39.480535+00:00",
+      "retrieved_local_date": "2026-12-12",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding": "gzip",
+      "archive_format": "html_response",
+      "acquisition_method": "requests; decoded HTTP response bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/museehue-trang-chu.html",
+      "bytes": 86349,
+      "sha256": "a323e248ebfa557a42479122918425e19f4baf856a0c452d9c895f40bf28181d",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "author_or_organization": "Muséehue – giao diện ghi Phygital Labs và Trung tâm Bảo tồn Di tích Cố đô Huế",
+      "use_and_limitations": "HTML và JSON nhãn công khai. Key có mặt trong từ điển dịch không chứng minh asset đang dùng, số kiểm kê hoặc quyền sở hữu. Nhãn ngai Duy Tân khác nhận diện Khải Định trong bài 2024; không tự gộp.",
+      "html_metadata": {
+        "viewport": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no",
+        "title": "Muséehue - Triển lãm văn hóa trên metaverse",
+        "description": "Không gian số đầu tiên trưng bày cổ vật Cung đình Huế tích hợp Apple Vision Pro.",
+        "image": "https://museehue.vn/images/thumbnail.png",
+        "og:title": "Muséehue - Triển lãm văn hóa trên metaverse",
+        "og:type": "website",
+        "og:image": "https://museehue.vn/images/thumbnail.png",
+        "og:site_name": "Muséehue - Triển lãm văn hóa trên metaverse",
+        "og:description": "Không gian số đầu tiên trưng bày cổ vật Cung đình Huế tích hợp Apple Vision Pro.",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Muséehue - Triển lãm văn hóa trên metaverse",
+        "twitter:description": "Không gian số đầu tiên trưng bày cổ vật Cung đình Huế tích hợp Apple Vision Pro.",
+        "next-head-count": "28"
+      },
+      "review_scope": "HTML và JSON nhãn công khai. Key có mặt trong từ điển dịch không chứng minh asset đang dùng, số kiểm kê hoặc quyền sở hữu. Nhãn ngai Duy Tân khác nhận diện Khải Định trong bài 2024; không tự gộp.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "phapluat-cuu-long-2005",
+      "citation_number": 61,
+      "title": "Đề nghị công nhận nhóm hiện vật triều Nguyễn là bảo vật quốc gia",
+      "url": "https://baophapluat.vn/de-nghi-cong-nhan-nhom-hien-vat-trieu-nguyen-la-bao-vat-quoc-gia-post69015.html",
+      "retrieved_local_date": "2026-12-12",
+      "archived_at_utc": "2026-12-12T12:42:22.128877+00:00",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/phapluat-cuu-long-2005.readable.txt",
+      "archive_format": "readable_web_tool_result",
+      "content_type": "text/plain; charset=utf-8",
+      "acquisition_method": "Actual readable web tool result retained; article lines157–164 used",
+      "http_status": null,
+      "original_http_attempt": {
+        "status": 404
+      },
+      "final_url": "https://baophapluat.vn/de-nghi-cong-nhan-nhom-hien-vat-trieu-nguyen-la-bao-vat-quoc-gia-post69015.html",
+      "bytes": 11267,
+      "sha256": "07b576f63f4564e45b6d75361906bbd8ed505bada492c712525f663a94af9cc0",
+      "author_or_organization": "Báo Pháp Luật Việt Nam, ghi nguồn Tuổi Trẻ",
+      "published_date": "2005-02-23",
+      "published_date_precision": "day",
+      "use_and_limitations": "Bản đọc được qua web tool, HTTP trực tiếp 404. Cửu long được bài mô tả 6 rồng, khác nguồn 2024 chín rồng; chưa đủ căn cứ xác nhận là cùng hiện vật. Đề nghị bảo vật năm 2005 không là quyết định công nhận.",
+      "review_scope": "Bản đọc được qua web tool, HTTP trực tiếp 404. Cửu long được bài mô tả 6 rồng, khác nguồn 2024 chín rồng; chưa đủ căn cứ xác nhận là cùng hiện vật. Đề nghị bảo vật năm 2005 không là quyết định công nhận.",
+      "verification_status": "reviewed_for_cited_claims"
+    },
+    {
+      "id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+      "citation_number": 62,
+      "title": "Bản chép bảng giới thiệu chín hiện vật ẩm thực do người dùng cung cấp",
+      "author_or_organization": "Người dùng cung cấp trong cuộc trò chuyện; người soạn bảng gốc chưa xác định",
+      "url": null,
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bang-gioi-thieu-am-thuc-nguoi-dung-2026-12-12.md",
+      "archive_format": "user_provided_transcription",
+      "acquisition_method": "Verbatim table cells from user message, with explicit editorial provenance header",
+      "published_date": null,
+      "published_date_precision": "unknown",
+      "retrieved_local_date": "2026-12-12",
+      "use_and_limitations": "Chưa có ảnh bảng, mã kiểm kê, vị trí, tác giả hoặc ngày bảng. Giữ phân biệt nguyên văn người dùng với đọc ảnh độc lập và nghiên cứu bối cảnh.",
+      "review_scope": "All9 supplied rows retained; no independent visual confirmation.",
+      "bytes": 1673,
+      "sha256": "59b47df0f86f96809737a04ba31d0dfead3b9e7c8db0d21231c748f7ec9e93a5"
+    },
+    {
+      "id": "bao-tang-yen-tiec-2019",
+      "citation_number": 63,
+      "title": "Yến tiệc cung đình thời Nguyễn",
+      "author_or_organization": "Trần Đức Anh Sơn – Bảo tàng Lịch sử quốc gia",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/69646/yen-tiec-cung-djinh-thoi-nguyen.html",
+      "final_url": "https://baotanglichsu.vn/vi/Articles/3096/69646/yen-tiec-cung-djinh-thoi-nguyen.html",
+      "published_date": "2019-03-05",
+      "published_date_precision": "day",
+      "retrieved_local_date": "2026-12-12",
+      "archived_at_utc": "2026-12-12T13:07:49.219244+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "archive_format": "html_response",
+      "acquisition_method": "requests HTTP decoded bytes retained unchanged",
+      "local_file": "../../curated/vi/hue/Ẩm thực/raw/co-do-hue/nguon/bao-tang-yen-tiec-2019.html",
+      "use_and_limitations": "Nghiên cứu bối cảnh nghi lễ, dẫn Hội điển; không xác nhận chín hiện vật của bảng. Chú thích ảnh có tìm đời Minh Mạng và bộ pháp lam, không đổi niên đại/vật liệu theo ảnh giống. Lỗi1935 trong đoạn Minh Mạng không dùng làm niên biểu.",
+      "review_scope": "Main text and relevant captions read. No independent collation of original Hoi dien or object inventory.",
+      "bytes": 108332,
+      "sha256": "44c6af54c1991c0a4457d750d488eff0364ae522939d49dec351f852fd98abc3"
     }
   ],
   "reference_images": [
@@ -1031,6 +1844,7 @@
   "curated_documents": [
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/bao-ton/nguyen-tac-va-hien-trang.md",
+      "title": "Cố đô Huế — Bảo tồn, hiện trạng và giới hạn thông tin",
       "citations": {
         "1": "unesco-quan-the",
         "5": "chinh-phu-quy-hoach-2022",
@@ -1042,6 +1856,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/an-thu-phi-tieu-va-cau-chuyen-hoi-huong.md",
+      "title": "Cố đô Huế — Án thư, bộ dụng cụ phi tiêu và câu chuyện hồi hương",
       "citations": {
         "23": "vietnamnet-hoi-huong-2021",
         "24": "chinh-phu-mu-ao-2022",
@@ -1050,6 +1865,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/an-trien-kim-bao-va-ngoc-ty.md",
+      "title": "Cố đô Huế — Ấn triện, kim bảo và ngọc tỷ: đọc đúng vật và đúng chức năng",
       "citations": {
         "32": "bao-tang-an-dong-2015",
         "33": "bao-tang-kim-bao-tu-duc-2020",
@@ -1061,6 +1877,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/ao-te-giao.md",
+      "title": "Cố đô Huế — Áo tế Giao và bảo quản lễ phục",
       "citations": {
         "12": "tien-phong-bau-vat-2015",
         "13": "dantri-bao-quan-2024",
@@ -1070,7 +1887,9 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/bao-tang-co-vat-cung-dinh-hue.md",
+      "title": "Cố đô Huế — Tìm hiểu cổ vật tại Bảo tàng Cổ vật Cung đình Huế",
       "citations": {
+        "19": "dantri-dinh-danh-so-2024",
         "21": "vtc-bau-vat-2023",
         "22": "vnexpress-co-vat-2022",
         "23": "vietnamnet-hoi-huong-2021",
@@ -1089,11 +1908,47 @@
         "36": "bao-tang-nghien-ngoc-2017",
         "37": "bao-tang-do-tra-2016",
         "38": "bao-tang-an-trau-2016",
-        "39": "hue-hoang-bao-2020"
+        "39": "hue-hoang-bao-2020",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-xam-huong.md",
+      "title": "Bộ xăm hường — ngà, khoa cử và thú chơi cung đình",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/chau-canh-vang-la-ngoc.md",
+      "title": "Chậu cành vàng lá ngọc — nhận diện cây lựu và phân biệt hai khóa",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "53": "bao-tang-su-that-canh-vang",
+        "54": "bao-tang-bao-vat-luu-lac",
+        "55": "khamphahue-phap-lam",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/coi-tho-bang-bac.md",
+      "title": "Cơi thờ bằng bạc — đồ tự khí, vật liệu và công năng",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "38": "bao-tang-an-trau-2016",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung"
       }
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/cuu-dinh.md",
+      "title": "Cố đô Huế — Cửu đỉnh và tư liệu đúc nổi",
       "citations": {
         "10": "dsvh-cuu-dinh-2024",
         "18": "bao-tang-bach-khoa-dong-2011"
@@ -1101,6 +1956,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/cuu-vi-than-cong.md",
+      "title": "Cố đô Huế — Cửu vị thần công",
       "citations": {
         "11": "trung-tam-cuu-vi-than-cong",
         "12": "tien-phong-bau-vat-2015"
@@ -1108,12 +1964,14 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/do-ngu-dung-su-va-phap-lam.md",
+      "title": "Cố đô Huế — Đồ ngự dụng, sứ và pháp lam",
       "citations": {
         "19": "dantri-dinh-danh-so-2024"
       }
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/do-tra-va-do-an-trau-cung-dinh.md",
+      "title": "Cố đô Huế — Đồ trà và đồ ăn trầu: công năng, hiệu đề và người chế tác",
       "citations": {
         "37": "bao-tang-do-tra-2016",
         "38": "bao-tang-an-trau-2016",
@@ -1123,7 +1981,26 @@
       }
     },
     {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/doi-hia.md",
+      "title": "Đôi hia — thêu rồng mây và nhận diện trang phục Khải Định",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/kieu-vua.md",
+      "title": "Kiệu vua — long kiệu Bảo Đại và nghi thức di chuyển",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat"
+      }
+    },
+    {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/long-sang-tran-phong-va-noi-that.md",
+      "title": "Cố đô Huế — Long sàng, trấn phong và đồ nội thất bảo tàng",
       "citations": {
         "21": "vtc-bau-vat-2023",
         "22": "vnexpress-co-vat-2022"
@@ -1131,6 +2008,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/minh-van-va-ma-kiem-ke.md",
+      "title": "Cố đô Huế — Đối chiếu minh văn và mã kiểm kê mũ áo, ấn, đồ ngự dụng",
       "citations": {
         "13": "dantri-bao-quan-2024",
         "14": "tuoi-tre-ngai-duy-tan-2025",
@@ -1156,6 +2034,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/mu-ao-dien-che-va-nhan-dien.md",
+      "title": "Cố đô Huế — Mũ áo: điển chế, hoa văn và giới hạn nhận diện",
       "citations": {
         "13": "dantri-bao-quan-2024",
         "30": "bao-tang-trang-phuc-2015",
@@ -1166,6 +2045,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/mu-quan-va-ao-nhat-binh-hoi-huong.md",
+      "title": "Cố đô Huế — Mũ quan và áo Nhật Bình hồi hương năm 2022",
       "citations": {
         "24": "chinh-phu-mu-ao-2022",
         "25": "lao-dong-mu-quan-2022",
@@ -1173,17 +2053,90 @@
       }
     },
     {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md",
+      "title": "Mười cổ vật cung đình Huế — hồ sơ chuyên sâu và đối chiếu khóa",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "53": "bao-tang-su-that-canh-vang",
+        "56": "thu-vien-tu-huan-luc",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-hoang-de.md",
+      "title": "Ngai hoàng đế — nhóm định danh số và xung đột nhận diện",
+      "citations": {
+        "14": "tuoi-tre-ngai-duy-tan-2025",
+        "15": "bo-vhttdl-ngai-bi-hai-2025",
+        "16": "bo-vhttdl-phuc-che-ngai-2026",
+        "17": "dantri-ngai-tro-lai-2026",
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/ngai-thai-hoa-va-ngai-duy-tan.md",
+      "title": "Cố đô Huế — Ngai điện Thái Hòa và ngai Duy Tân",
       "citations": {
         "12": "tien-phong-bau-vat-2015",
         "14": "tuoi-tre-ngai-duy-tan-2025",
         "15": "bo-vhttdl-ngai-bi-hai-2025",
         "16": "bo-vhttdl-phuc-che-ngai-2026",
-        "17": "dantri-ngai-tro-lai-2026"
+        "17": "dantri-ngai-tro-lai-2026",
+        "19": "dantri-dinh-danh-so-2024",
+        "50": "dsvh-bao-vat-dot-13",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/phu-dieu-thoi-minh-mang.md",
+      "title": "Phù điêu thời Minh Mạng — đá, khung gỗ và hai mặt văn bản",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/qua-cau-cuu-long.md",
+      "title": "Quả cầu Cửu Long — chạm lộng, sơn thếp và hình tượng rồng",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu",
+        "61": "phapluat-cuu-long-2005"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/sai-biet-nhan-dien-muoi-co-vat.md",
+      "title": "Mười cổ vật — sổ sai biệt và điều kiện nhận diện",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "46": "nhandan-cua-toan-cau-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "53": "bao-tang-su-that-canh-vang",
+        "56": "thu-vien-tu-huan-luc",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu",
+        "61": "phapluat-cuu-long-2005"
       }
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/su-phuong-tay-va-qua-tang-bang-giao.md",
+      "title": "Cố đô Huế — Sứ phương Tây và quà tặng bang giao",
       "citations": {
         "21": "vtc-bau-vat-2023",
         "28": "bao-tang-su-phuong-tay-2010"
@@ -1191,22 +2144,49 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/suu-tap-cham.md",
+      "title": "Cố đô Huế — Sưu tập Chăm tại Bảo tàng Cổ vật Cung đình Huế",
       "citations": {
         "22": "vnexpress-co-vat-2022",
         "27": "du-lich-co-vat-cham-2016"
       }
     },
     {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/thu-but-tu-huan-luc.md",
+      "title": "Thủ bút Từ huấn lục — lời dạy, người ghi và vật mang chữ",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "56": "thu-vien-tu-huan-luc",
+        "57": "htv-tu-huan-luc",
+        "60": "museehue-trang-chu"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-su-ky-kieu.md",
+      "title": "Tô sứ ký kiểu — vật đặt làm và giới hạn của khóa to",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/tong-quan-va-phan-loai.md",
+      "title": "Cố đô Huế — Cổ vật và cách phân loại",
       "citations": {
         "12": "tien-phong-bau-vat-2015",
         "13": "dantri-bao-quan-2024",
         "14": "tuoi-tre-ngai-duy-tan-2025",
-        "19": "dantri-dinh-danh-so-2024"
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
       }
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/vac-dong-chuong-va-bia.md",
+      "title": "Cố đô Huế — Vạc đồng, chuông và bia",
       "citations": {
         "12": "tien-phong-bau-vat-2015",
         "13": "dantri-bao-quan-2024"
@@ -1214,6 +2194,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/van-phong-tu-bao-va-nghien-ngoc.md",
+      "title": "Cố đô Huế — Văn phòng tứ bảo và nghiên ngọc Thiệu Trị",
       "citations": {
         "35": "bao-tang-van-phong-tu-bao-2016",
         "36": "bao-tang-nghien-ngoc-2017",
@@ -1224,6 +2205,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/co-vat/vu-khi-va-nhac-khi-bao-tang.md",
+      "title": "Cố đô Huế — Vũ khí và nhạc khí tại bảo tàng",
       "citations": {
         "21": "vtc-bau-vat-2023",
         "22": "vnexpress-co-vat-2022"
@@ -1231,6 +2213,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/di-san/unesco-va-pham-vi.md",
+      "title": "Cố đô Huế — Phân biệt các loại hình và danh hiệu di sản",
       "citations": {
         "1": "unesco-quan-the",
         "3": "dsvh-gioi-thieu",
@@ -1242,6 +2225,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/kien-truc/khong-gian-va-canh-quan.md",
+      "title": "Cố đô Huế — Không gian kinh đô và cảnh quan",
       "citations": {
         "1": "unesco-quan-the",
         "2": "unesco-bao-cao-chu-ky",
@@ -1251,6 +2235,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/lich-su/cac-moc-lich-su.md",
+      "title": "Cố đô Huế — Các mốc lịch sử và bảo tồn",
       "citations": {
         "1": "unesco-quan-the",
         "3": "dsvh-gioi-thieu",
@@ -1266,6 +2251,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/tham-quan/goi-y-theo-chu-de.md",
+      "title": "Cố đô Huế — Gợi ý tham quan theo chủ đề",
       "citations": {
         "1": "unesco-quan-the",
         "4": "dsvh-quoc-gia-dac-biet",
@@ -1277,6 +2263,7 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/tham-quan/hoi-dap-tu-van.md",
+      "title": "Cố đô Huế — 15 câu hỏi tư vấn tìm hiểu",
       "citations": {
         "1": "unesco-quan-the",
         "4": "dsvh-quoc-gia-dac-biet",
@@ -1294,14 +2281,19 @@
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/tong-quan.md",
+      "title": "Cố đô Huế — Quần thể di tích và cách tìm hiểu",
       "citations": {
         "1": "unesco-quan-the",
         "4": "dsvh-quoc-gia-dac-biet",
-        "20": "unesco-quyet-dinh-1993"
+        "19": "dantri-dinh-danh-so-2024",
+        "20": "unesco-quyet-dinh-1993",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
       }
     },
     {
       "file": "curated/vi/hue/dia-diem/co-do-hue/tu-lieu/nhan-dinh-chuyen-gia.md",
+      "title": "Cố đô Huế — Ai nói gì, bài báo nào dẫn?",
       "citations": {
         "6": "bo-vhttdl-bao-ton-2024",
         "8": "chinh-phu-hoi-sinh-2018",
@@ -1335,6 +2327,103 @@
         "44": "bao-tang-co-ngoc-2011",
         "45": "dsvh-co-ngoc-2015"
       }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-minh-mang-nien-tao.md",
+      "title": "Tô sứ ký kiểu thời Minh Mạng",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-thieu-tri-nien-che.md",
+      "title": "Tô sứ thời Thiệu Trị",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-hi-thuy.md",
+      "title": "Tô sứ thời Tự Đức — long hí thủy",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/to-tu-duc-long-phung.md",
+      "title": "Tô sứ thời Tự Đức — long phụng",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-khay-dia-tron-chin-dia.md",
+      "title": "Bộ khay dĩa hình tròn",
+      "citations": {
+        "49": "gac-bao-vat-hoang-cung",
+        "55": "khamphahue-phap-lam",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bo-tim-bat-giac-thieu-tri.md",
+      "title": "Bộ tìm bát giác chân cao — thời Thiệu Trị",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/tim-long-hi-thuy-quy-giap.md",
+      "title": "Tìm trang trí long hí thủy trên nền văn quy giáp",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md",
+      "title": "Cù lao bạc",
+      "citations": {
+        "49": "gac-bao-vat-hoang-cung",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/bep-lo-dong.md",
+      "title": "Bếp lò đồng",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/am-thuc-chin-hien-vat.md",
+      "title": "Chín hồ sơ đồ dùng ẩm thực cung đình Huế",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      }
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/am-thuc-hoa-van-hieu-de-va-cong-nang.md",
+      "title": "Đồ dùng ẩm thực — hoa văn, hiệu đề và công năng",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      }
     }
   ],
   "open_questions": [
@@ -1362,5 +2451,438 @@
     "Nghiên Thiệu Trị thứ nhất: cung thiên ở nguồn 44 khác cung tả ở nguồn 36; ba ảnh đã xem không đủ đọc độc lập hoặc cho mã. Bốn nghiên không gộp hai nghiên Ngự diên ở nguồn 45.",
     "Ống nhổ 1824: nguồn 40 đọc Nguyễn Văn Tận, 10 lạng, gờ trơn; nguồn 38 nêu Nguyễn Tận và gờ trang trí. Chưa có mã nối, không chuyển trọng lượng giữa hai mô tả.",
     "Phiến Ngự diên văn bảo nguồn 35/45 khác màu và đồ án; hai ngọc tỷ Tự Đức có niên đại cụ thể/khái quát khác nhau. Chưa có bản dập và mã để đồng nhất/chốt niên đại."
-  ]
+  ],
+  "previous_scope_before_10_artifacts": "45 nguồn: 36 HTML, 4 PDF (78, 8, 7 và 7 trang), 5 bản trích văn bản ghi rõ phương pháp; 3 ảnh tham chiếu lưu riêng, không tính nguồn bài độc lập. 27 bài curated, trong đó 19 bài cổ vật. Đợt minh văn thêm 6 nguồn, bảng đối chiếu từng trường hợp/nhóm mũ áo, ấn, nghiên, đồ thư phòng và trà–trầu; giữ nguyên giới hạn mã, cách đọc khác nhau và nơi lưu giữ. Chưa upload, publish hoặc ingestion.",
+  "source_count": 63,
+  "tour_documents": [
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/am-thuc-overview.md",
+      "title": "Đồ dùng ẩm thực — nhánh đọc vật, chữ và công năng",
+      "citations": {
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/doi-thoai.md",
+      "title": "Mười cổ vật — 57 tình huống đối thoại",
+      "citations": {
+        "14": "tuoi-tre-ngai-duy-tan-2025",
+        "19": "dantri-dinh-danh-so-2024",
+        "37": "bao-tang-do-tra-2016",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "53": "bao-tang-su-that-canh-vang",
+        "54": "bao-tang-bao-vat-luu-lac",
+        "55": "khamphahue-phap-lam",
+        "56": "thu-vien-tu-huan-luc",
+        "57": "htv-tu-huan-luc",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu",
+        "61": "phapluat-cuu-long-2005",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/bo-xam-huong.md",
+      "title": "Bộ xăm hường — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/chau-canh-vang-la-ngoc.md",
+      "title": "Chậu cành vàng lá ngọc — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "53": "bao-tang-su-that-canh-vang",
+        "55": "khamphahue-phap-lam",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/coi-tho-bang-bac.md",
+      "title": "Cơi thờ bằng bạc — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/doi-hia.md",
+      "title": "Đôi hia — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/kieu-vua.md",
+      "title": "Kiệu vua — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/ngai-hoang-de.md",
+      "title": "Ngai Hoàng đế — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/phu-dieu-thoi-minh-mang.md",
+      "title": "Bức phù điêu thời Minh Mạng — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/qua-cau-cuu-long.md",
+      "title": "Quả cầu Cửu Long — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu",
+        "61": "phapluat-cuu-long-2005"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/thu-but-tu-huan-luc.md",
+      "title": "Thủ bút Từ huấn lục — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "56": "thu-vien-tu-huan-luc",
+        "57": "htv-tu-huan-luc",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so/to-su-ky-kieu.md",
+      "title": "Tô sứ ký kiểu — lời dẫn chuyên sâu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bep-lo-dong.md",
+      "title": "Bếp lò đồng — lời dẫn",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bo-khay-dia-tron-chin-dia.md",
+      "title": "Bộ khay dĩa hình tròn — lời dẫn",
+      "citations": {
+        "49": "gac-bao-vat-hoang-cung",
+        "55": "khamphahue-phap-lam",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/bo-tim-bat-giac-thieu-tri.md",
+      "title": "Bộ tìm bát giác chân cao — thời Thiệu Trị — lời dẫn",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/cu-lao-bac.md",
+      "title": "Cù lao bạc — lời dẫn",
+      "citations": {
+        "49": "gac-bao-vat-hoang-cung",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/tim-long-hi-thuy-quy-giap.md",
+      "title": "Tìm trang trí long hí thủy trên nền văn quy giáp — lời dẫn",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-minh-mang-nien-tao.md",
+      "title": "Tô sứ ký kiểu thời Minh Mạng — lời dẫn",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-thieu-tri-nien-che.md",
+      "title": "Tô sứ thời Thiệu Trị — lời dẫn",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-tu-duc-long-hi-thuy.md",
+      "title": "Tô sứ thời Tự Đức — long hí thủy — lời dẫn",
+      "citations": {
+        "37": "bao-tang-do-tra-2016",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/ho-so-am-thuc/to-tu-duc-long-phung.md",
+      "title": "Tô sứ thời Tự Đức — long phụng — lời dẫn",
+      "citations": {
+        "58": "bao-tang-rong-su-ky-kieu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-chu.md",
+      "title": "Người đọc chữ",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "37": "bao-tang-do-tra-2016",
+        "47": "tuoitre-muoi-co-vat",
+        "50": "dsvh-bao-vat-dot-13",
+        "51": "vnexpress-phu-dieu-2025",
+        "56": "thu-vien-tu-huan-luc",
+        "57": "htv-tu-huan-luc",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-do-vat.md",
+      "title": "Người đọc đồ vật",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "37": "bao-tang-do-tra-2016",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "52": "bao-tang-hai-chau-got-ngoc",
+        "55": "khamphahue-phap-lam",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "59": "tuoitre-hon-tet-2005",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-ho-so.md",
+      "title": "Người đọc hồ sơ",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen/nguoi-doc-hoa-van.md",
+      "title": "Người đọc hoa văn",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "37": "bao-tang-do-tra-2016",
+        "47": "tuoitre-muoi-co-vat",
+        "49": "gac-bao-vat-hoang-cung",
+        "53": "bao-tang-su-that-canh-vang",
+        "55": "khamphahue-phap-lam",
+        "58": "bao-tang-rong-su-ky-kieu",
+        "60": "museehue-trang-chu",
+        "61": "phapluat-cuu-long-2005",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung",
+        "63": "bao-tang-yen-tiec-2019"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.md",
+      "title": "Bảo tàng Cổ vật Cung đình Huế — bốn người kể chuyện",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    },
+    {
+      "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md",
+      "title": "Mười cổ vật — tuyến tìm hiểu theo vật và tư liệu",
+      "citations": {
+        "19": "dantri-dinh-danh-so-2024",
+        "47": "tuoitre-muoi-co-vat",
+        "60": "museehue-trang-chu",
+        "62": "bang-gioi-thieu-am-thuc-nguoi-dung"
+      },
+      "status": "draft",
+      "scene_id": null,
+      "requires_scene_mapping": true
+    }
+  ],
+  "narrator_dataset": {
+    "file": "curated/vi/hue/Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/nguoi-ke-chuyen.json",
+    "fictional": true,
+    "narrators": 4,
+    "dialogue_cases": 57,
+    "status": "draft",
+    "bytes": 47951,
+    "sha256": "93f30b6fb0b803090820949492dac5724f76654924d3ef10e3b07a7e7d7956ba"
+  },
+  "artifact_reconciliation": {
+    "file": "curated/vi/hue/Ẩm thực/raw/co-do-hue/doi-chieu-10-co-vat.json",
+    "records": 10,
+    "reference_file_available": false,
+    "unknown_keys": 3,
+    "alias_relation_unresolved": true,
+    "throne_identity_conflict": true,
+    "all_runtime_mappings_pending": true,
+    "bytes": 19014,
+    "sha256": "36c73abe3d80d47a5ef1ae506d26000508722512940414dc6abe481b45dd672c"
+  },
+  "open_questions_10_artifacts": [
+    "Observed label keys do not prove active asset mapping or physical-object identity.",
+    "Three artifact keys remain unknown; two botanical keys are not merged.",
+    "Throne labels conflict between 2024 reporting and current public translations.",
+    "No field survey, current display confirmation, private reference file or original inventory."
+  ],
+  "claim_index": {
+    "file": "curated/vi/hue/Ẩm thực/raw/co-do-hue/so-phat-bieu-10-co-vat.json",
+    "bytes": 8452,
+    "sha256": "26ae9d355eb72b712d9f2f2c34cfcdbc1e57e8ef1c5ad5b2062b09a0cac14ea7"
+  },
+  "public_label_extraction": {
+    "file": "curated/vi/hue/Ẩm thực/raw/co-do-hue/nhan-cong-khai-museehue.json",
+    "bytes": 1036,
+    "sha256": "e21447c4d5ed787dc5da3cc467f4ea4d6f0273a1f1f6f1f6d8372d73f621eabe"
+  },
+  "byte_hash_reconciliation": {
+    "checked_local_date": "2026-12-12",
+    "affected_source_ids": [
+      "unesco-quan-the",
+      "tien-phong-bau-vat-2015",
+      "unesco-quyet-dinh-1993",
+      "vnexpress-co-vat-2022",
+      "lao-dong-mu-quan-2022",
+      "vnexpress-mu-ao-2022",
+      "du-lich-co-vat-cham-2016",
+      "lao-dong-hoi-huong-2022"
+    ],
+    "method": "Prior hashes match CRLF-to-LF normalized bytes exactly; preserve raw files, retain archival LF record, record working-tree hashes.",
+    "raw_files_modified": false
+  },
+  "food_artifact_dataset": {
+    "file": "curated/vi/hue/Ẩm thực/raw/co-do-hue/am-thuc-9-hien-vat.json",
+    "records": 9,
+    "independent_physical_identities_verified": false,
+    "source_id": "bang-gioi-thieu-am-thuc-nguoi-dung",
+    "bytes": 14580,
+    "sha256": "5d5cad21a617e937afbe04d612416c41917c65e48a50eba4b41e862d46aa0c01"
+  }
 }

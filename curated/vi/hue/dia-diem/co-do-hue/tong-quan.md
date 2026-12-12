@@ -32,6 +32,10 @@ Ba vòng thành lồng nhau nhưng không đồng nghĩa. Lăng tẩm, đàn t�
 
 Hồ sơ này liên kết, không chép lại các bộ [Lăng Tự Đức](../lang-tu-duc/tong-quan/gioi-thieu.md), [Điện Hòa Khiêm](../dien-hoa-khiem/tong-quan/gioi-thieu.md) và [Cung An Định](../an-dinh/lich-su/hanh-trinh-cung-an-dinh.md). Kinh thành, Hoàng thành và Tử Cấm Thành được phân biệt trong bảng trên. Các bộ cũ có thời điểm biên soạn khác nhau; dùng bài chuyên đề mới để phân biệt phạm vi, không lấy một câu gọi tên giản lược làm định nghĩa cho cả quần thể.
 
+## Mười cổ vật và dữ liệu người kể chuyện
+
+[Nhóm mười cổ vật cung đình](<../../Ẩm thực/curated/vi/hue/dia-diem/co-do-hue/co-vat/muoi-co-vat-dinh-danh-so.md>) có bài riêng, bảng khóa và sai biệt, kết nối [bản thảo tour](<../../Ẩm thực/tour-context/vi/bao-tang-co-vat-cung-dinh-hue/overview.md>). Khóa công khai được ghi nhận tách với mã kiểm kê; hiện vật chưa xác định không bị gộp theo tên. [19][47][60]
+
 ## Nguồn
 
 Thu thập, đối chiếu: 2026-12-07. [Nguồn thô và giới hạn chứng cứ](../../../../../raw/co-do-hue/README.md); bộ này chưa được ingestion hoặc publish.
@@ -39,3 +43,7 @@ Thu thập, đối chiếu: 2026-12-07. [Nguồn thô và giới hạn chứng c
 - [1] UNESCO — [Complex of Hué Monuments](https://whc.unesco.org/en/list/678/), mục Outstanding Universal Value và thông tin hồ sơ; chưa xác minh ngày đăng web.
 - [4] Cảnh Toàn/Cục Di sản văn hóa — [Quần thể kiến trúc Cố đô Huế](https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-quan-the-kien-truc-co-do-hue-2944), chưa xác minh ngày đăng.
 - [20] UNESCO — [Quyết định 17 COM XI](https://whc.unesco.org/en/decisions/3361), năm 1993, tiêu chí C(iv).
+
+- [19] [Ngắm 10 cổ vật triều Nguyễn vừa được định danh số | Báo Dân trí](https://dantri.com.vn/thoi-su/ngam-10-co-vat-trieu-nguyen-vua-duoc-dinh-danh-so-20240519181307892.htm) — Vi Thảo / Dân trí; đối chiếu 2026-12-12.
+- [47] [Mục sở thị 10 cổ vật triều Nguyễn được định danh số](https://tuoitre.vn/dulichtphcm/muc-so-thi-10-co-vat-trieu-nguyen-duoc-dinh-danh-so-10775445.htm) — Tuổi Trẻ – Du lịch TP.HCM; chưa xác nhận tên cá nhân tác giả; đối chiếu 2026-12-12.
+- [60] [Muséehue – triển lãm số](https://museehue.vn/) — Muséehue – giao diện ghi Phygital Labs và Trung tâm Bảo tồn Di tích Cố đô Huế; đối chiếu 2026-12-12.

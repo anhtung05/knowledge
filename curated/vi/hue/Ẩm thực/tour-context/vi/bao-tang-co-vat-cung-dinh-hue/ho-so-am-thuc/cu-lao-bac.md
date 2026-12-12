@@ -1,0 +1,38 @@
+---
+content_type: "artifact_story_draft"
+heritage_slug: "bao-tang-co-vat-cung-dinh-hue"
+language: "vi"
+status: "draft"
+scene_id: null
+requires_scene_mapping: true
+artifact_record_id: "HUE-FOOD-08"
+last_verified: "2026-12-12"
+---
+
+# Cù lao bạc — lời dẫn
+
+## Vai kể
+
+**Người đọc đồ vật**, vai diễn giải hư cấu hiện đại, không người thợ hoặc nhân vật lịch sử đang tự kể. Chặng theo nội dung bảng người dùng cung cấp, chưa gắn tủ trưng bày hoặc ID vận hành.
+
+## Lời dẫn
+
+Bảng kể một công việc rất cụ thể: nấu và giữ nóng nước, với ống chứa than bên trong. Ta có thể tìm hiểu mối quan hệ nguồn nhiệt và phần nước mà chưa cần biến nó thành một loại nồi khác. Chưa có mặt cắt thì sơ đồ cũng cần ghi điều đang giả định. [62]
+
+Điều ta tìm tiếp là ảnh nhãn và các mặt của đúng vật. Một chi tiết chưa có không cần được đoán cho đủ câu chuyện; người nghe có thể chọn tìm hiểu hình, chữ hoặc công năng theo sở thích.
+
+## Câu hỏi mở
+
+Điều nào trong lời dẫn được bảng nói trực tiếp, điều nào là câu hỏi để tiếp tục quan sát? Khách có thể nghe hoặc đọc mà không phải thử dùng hiện vật. Nếu không thấy được đáy hoặc nội thất, dùng ảnh hồ sơ được phép; không tự lật, tháo hoặc vận hành.
+
+## Đối thoại và hồ sơ
+
+Xem ba tình huống hue-food-08-q1, hue-food-08-q2, hue-food-08-q3 trong [ngân hàng đối thoại](../doi-thoai.md).
+
+- [Bài chuyên sâu](../../../../curated/vi/hue/dia-diem/co-do-hue/co-vat/cu-lao-bac.md).
+- [Dữ liệu chín hồ sơ](../../../../raw/co-do-hue/am-thuc-9-hien-vat.json).
+
+## Nguồn
+
+- [49] [Bảo vật và Cổ vật Hoàng cung](https://artsandculture.google.com/story/5wXB0ube9-kKJw?hl=vi) — Google Arts & Culture; trang ghi By Sở Du lịch Quảng Bình và Thua Thien Hue Province Department of Tourism; ảnh Trần Tuấn Việt; đối chiếu 12/12/2026.
+- [62] [Bản chép bảng giới thiệu chín hiện vật ẩm thực do người dùng cung cấp](../../../../raw/co-do-hue/nguon/bang-gioi-thieu-am-thuc-nguoi-dung-2026-12-12.md) — Người dùng cung cấp trong cuộc trò chuyện; người soạn bảng gốc chưa xác định; đối chiếu 12/12/2026.

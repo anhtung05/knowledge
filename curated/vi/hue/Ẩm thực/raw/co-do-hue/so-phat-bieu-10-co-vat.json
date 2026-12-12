@@ -1,0 +1,206 @@
+{
+  "kind": "editorial_claim_index_not_primary_evidence",
+  "last_reviewed": "2026-12-12",
+  "records": [
+    {
+      "claim_id": "HUE10-C01",
+      "artifact_record_id": "HUE10-01",
+      "citation_number": 19,
+      "source_id": "dantri-dinh-danh-so-2024",
+      "source_locator": "caption: Ngai vua thời Khải Định",
+      "statement": "Ngai trong bài 2024 được chú thích thời Khải Định.",
+      "evidence_type": "dated_caption",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C02",
+      "artifact_record_id": "HUE10-01",
+      "citation_number": 60,
+      "source_id": "museehue-trang-chu",
+      "source_locator": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items/ngai-hoang-de",
+      "statement": "Nhãn công khai của khóa gọi Duy Tân.",
+      "evidence_type": "public_label_observation",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C03",
+      "artifact_record_id": "HUE10-02",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Quả cầu cửu long sơn thếp",
+      "statement": "Bài liên hệ tác phẩm với lễ Tứ tuần Khải Định.",
+      "evidence_type": "reported_association",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C04",
+      "artifact_record_id": "HUE10-02",
+      "citation_number": 61,
+      "source_id": "phapluat-cuu-long-2005",
+      "source_locator": "article body first paragraph",
+      "statement": "Nguồn 2005 mô tả sáu rồng; chưa xác định trùng vật.",
+      "evidence_type": "unresolved_description",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C05",
+      "artifact_record_id": "HUE10-03",
+      "citation_number": 19,
+      "source_id": "dantri-dinh-danh-so-2024",
+      "source_locator": "caption: Kiệu của hoàng đế Bảo Đại",
+      "statement": "Kiệu được gắn với Bảo Đại và công năng đi lại trong Hoàng cung.",
+      "evidence_type": "dated_caption",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C06",
+      "artifact_record_id": "HUE10-03",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Kiệu vua thời Nguyễn",
+      "statement": "Mô tả ghế có mái che trên hệ đòn, sơn thếp và đồ án rồng.",
+      "evidence_type": "reported_description",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C07",
+      "artifact_record_id": "HUE10-04",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Cơi thờ bằng bạc thời Khải Định",
+      "statement": "Cơi được giới thiệu thời Khải Định, dùng bài trí miếu thờ tiên đế.",
+      "evidence_type": "reported_function",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C08",
+      "artifact_record_id": "HUE10-04",
+      "citation_number": 49,
+      "source_id": "gac-bao-vat-hoang-cung",
+      "source_locator": "section Sưu tập Đồ bạc, caption Cơi thờ",
+      "statement": "Bài trưng bày số phân nhóm đồ bạc thờ tự và mỹ nghệ.",
+      "evidence_type": "comparative_context",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C09",
+      "artifact_record_id": "HUE10-05",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Tô sứ ký kiểu thời Minh Mạng",
+      "statement": "Tô được mô tả men trắng vẽ lam và lưỡng long triều nhật.",
+      "evidence_type": "dated_caption",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C10",
+      "artifact_record_id": "HUE10-05",
+      "citation_number": 58,
+      "source_id": "bao-tang-rong-su-ky-kieu",
+      "source_locator": "main body: Vietnamese designs / Chinese workshops",
+      "statement": "Nghiên cứu phân biệt mẫu đặt của người Việt và sản xuất Trung Hoa.",
+      "evidence_type": "comparative_context",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C11",
+      "artifact_record_id": "HUE10-06",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Thủ bút Từ Huấn Lục tập1",
+      "statement": "Bài phân biệt tập 1 thủ bút còn lại với bộ bốn tập/225 lời.",
+      "evidence_type": "reported_textual_scope",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C12",
+      "artifact_record_id": "HUE10-06",
+      "citation_number": 56,
+      "source_id": "thu-vien-tu-huan-luc",
+      "source_locator": "MARC fields245,260,300,020",
+      "statement": "Ấn bản 2021 có 431 trang, ISBN 9786046870067.",
+      "evidence_type": "bibliographic_record",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C13",
+      "artifact_record_id": "HUE10-07",
+      "citation_number": 50,
+      "source_id": "dsvh-bao-vat-dot-13",
+      "source_locator": "list entry Phù điêu thời Minh Mạng",
+      "statement": "Phù điêu niên đại1829 trong thông báo quyết định 1712 ngày 31/12/2024.",
+      "evidence_type": "official_notice",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C14",
+      "artifact_record_id": "HUE10-07",
+      "citation_number": 51,
+      "source_id": "vnexpress-phu-dieu-2025",
+      "source_locator": "paragraphs on dimensions and two texts",
+      "statement": "Bài nêu 52cm,3cm,13.4kg; văn bản gắn1825 và 1829 khác nhau.",
+      "evidence_type": "reported_dimensions_and_text_dates",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C15",
+      "artifact_record_id": "HUE10-08",
+      "citation_number": 53,
+      "source_id": "bao-tang-su-that-canh-vang",
+      "source_locator": "sections object descriptions and total count",
+      "statement": "Bài mô tả lựu cao 42cm, mai55cm; tổng21 khác phép cộng4+8+10.",
+      "evidence_type": "unresolved_measurement_and_count",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C16",
+      "artifact_record_id": "HUE10-08",
+      "citation_number": 60,
+      "source_id": "museehue-trang-chu",
+      "source_locator": "/props/pageProps/_nextI18Next/initialI18nStore/vi/common/RoomSpatial/items",
+      "statement": "Hai khóa cành vàng có trong cùng từ điển nhãn.",
+      "evidence_type": "public_label_observation",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C17",
+      "artifact_record_id": "HUE10-09",
+      "citation_number": 59,
+      "source_id": "tuoitre-hon-tet-2005",
+      "source_locator": "section Xăm hường / bộ ngà Tự Đức",
+      "statement": "Bài mô tả luật sau thẻ, hộp gỗ cẩn xà cừ và lịch sử Hòa Khiêm.",
+      "evidence_type": "dated_object_description",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C18",
+      "artifact_record_id": "HUE10-09",
+      "citation_number": 47,
+      "source_id": "tuoitre-muoi-co-vat",
+      "source_locator": "caption: Bộ xăm hường",
+      "statement": "Sáu xúc xắc trong mô tả luật chung, không số kiểm kê phần bộ gốc.",
+      "evidence_type": "general_rule_not_inventory",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C19",
+      "artifact_record_id": "HUE10-10",
+      "citation_number": 19,
+      "source_id": "dantri-dinh-danh-so-2024",
+      "source_locator": "caption: Đôi hia thời Nguyễn",
+      "statement": "Bài ghi nơi trưng bày đôi hia là Kiến Trung vào năm 2024.",
+      "evidence_type": "dated_display_observation",
+      "field_verified": false
+    },
+    {
+      "claim_id": "HUE10-C20",
+      "artifact_record_id": "HUE10-10",
+      "citation_number": 52,
+      "source_id": "bao-tang-hai-chau-got-ngoc",
+      "source_locator": "caption: Đôi hia thêu lưỡng long triều nhật của vua Khải Định",
+      "statement": "Ảnh nghiên cứu2015 nêu một đôi Khải Định; chưa mã nối asset.",
+      "evidence_type": "comparison_not_identity_proof",
+      "field_verified": false
+    }
+  ]
+}
